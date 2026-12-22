@@ -1,29 +1,19 @@
 {
-  "generated_at": "2026-12-22T07:16:09.095000+09:00",
+  "generated_at": "2026-12-22T12:38:40.232581+09:00",
   "window_start": "2026-12-21T19:00:00+09:00",
   "window_end": "2026-12-22T07:00:00+09:00",
   "date": "2026-12-22",
-  "dedup_removed": 27,
+  "dedup_removed": 16,
   "outlets": [
     {
       "key": "chosun",
       "name": "조선일보",
-      "count": 19,
+      "count": 8,
       "articles": [
-        {
-          "title": "서울행정법원 판사들 “재판 이유로 한 탄핵소추 단호히 반대”",
-          "link": "https://n.news.naver.com/mnews/article/023/0004016690?sid=102",
-          "published_at": "2026-12-21T20:07:09"
-        },
         {
           "title": "‘李 모교’ 중앙대도 학생총회... 어둠뚫고 2803명 모였다",
           "link": "https://n.news.naver.com/mnews/article/023/0004016691?sid=102",
           "published_at": "2026-12-21T21:02:15"
-        },
-        {
-          "title": "기말고사 끝나자마자… 부산대 3600여명 모여 ‘曺 탄핵 규탄’ 결의했다",
-          "link": "https://n.news.naver.com/mnews/article/023/0004016695?sid=102",
-          "published_at": "2026-12-21T22:07:10"
         },
         {
           "title": "구윤철 전 부총리, 동국대 총장 지원… 교수들 “깜깜이 선거” 반발",
@@ -31,64 +21,24 @@
           "published_at": "2026-12-21T22:22:14"
         },
         {
-          "title": "경북대·전북대, 28일 ‘대법원장 탄핵 규탄’ 학생 총회 소집",
-          "link": "https://n.news.naver.com/mnews/article/023/0004016697?sid=102",
-          "published_at": "2026-12-21T22:40:14"
-        },
-        {
           "title": "‘횡령·배임’ 홍원식 전 남양유업 회장 2심 징역 5년...법정 구속",
           "link": "https://n.news.naver.com/mnews/article/023/0004016698?sid=102",
           "published_at": "2026-12-21T22:56:16"
         },
         {
-          "title": "[오늘의 날씨] 2026년 12월 22일",
-          "link": "https://n.news.naver.com/mnews/article/023/0004016762?sid=102",
-          "published_at": "2026-12-22T00:40:09"
+          "title": "고속도로 없던 ‘육지 속 섬’… 맨발로 새 길 뚫어냈다",
+          "link": "https://n.news.naver.com/mnews/article/023/0004016725?sid=102",
+          "published_at": "2026-12-22T00:31:42"
         },
         {
-          "title": "“‘우리 선생님’이라 불릴 때 가슴 울려… 초심 지킬 것”",
-          "link": "https://n.news.naver.com/mnews/article/023/0004016781?sid=102",
-          "published_at": "2026-12-22T00:42:31"
+          "title": "“하남에 계속 살고싶다”… 시민 만족도 94.7% 이끌어낸 이현재표 혁신",
+          "link": "https://n.news.naver.com/mnews/article/023/0004016736?sid=102",
+          "published_at": "2026-12-22T00:33:07"
         },
         {
-          "title": "위성사진만 보고 “주차장 아닌 빈땅” 세금 더 걷은 중구청",
-          "link": "https://n.news.naver.com/mnews/article/023/0004016789?sid=102",
-          "published_at": "2026-12-22T00:43:09"
-        },
-        {
-          "title": "백운규 前 산업장관, 한양대 총장 지원",
-          "link": "https://n.news.naver.com/mnews/article/023/0004016790?sid=102",
-          "published_at": "2026-12-22T00:43:11"
-        },
-        {
-          "title": "첫 권고안서 ‘공소취소’ 언급한 검찰미래위… “서해 피격, 수사 위법”",
-          "link": "https://n.news.naver.com/mnews/article/023/0004016791?sid=102",
-          "published_at": "2026-12-22T00:43:15"
-        },
-        {
-          "title": "“사회에 나가서도 우리 이 웃음 잃지 말자”",
-          "link": "https://n.news.naver.com/mnews/article/023/0004016792?sid=102",
-          "published_at": "2026-12-22T00:43:18"
-        },
-        {
-          "title": "GTX-A 내년 5~6월에 연결될 듯… 삼성역은 무정차 통과",
-          "link": "https://n.news.naver.com/mnews/article/023/0004016794?sid=102",
-          "published_at": "2026-12-22T00:43:23"
-        },
-        {
-          "title": "오늘 동지… 팥죽에 넣을 새알심 ‘몽글몽글’",
-          "link": "https://n.news.naver.com/mnews/article/023/0004016796?sid=102",
-          "published_at": "2026-12-22T00:43:28"
-        },
-        {
-          "title": "“대법원장 권한대행, 전원합의체 심리 진행 가능”",
-          "link": "https://n.news.naver.com/mnews/article/023/0004016797?sid=102",
-          "published_at": "2026-12-22T00:44:11"
-        },
-        {
-          "title": "법관 대표들 “침묵하지 않겠다”",
-          "link": "https://n.news.naver.com/mnews/article/023/0004016799?sid=102",
-          "published_at": "2026-12-22T00:44:16"
+          "title": "연세대 학생총회 개회...3000명 넘게 모여",
+          "link": "https://n.news.naver.com/mnews/article/023/0004016773?sid=102",
+          "published_at": "2026-12-22T00:41:38"
         },
         {
           "title": "동문들 “후배들이 자랑스러워” 국밥 선결제하고 택시비도 지원",
@@ -96,61 +46,21 @@
           "published_at": "2026-12-22T00:45:07"
         },
         {
-          "title": "[더 한장] 한 폭의 산수화가 된 태기산",
-          "link": "https://n.news.naver.com/mnews/article/023/0004016826?sid=102",
-          "published_at": "2026-12-22T06:01:26"
-        },
-        {
-          "title": "[더 한장] 낙동강에 내려앉은 겨울 손님",
-          "link": "https://n.news.naver.com/mnews/article/023/0004016827?sid=102",
-          "published_at": "2026-12-22T06:02:14"
+          "title": "검은 넥타이 맨 법관들 “대법원장 탄핵 깊은 유감”",
+          "link": "https://n.news.naver.com/mnews/article/023/0004016809?sid=102",
+          "published_at": "2026-12-22T00:46:17"
         }
       ]
     },
     {
       "key": "joongang",
       "name": "중앙일보",
-      "count": 26,
+      "count": 14,
       "articles": [
-        {
-          "title": "대법 “대법원장 권한대행, 전원합의체 심리 가능…정기 인사 진행”",
-          "link": "https://n.news.naver.com/mnews/article/025/0003574184?sid=102",
-          "published_at": "2026-12-21T19:14:19"
-        },
-        {
-          "title": "서울행정법원 판사들 “재판 이유로 대법원장 탄핵 단호히 반대”",
-          "link": "https://n.news.naver.com/mnews/article/025/0003574185?sid=102",
-          "published_at": "2026-12-21T19:37:03"
-        },
-        {
-          "title": "변사 현장 출동 후 “감자탕 먹었다”…블로그에 올린 경찰관 불송치",
-          "link": "https://n.news.naver.com/mnews/article/025/0003574189?sid=102",
-          "published_at": "2026-12-21T20:50:29"
-        },
-        {
-          "title": "‘李 모교’ 중앙대, 조희대 탄핵 규탄 학생총회 2384명 모였다",
-          "link": "https://n.news.naver.com/mnews/article/025/0003574190?sid=102",
-          "published_at": "2026-12-21T21:08:58"
-        },
-        {
-          "title": "여객기 참사 유족 “정부 추모식 불참”…국토부 행사 취소",
-          "link": "https://n.news.naver.com/mnews/article/025/0003574191?sid=102",
-          "published_at": "2026-12-21T21:34:15"
-        },
         {
           "title": "“탄핵이 응징 수단 됐다”…‘결의안 가결’ 李 모교 중앙대도 분노",
           "link": "https://n.news.naver.com/mnews/article/025/0003574194?sid=102",
           "published_at": "2026-12-21T22:12:55"
-        },
-        {
-          "title": "교수의 함정 문항에 걸렸다…고려대 120여명 AI 커닝 인정",
-          "link": "https://n.news.naver.com/mnews/article/025/0003574196?sid=102",
-          "published_at": "2026-12-21T23:02:31"
-        },
-        {
-          "title": "[속보] 중앙대 학생총회서 대법원장 탄핵소추 규탄 결의안 가결",
-          "link": "https://n.news.naver.com/mnews/article/025/0003574198?sid=102",
-          "published_at": "2026-12-21T23:15:24"
         },
         {
           "title": "[사진] 인공눈으로 화이트 크리스마스",
@@ -158,18 +68,8 @@
           "published_at": "2026-12-22T00:01:11"
         },
         {
-          "title": "[부고] 최원조씨 外",
-          "link": "https://n.news.naver.com/mnews/article/025/0003574215?sid=102",
-          "published_at": "2026-12-22T00:02:00"
-        },
-        {
           "title": "가스 배관 설비 갖추고도, 기름보일러 때는 부전동 왜?",
           "link": "https://n.news.naver.com/mnews/article/025/0003574214?sid=102",
-          "published_at": "2026-12-22T00:02:00"
-        },
-        {
-          "title": "폭행·협박 1시간 내 출동…충남 교권보호관, 학교 해결사로",
-          "link": "https://n.news.naver.com/mnews/article/025/0003574208?sid=102",
           "published_at": "2026-12-22T00:02:00"
         },
         {
@@ -178,43 +78,38 @@
           "published_at": "2026-12-22T00:02:00"
         },
         {
-          "title": "김선욱·손열음 부산 무대 선다…음악가 직접 꾸민 공연도 풍성",
-          "link": "https://n.news.naver.com/mnews/article/025/0003574204?sid=102",
-          "published_at": "2026-12-22T00:02:00"
+          "title": "“탄핵, 깊은 유감” 전국 법관대표 비판수위 높였다",
+          "link": "https://n.news.naver.com/mnews/article/025/0003574266?sid=102",
+          "published_at": "2026-12-22T00:21:32"
         },
         {
-          "title": "올해도 약속 지켰다…얼굴 없는 기부천사",
-          "link": "https://n.news.naver.com/mnews/article/025/0003574203?sid=102",
-          "published_at": "2026-12-22T00:02:00"
+          "title": "[속보] 부산지역 첫 학생총회…부산대, 탄핵 규탄 결의안 가결",
+          "link": "https://n.news.naver.com/mnews/article/025/0003574277?sid=102",
+          "published_at": "2026-12-22T01:21:16"
         },
         {
-          "title": "루돌프 버스 타고 설경 속으로…‘한라눈꽃버스’ 올겨울도 달린다",
-          "link": "https://n.news.naver.com/mnews/article/025/0003574222?sid=102",
-          "published_at": "2026-12-22T00:02:24"
+          "title": "“미술학원 싫어”가 “여긴 다닐래”로…엄마가 딱 하나 맡긴 것",
+          "link": "https://n.news.naver.com/mnews/article/025/0003574283?sid=102",
+          "published_at": "2026-12-22T04:56:00"
         },
         {
-          "title": "수사지원단장 사의…조작기소 특검, 개소식 날도 구인난",
-          "link": "https://n.news.naver.com/mnews/article/025/0003574261?sid=102",
-          "published_at": "2026-12-22T00:17:27"
-        },
-        {
-          "title": "조희대 측, 헌재에 132쪽 답변서…“직무정지 위한 탄핵, 각하해야”",
-          "link": "https://n.news.naver.com/mnews/article/025/0003574268?sid=102",
-          "published_at": "2026-12-22T00:22:36"
-        },
-        {
-          "title": "“내 편 아니라고 물어뜯는 건 민주주의 아냐”…연세대 총회 열기",
-          "link": "https://n.news.naver.com/mnews/article/025/0003574275?sid=102",
-          "published_at": "2026-12-22T01:02:23"
-        },
-        {
-          "title": "부산대도 “탄핵 규탄” 결의안 채택…휴학·졸업생도 현장서 응원",
-          "link": "https://n.news.naver.com/mnews/article/025/0003574279?sid=102",
-          "published_at": "2026-12-22T02:11:09"
+          "title": "3년전 떼죽음 공포 또 몰려온다…산양 덮친 습설의 저주",
+          "link": "https://n.news.naver.com/mnews/article/025/0003574297?sid=102",
+          "published_at": "2026-12-22T05:00:00"
         },
         {
           "title": "프랑스 언론도 주목했다…5000원짜리 서울 키즈카페 정체",
           "link": "https://n.news.naver.com/mnews/article/025/0003574295?sid=102",
+          "published_at": "2026-12-22T05:00:01"
+        },
+        {
+          "title": "“섬진강이 바다 됐다”…반도체 용수 공급에 속터지는 이들 [르포]",
+          "link": "https://n.news.naver.com/mnews/article/025/0003574291?sid=102",
+          "published_at": "2026-12-22T05:00:01"
+        },
+        {
+          "title": "[단독] 공공기관서 샌 개인정보 1000만건…62%가 이것 때문",
+          "link": "https://n.news.naver.com/mnews/article/025/0003574289?sid=102",
           "published_at": "2026-12-22T05:00:01"
         },
         {
@@ -228,56 +123,41 @@
           "published_at": "2026-12-22T05:00:02"
         },
         {
-          "title": "李후배들 ‘키세스 비닐’ 쓴 채 “탄핵규탄”…연세대 밤샘 끝 6시 가결",
+          "title": "‘李 후배’ 중앙대생들 “탄핵 규탄”…전국 대학 ‘수퍼위크’ 됐다",
           "link": "https://n.news.naver.com/mnews/article/025/0003574300?sid=102",
           "published_at": "2026-12-22T05:21:58"
-        },
-        {
-          "title": "[속보]연세대 학생총회, 2780명 중 2714명 찬성…탄핵규탄 결의 가결",
-          "link": "https://n.news.naver.com/mnews/article/025/0003574304?sid=102",
-          "published_at": "2026-12-22T06:21:16"
-        },
-        {
-          "title": "“다음 세대도 오늘을 기억할 것”…연대도 曺탄핵 규탄 결의안 채택",
-          "link": "https://n.news.naver.com/mnews/article/025/0003574306?sid=102",
-          "published_at": "2026-12-22T06:40:54"
         }
       ]
     },
     {
       "key": "donga",
       "name": "동아일보",
-      "count": 47,
+      "count": 27,
       "articles": [
         {
-          "title": "안성 단독주택서 화재…80대 남성 1명 숨진 채 발견",
-          "link": "https://n.news.naver.com/mnews/article/020/0003771402?sid=102",
-          "published_at": "2026-12-21T19:06:17"
+          "title": "“대통령 동문이 만드는 韓, 부끄러워”…李모교 중앙대, 탄핵규탄 결의",
+          "link": "https://n.news.naver.com/mnews/article/020/0003771409?sid=102",
+          "published_at": "2026-12-21T21:11:07"
         },
         {
-          "title": "고려대 기말고사 ‘함정 문제’에 120명 걸렸다…AI 부정행위 자백",
-          "link": "https://n.news.naver.com/mnews/article/020/0003771405?sid=102",
-          "published_at": "2026-12-21T19:42:17"
+          "title": "[신문과 놀자!/디지털 세상과 정보]AI가 대신 풀어준 문제는 절대 ‘내 것’ 될 수 없어요",
+          "link": "https://n.news.naver.com/mnews/article/020/0003771419?sid=102",
+          "published_at": "2026-12-21T23:01:30"
         },
         {
-          "title": "“공무원 5시간 뺏었다”…AI로 악성 민원 넣고는 황당 자랑 글",
-          "link": "https://n.news.naver.com/mnews/article/020/0003771406?sid=102",
-          "published_at": "2026-12-21T20:42:18"
-        },
-        {
-          "title": "[신문과 놀자!/미션 나의 문해력]인두겁을 쓰다",
-          "link": "https://n.news.naver.com/mnews/article/020/0003771413?sid=102",
-          "published_at": "2026-12-21T23:01:12"
-        },
-        {
-          "title": "[신문과 놀자!/피플 in 뉴스]조선에 ‘크리스마스실’ 들여온 선교사 홀",
-          "link": "https://n.news.naver.com/mnews/article/020/0003771420?sid=102",
-          "published_at": "2026-12-21T23:01:34"
+          "title": "신용카드 못 만드는 서민에… ‘월 50만원’ 소액 카드 발급",
+          "link": "https://n.news.naver.com/mnews/article/020/0003771431?sid=102",
+          "published_at": "2026-12-22T00:31:12"
         },
         {
           "title": "‘듀오링고’ 팝업스토어 오픈",
           "link": "https://n.news.naver.com/mnews/article/020/0003771433?sid=102",
           "published_at": "2026-12-22T00:31:16"
+        },
+        {
+          "title": "국내 거주 외국인 처음 180만명 넘어",
+          "link": "https://n.news.naver.com/mnews/article/020/0003771434?sid=102",
+          "published_at": "2026-12-22T00:31:18"
         },
         {
           "title": "[단신]하나금융, 대전 서민금융 복합지원센터 개설",
@@ -290,19 +170,19 @@
           "published_at": "2026-12-22T00:31:25"
         },
         {
-          "title": "코오롱그룹 4세 경영 돌입… 장남 이규호씨 회장 취임",
-          "link": "https://n.news.naver.com/mnews/article/020/0003771440?sid=102",
-          "published_at": "2026-12-22T00:31:34"
+          "title": "막힌 청년 소득 사다리… 6명중 1명 8년째 ‘백수’",
+          "link": "https://n.news.naver.com/mnews/article/020/0003771438?sid=102",
+          "published_at": "2026-12-22T00:31:27"
+        },
+        {
+          "title": "에버랜드에 나타난 ‘먼작귀’ 성탄 장식",
+          "link": "https://n.news.naver.com/mnews/article/020/0003771442?sid=102",
+          "published_at": "2026-12-22T00:31:39"
         },
         {
           "title": "구광모 “AI시대 반드시 잡아야 할 기회”",
           "link": "https://n.news.naver.com/mnews/article/020/0003771450?sid=102",
           "published_at": "2026-12-22T00:32:00"
-        },
-        {
-          "title": "[속보]“권력은 견제받아야”…연세대도 2710명 모여 학생총회 개의",
-          "link": "https://n.news.naver.com/mnews/article/020/0003771454?sid=102",
-          "published_at": "2026-12-22T00:42:08"
         },
         {
           "title": "“권력은 국민 두려워해야”…연세대도 학생총회 개의",
@@ -315,14 +195,9 @@
           "published_at": "2026-12-22T04:32:14"
         },
         {
-          "title": "AI 위조로 중고교 출결 조작, 2년간 최소 730건",
-          "link": "https://n.news.naver.com/mnews/article/020/0003771458?sid=102",
-          "published_at": "2026-12-22T04:32:19"
-        },
-        {
-          "title": "닷새째 뱃길 끊긴 울릉도… 주민들 “생존권 보장” 내일 거리로",
-          "link": "https://n.news.naver.com/mnews/article/020/0003771460?sid=102",
-          "published_at": "2026-12-22T04:32:24"
+          "title": "“액운아 물러가라” 웃음으로 빚는 동지 팥죽 새알심",
+          "link": "https://n.news.naver.com/mnews/article/020/0003771459?sid=102",
+          "published_at": "2026-12-22T04:32:21"
         },
         {
           "title": "이찬진 “레버리지 ETF 일부 상장폐지 검토”",
@@ -330,64 +205,9 @@
           "published_at": "2026-12-22T04:32:29"
         },
         {
-          "title": "유니클로, 겨울 재난 대비 희망브리지에 5억 성금",
-          "link": "https://n.news.naver.com/mnews/article/020/0003771463?sid=102",
-          "published_at": "2026-12-22T04:32:32"
-        },
-        {
-          "title": "故 문익환 목사의 ‘붉은 벽돌집’ 국가유산 지정 예고",
-          "link": "https://n.news.naver.com/mnews/article/020/0003771466?sid=102",
-          "published_at": "2026-12-22T04:32:38"
-        },
-        {
-          "title": "200유로에 나온 그림, 나치 약탈 14세기 명화였다",
-          "link": "https://n.news.naver.com/mnews/article/020/0003771468?sid=102",
-          "published_at": "2026-12-22T04:32:42"
-        },
-        {
-          "title": "회삿돈으로 600억 뉴욕 주택 사주 일가에… 2.8조 역외 탈세 혐의 기업 35곳 등 조사",
-          "link": "https://n.news.naver.com/mnews/article/020/0003771474?sid=102",
-          "published_at": "2026-12-22T04:32:58"
-        },
-        {
-          "title": "‘우리 벌써 졸업했어요’",
-          "link": "https://n.news.naver.com/mnews/article/020/0003771475?sid=102",
-          "published_at": "2026-12-22T04:33:00"
-        },
-        {
-          "title": "신약 개발부터 금융-AI까지… 서울, 양자산업 키운다",
-          "link": "https://n.news.naver.com/mnews/article/020/0003771481?sid=102",
-          "published_at": "2026-12-22T04:33:14"
-        },
-        {
-          "title": "둘 중 어떤 게 진짜 커피그라인더일까",
-          "link": "https://n.news.naver.com/mnews/article/020/0003771482?sid=102",
-          "published_at": "2026-12-22T04:33:17"
-        },
-        {
-          "title": "“광명에 5만 석 돔구장을” 11개 지자체 지지 선언",
-          "link": "https://n.news.naver.com/mnews/article/020/0003771483?sid=102",
-          "published_at": "2026-12-22T04:33:19"
-        },
-        {
-          "title": "아라가야 옛 도읍 함안, 경남 첫 고도 지정",
-          "link": "https://n.news.naver.com/mnews/article/020/0003771484?sid=102",
-          "published_at": "2026-12-22T04:33:22"
-        },
-        {
-          "title": "‘부캉이’ 연말 이모티콘 16종 무료 배포",
-          "link": "https://n.news.naver.com/mnews/article/020/0003771485?sid=102",
-          "published_at": "2026-12-22T04:33:24"
-        },
-        {
-          "title": "금오산 케이블카 타고 새해 아침 만난다",
-          "link": "https://n.news.naver.com/mnews/article/020/0003771486?sid=102",
-          "published_at": "2026-12-22T04:33:26"
-        },
-        {
-          "title": "지식재산처, 정책 혁신 이끈 직원 17명 포상",
-          "link": "https://n.news.naver.com/mnews/article/020/0003771490?sid=102",
-          "published_at": "2026-12-22T04:33:36"
+          "title": "얼음조각광장에 놀이기구 타러오세요",
+          "link": "https://n.news.naver.com/mnews/article/020/0003771489?sid=102",
+          "published_at": "2026-12-22T04:33:34"
         },
         {
           "title": "도서관에 재즈 선율… 시민 6400명 찾았다",
@@ -400,16 +220,6 @@
           "published_at": "2026-12-22T04:33:45"
         },
         {
-          "title": "[인천판/게시판]인천 外",
-          "link": "https://n.news.naver.com/mnews/article/020/0003771496?sid=102",
-          "published_at": "2026-12-22T04:33:49"
-        },
-        {
-          "title": "대장홍대선 청라 연장 자체 타당성조사",
-          "link": "https://n.news.naver.com/mnews/article/020/0003771497?sid=102",
-          "published_at": "2026-12-22T04:33:51"
-        },
-        {
           "title": "“구미 낙동강공원에 ‘눈썰매’ 타러오세요”",
           "link": "https://n.news.naver.com/mnews/article/020/0003771499?sid=102",
           "published_at": "2026-12-22T04:33:55"
@@ -420,24 +230,9 @@
           "published_at": "2026-12-22T04:34:00"
         },
         {
-          "title": "“대통령 동문께 묻습니다, 후배에 이정표가 될수 있겠습니까”",
-          "link": "https://n.news.naver.com/mnews/article/020/0003771503?sid=102",
-          "published_at": "2026-12-22T04:34:05"
-        },
-        {
-          "title": "철근 2개를 1개로… GTX 삼성역 도면-시공 부실",
-          "link": "https://n.news.naver.com/mnews/article/020/0003771504?sid=102",
-          "published_at": "2026-12-22T04:34:08"
-        },
-        {
-          "title": "AI 커닝 ‘함정문제’에 기말고사 120명 덜미",
-          "link": "https://n.news.naver.com/mnews/article/020/0003771506?sid=102",
-          "published_at": "2026-12-22T04:34:14"
-        },
-        {
-          "title": "단 19초… 열네살의 SNS, ‘급전’ 검색 뒤 불법사채가 떴다[히어로콘텐츠/잠식②-上]",
-          "link": "https://n.news.naver.com/mnews/article/020/0003771507?sid=102",
-          "published_at": "2026-12-22T04:34:16"
+          "title": "“어둠 가르는 빛엔 종교 이름 없어, 우리는 하나”",
+          "link": "https://n.news.naver.com/mnews/article/020/0003771511?sid=102",
+          "published_at": "2026-12-22T04:34:25"
         },
         {
           "title": "SNS의 좀비 알고리즘, 지워도 또… “안전 기능은 연극이었다”[히어로콘텐츠/잠식②-下]",
@@ -450,51 +245,41 @@
           "published_at": "2026-12-22T04:34:50"
         },
         {
-          "title": "“세상과 유리된 신앙은 의미 없어, 韓교회 본질 찾아야”",
-          "link": "https://n.news.naver.com/mnews/article/020/0003771521?sid=102",
-          "published_at": "2026-12-22T04:34:56"
-        },
-        {
-          "title": "“한 장소에 깃든 다른 기억, 그 ‘선율’에 귀 기울여”",
-          "link": "https://n.news.naver.com/mnews/article/020/0003771522?sid=102",
-          "published_at": "2026-12-22T04:34:58"
-        },
-        {
-          "title": "서울 도시경쟁력 ‘톱5’… “파리 잡고 톱3” 도전장",
-          "link": "https://n.news.naver.com/mnews/article/020/0003771527?sid=102",
-          "published_at": "2026-12-22T04:35:13"
-        },
-        {
-          "title": "강남-마곡 등 ‘미리내집’ 823채 입주자 모집",
-          "link": "https://n.news.naver.com/mnews/article/020/0003771528?sid=102",
-          "published_at": "2026-12-22T04:35:16"
-        },
-        {
-          "title": "“굿즈 증정-기부 구독… 즐겁게 이어지는 나눔문화 만들 것”",
-          "link": "https://n.news.naver.com/mnews/article/020/0003771529?sid=102",
-          "published_at": "2026-12-22T04:35:18"
-        },
-        {
           "title": "광주∼강진, 고속도로 타고 30분대에 간다",
           "link": "https://n.news.naver.com/mnews/article/020/0003771530?sid=102",
           "published_at": "2026-12-22T04:35:21"
         },
         {
-          "title": "제주, 우박 피해 농가에 63억6000만 원 긴급 지원",
-          "link": "https://n.news.naver.com/mnews/article/020/0003771531?sid=102",
-          "published_at": "2026-12-22T04:35:23"
+          "title": "미디어아트로 재탄생한 전통 민화",
+          "link": "https://n.news.naver.com/mnews/article/020/0003771532?sid=102",
+          "published_at": "2026-12-22T04:35:25"
+        },
+        {
+          "title": "국민 40% “AI가 일자리 줄일 것”… 절반은 “신입 채용 유지해야”",
+          "link": "https://n.news.naver.com/mnews/article/020/0003771534?sid=102",
+          "published_at": "2026-12-22T04:35:31"
+        },
+        {
+          "title": "[속보]연세대 학생총회, ‘조희대 탄핵 규탄’ 결의안 가결…찬성률 97.6%",
+          "link": "https://n.news.naver.com/mnews/article/020/0003771537?sid=102",
+          "published_at": "2026-12-22T06:32:15"
+        },
+        {
+          "title": "연세대 밤샘 총회, ‘曺탄핵 규탄’ 결의…찬성률 97.6%",
+          "link": "https://n.news.naver.com/mnews/article/020/0003771538?sid=102",
+          "published_at": "2026-12-22T06:46:11"
         }
       ]
     },
     {
       "key": "hani",
       "name": "한겨레",
-      "count": 5,
+      "count": 4,
       "articles": [
         {
-          "title": "은박 담요 덮고 기말 과제하며…중앙대 학생총회 1500명 넘겨",
-          "link": "https://n.news.naver.com/mnews/article/028/0002837915?sid=102",
-          "published_at": "2026-12-21T20:00:06"
+          "title": "수원고법 판사들 “대법원장 탄핵으로 사법·재판 독립 위협받아”",
+          "link": "https://n.news.naver.com/mnews/article/028/0002837918?sid=102",
+          "published_at": "2026-12-21T20:26:08"
         },
         {
           "title": "‘이 대통령 모교’ 중앙대 학생총회 개의…조희대 탄핵 논의",
@@ -507,31 +292,36 @@
           "published_at": "2026-12-21T23:26:18"
         },
         {
-          "title": "AI 질주 이면엔 ‘유령 노동’…임금 4억 체불로 드러나",
-          "link": "https://n.news.naver.com/mnews/article/028/0002837929?sid=102",
-          "published_at": "2026-12-22T05:02:16"
-        },
-        {
-          "title": "연세대도 대법원장 탄핵 규탄 결의…고려대·중앙대 등 이어",
-          "link": "https://n.news.naver.com/mnews/article/028/0002837934?sid=102",
-          "published_at": "2026-12-22T06:54:09"
+          "title": "조희대 쪽 “탄핵소추권 남용, 각하해야”…민주당 “국회 권한” 반박",
+          "link": "https://n.news.naver.com/mnews/article/028/0002837924?sid=102",
+          "published_at": "2026-12-21T23:28:19"
         }
       ]
     },
     {
       "key": "khan",
       "name": "경향신문",
-      "count": 17,
+      "count": 20,
       "articles": [
         {
-          "title": "원로 언론인 심상기, 33억원 기부…‘한국판 퓰리처상’ 만든다",
-          "link": "https://n.news.naver.com/mnews/article/032/0003490350?sid=102",
-          "published_at": "2026-12-21T20:11:05"
+          "title": "3164명 모여야 되는데···부산대 ‘탄핵 규탄’ 학생총회 열어",
+          "link": "https://n.news.naver.com/mnews/article/032/0003490332?sid=102",
+          "published_at": "2026-12-21T19:15:00"
         },
         {
-          "title": "식어가던 ‘숯가마’ 다시 활활…관광명소 변신, 지역경제 데운다",
-          "link": "https://n.news.naver.com/mnews/article/032/0003490379?sid=102",
-          "published_at": "2026-12-21T20:44:00"
+          "title": "‘세계 최초 CDMA 상용화’ 이끈 윤동윤 전 장관 별세",
+          "link": "https://n.news.naver.com/mnews/article/032/0003490347?sid=102",
+          "published_at": "2026-12-21T20:11:02"
+        },
+        {
+          "title": "한국신문협회 광고협의회장에 노석철 국민일보 대외협력국장",
+          "link": "https://n.news.naver.com/mnews/article/032/0003490348?sid=102",
+          "published_at": "2026-12-21T20:11:03"
+        },
+        {
+          "title": "GTX-A, ‘철근 보강’ 삼성역 무정차로 내년 5월 전 구간 연결",
+          "link": "https://n.news.naver.com/mnews/article/032/0003490361?sid=102",
+          "published_at": "2026-12-21T20:26:01"
         },
         {
           "title": "부산시, 외국인 방문 500만명 시대…지역 관광업계는 웃지 못하는 까닭",
@@ -539,29 +329,44 @@
           "published_at": "2026-12-21T20:44:01"
         },
         {
-          "title": "사람 안 사는 집이 화재·동파 더 위험…종로 곳곳 살피는 ‘빈집 안전살핌이’",
-          "link": "https://n.news.naver.com/mnews/article/032/0003490381?sid=102",
-          "published_at": "2026-12-21T20:44:02"
-        },
-        {
-          "title": "한강 눈썰매장, 크리스마스엔 못 탄다",
-          "link": "https://n.news.naver.com/mnews/article/032/0003490382?sid=102",
-          "published_at": "2026-12-21T20:45:00"
-        },
-        {
           "title": "서울시, 어린이 제품 피해 소비자에 손해배상 청구 등 지원",
           "link": "https://n.news.naver.com/mnews/article/032/0003490383?sid=102",
           "published_at": "2026-12-21T20:45:01"
         },
         {
-          "title": "인권위 “친조부모만 경조휴가 주는 건 차별”",
-          "link": "https://n.news.naver.com/mnews/article/032/0003490385?sid=102",
-          "published_at": "2026-12-21T20:46:02"
+          "title": "흩날리는 겨울 정취[포토뉴스]",
+          "link": "https://n.news.naver.com/mnews/article/032/0003490388?sid=102",
+          "published_at": "2026-12-21T20:46:01"
         },
         {
           "title": "‘미세먼지 나쁨’ 예보로 응급의료비 연 1000억 아꼈다",
           "link": "https://n.news.naver.com/mnews/article/032/0003490386?sid=102",
           "published_at": "2026-12-21T20:46:03"
+        },
+        {
+          "title": "출근길 서강대교 마비시킨 고공시위[포토뉴스]",
+          "link": "https://n.news.naver.com/mnews/article/032/0003490404?sid=102",
+          "published_at": "2026-12-21T20:51:01"
+        },
+        {
+          "title": "“서해 피격 수사 과정서 검찰권 남용”…법무부 검찰미래위 첫 결론",
+          "link": "https://n.news.naver.com/mnews/article/032/0003490390?sid=102",
+          "published_at": "2026-12-21T20:51:02"
+        },
+        {
+          "title": "구인난 속 닻 올린 조작기소 특검 “결론 정해놓고 수사 임하지 않을 것”",
+          "link": "https://n.news.naver.com/mnews/article/032/0003490391?sid=102",
+          "published_at": "2026-12-21T20:51:03"
+        },
+        {
+          "title": "쇠사슬 묶어 장애 아동 숨지게 한 목사, 1심서 징역 12년",
+          "link": "https://n.news.naver.com/mnews/article/032/0003490392?sid=102",
+          "published_at": "2026-12-21T20:52:00"
+        },
+        {
+          "title": "주 75시간14분 일해도 ‘수당 없음’…‘심야소집’ DL이앤씨의 ‘심야혹사’",
+          "link": "https://n.news.naver.com/mnews/article/032/0003490393?sid=102",
+          "published_at": "2026-12-21T20:52:01"
         },
         {
           "title": "여당 “조희대 12·3 성명서 등 자료 제출” 요구…대법 “탄핵심판 당사자, 직권·권력 남용” 반발",
@@ -584,36 +389,26 @@
           "published_at": "2026-12-21T21:02:01"
         },
         {
-          "title": "온라인서 현장으로…이 대통령 모교 중앙대도 ‘탄핵 규탄 총회’",
-          "link": "https://n.news.naver.com/mnews/article/032/0003490416?sid=102",
-          "published_at": "2026-12-21T22:03:00"
+          "title": "[속보]‘이 대통령 모교’ 중앙대 13년만에 학생총회…2458명 채워 ‘탄핵 규탄’ 상정",
+          "link": "https://n.news.naver.com/mnews/article/032/0003490405?sid=102",
+          "published_at": "2026-12-21T21:10:00"
         },
         {
-          "title": "자정 직전 정족수 넘겨…부산대 학생총회 개회 ‘지역 대학 첫 테이프’",
-          "link": "https://n.news.naver.com/mnews/article/032/0003490419?sid=102",
-          "published_at": "2026-12-21T23:27:00"
-        },
-        {
-          "title": "‘이 대통령 모교’ 중앙대, 학생총회 열고 ‘조희대 탄핵 규탄’ 가결···찬성률 89.9%",
-          "link": "https://n.news.naver.com/mnews/article/032/0003490420?sid=102",
-          "published_at": "2026-12-21T23:55:00"
-        },
-        {
-          "title": "[속보]연세대도 자정넘어 학생총회 개의…조희대 탄핵소추 규탄",
+          "title": "[속보]연세대도 자정넘어 학생총회 개의…“조희대 탄핵소추 규탄” 가결",
           "link": "https://n.news.naver.com/mnews/article/032/0003490422?sid=102",
           "published_at": "2026-12-22T01:22:00"
         },
         {
-          "title": "AI 시대 ‘줄 세우기’를 다시 묻는 대학···“정해진 문제 푸는 ‘결과’보다, 좋은 질문 찾는 ‘과정’에 점수를”[교육의 재발명①]",
-          "link": "https://n.news.naver.com/mnews/article/032/0003490426?sid=102",
-          "published_at": "2026-12-22T05:00:01"
+          "title": "전문가 “유럽 극우 부상은 기존 좌·우 정당 약화 탓···극우 의제 끌어오지 말아야”[유럽 극우의 부상]",
+          "link": "https://n.news.naver.com/mnews/article/032/0003490430?sid=102",
+          "published_at": "2026-12-22T06:00:02"
         }
       ]
     },
     {
       "key": "hankookilbo",
       "name": "한국일보",
-      "count": 11,
+      "count": 10,
       "articles": [
         {
           "title": "'동남권 엔진룸'에 불붙인다…AI·원전·우주항공 승부수",
@@ -621,9 +416,9 @@
           "published_at": "2026-12-21T19:01:08"
         },
         {
-          "title": "수원고법 판사들도 \"대법원장 탄핵소추 깊은 우려\"… 사법 독립 강조",
-          "link": "https://n.news.naver.com/mnews/article/469/0000972816?sid=102",
-          "published_at": "2026-12-21T19:24:17"
+          "title": "닻 올린 조작기소 특검 \"1호 사건 없다… 수사 절차 위반 엄격하게 볼 것\"",
+          "link": "https://n.news.naver.com/mnews/article/469/0000972819?sid=102",
+          "published_at": "2026-12-21T20:01:08"
         },
         {
           "title": "조희대 측 132쪽 답변서 제출 \"헌법 수호가 아닌 정치적 목적 소추... 각하돼야\"",
@@ -631,29 +426,24 @@
           "published_at": "2026-12-21T21:01:11"
         },
         {
-          "title": "배석판사 합의없이 변론 당일 실형 선고… 대법원, 파기환송",
-          "link": "https://n.news.naver.com/mnews/article/469/0000972824?sid=102",
-          "published_at": "2026-12-21T21:52:12"
+          "title": "'함정 문항'에 걸렸다… 고려대 기말고사 'AI커닝' 최소 164명 적발",
+          "link": "https://n.news.naver.com/mnews/article/469/0000972822?sid=102",
+          "published_at": "2026-12-21T21:24:15"
         },
         {
-          "title": "부산대, 조희대 탄핵소추 규탄 학생총회 개의 정족수 넘겼다",
-          "link": "https://n.news.naver.com/mnews/article/469/0000972829?sid=102",
-          "published_at": "2026-12-21T23:16:19"
+          "title": "檢미래위 \"서해 사건 기소는 권한남용\"… 李대통령 사건 '공소취소' 길 열리나",
+          "link": "https://n.news.naver.com/mnews/article/469/0000972837?sid=102",
+          "published_at": "2026-12-22T04:30:18"
         },
         {
-          "title": "\"용기 없는 그 순수함과 진정성만으로도 채널 시작할 동력이 된다\"",
-          "link": "https://n.news.naver.com/mnews/article/469/0000972840?sid=102",
-          "published_at": "2026-12-22T04:30:25"
+          "title": "\"학생총회요? 안 갔습니다\"... '탄핵 시국' 달아오른 대학가, 또 다른 목소리들",
+          "link": "https://n.news.naver.com/mnews/article/469/0000972846?sid=102",
+          "published_at": "2026-12-22T04:31:14"
         },
         {
-          "title": "[기억할 오늘] 군사쿠데타 덕(?)에 드러난 대륙 차원의 국가범죄",
-          "link": "https://n.news.naver.com/mnews/article/469/0000972844?sid=102",
-          "published_at": "2026-12-22T04:30:39"
-        },
-        {
-          "title": "10대 1 경쟁 뚫고 DDP서 '쿨쿨'… 179명의 이색 겨울잠 대결 [현장]",
-          "link": "https://n.news.naver.com/mnews/article/469/0000972850?sid=102",
-          "published_at": "2026-12-22T04:31:26"
+          "title": "쓰레기 수거차 없는 세종의 실험… 305억 원짜리 책임 공방으로",
+          "link": "https://n.news.naver.com/mnews/article/469/0000972851?sid=102",
+          "published_at": "2026-12-22T04:31:31"
         },
         {
           "title": "[36.5˚C] '안녕들 하십니까' 13년, 달라진 것은",
@@ -666,7 +456,7 @@
           "published_at": "2026-12-22T04:31:36"
         },
         {
-          "title": "연세대, 밤샘 토론 끝 학생총회서 대법원장 탄핵소추 규탄 결의안 가결… 찬성 97.63%",
+          "title": "영하 추위 뚫고 연대생 2,780명 모였다… 대법원장 탄핵소추 규탄 결의안 가결",
           "link": "https://n.news.naver.com/mnews/article/469/0000972854?sid=102",
           "published_at": "2026-12-22T04:45:01"
         }
@@ -675,7 +465,7 @@
     {
       "key": "kmib",
       "name": "국민일보",
-      "count": 16,
+      "count": 17,
       "articles": [
         {
           "title": "대학생 95% “탄핵 반대”…23일 대학생 총궐기, 시민 참여 가능",
@@ -693,24 +483,14 @@
           "published_at": "2026-12-21T19:09:08"
         },
         {
-          "title": "[포토] “졸업이다!” 자축 셀카",
-          "link": "https://n.news.naver.com/mnews/article/005/0001892583?sid=102",
-          "published_at": "2026-12-21T19:09:10"
-        },
-        {
-          "title": "‘30분 우박 폭탄’ 맞은 서귀포… 제주도, 63억 긴급 지원",
-          "link": "https://n.news.naver.com/mnews/article/005/0001892584?sid=102",
-          "published_at": "2026-12-21T19:09:12"
+          "title": "정부도 없애려던 노무사 3차 면접서 7명 탈락… 전원 불복",
+          "link": "https://n.news.naver.com/mnews/article/005/0001892586?sid=102",
+          "published_at": "2026-12-21T19:10:14"
         },
         {
           "title": "사드 정보 반대단체에 유출 정의용·정경두 1심 선고유예",
           "link": "https://n.news.naver.com/mnews/article/005/0001892587?sid=102",
           "published_at": "2026-12-21T19:11:07"
-        },
-        {
-          "title": "[단독] 소년재판 ‘6호 청소년’ 돌볼 보호치료시설, 8곳 모두 의사 ‘0명’",
-          "link": "https://n.news.naver.com/mnews/article/005/0001892588?sid=102",
-          "published_at": "2026-12-21T19:12:08"
         },
         {
           "title": "서울행정법원 반대 대열 합류…“재판 이유로 대법원장 탄핵 반대”",
@@ -723,6 +503,26 @@
           "published_at": "2026-12-21T19:35:08"
         },
         {
+          "title": "[포토] 검은 넥타이 맨 법관 대표들, 공동 입장문 발표",
+          "link": "https://n.news.naver.com/mnews/article/005/0001892592?sid=102",
+          "published_at": "2026-12-21T19:38:16"
+        },
+        {
+          "title": "조희대 측 “헌법수호 아닌 정치적 목적 탄핵… 각하해 달라”",
+          "link": "https://n.news.naver.com/mnews/article/005/0001892594?sid=102",
+          "published_at": "2026-12-21T19:42:16"
+        },
+        {
+          "title": "중앙대 학생총회 개의…대법원장 탄핵 규탄 논의",
+          "link": "https://n.news.naver.com/mnews/article/005/0001892605?sid=102",
+          "published_at": "2026-12-21T21:08:17"
+        },
+        {
+          "title": "낙동강 수질 개선에 돈 내고… 깨끗한 물 비용도 부산 몫?",
+          "link": "https://n.news.naver.com/mnews/article/005/0001892614?sid=102",
+          "published_at": "2026-12-21T21:47:09"
+        },
+        {
           "title": "검은 넥타이 매고… 더 강경해진 전법대 “깊은 우려와 유감”",
           "link": "https://n.news.naver.com/mnews/article/005/0001892617?sid=102",
           "published_at": "2026-12-21T23:08:18"
@@ -731,16 +531,6 @@
           "title": "[포토] 개의 정족수 채운 중앙대 학생총회",
           "link": "https://n.news.naver.com/mnews/article/005/0001892618?sid=102",
           "published_at": "2026-12-21T23:21:06"
-        },
-        {
-          "title": "고려대 이어 중앙대도 조희대 탄핵소추 규탄 결의안 가결",
-          "link": "https://n.news.naver.com/mnews/article/005/0001892620?sid=102",
-          "published_at": "2026-12-21T23:24:19"
-        },
-        {
-          "title": "AI로 교사 속이는 학생들… 출결 서류 조작 다수 적발",
-          "link": "https://n.news.naver.com/mnews/article/005/0001892622?sid=102",
-          "published_at": "2026-12-21T23:57:06"
         },
         {
           "title": "“내란 세력의 아바타” 후배들 향한 선배들 막말… 세대 갈등 조짐",
@@ -753,6 +543,11 @@
           "published_at": "2026-12-22T01:27:06"
         },
         {
+          "title": "들불처럼 번지는 탄핵 규탄… 중앙대 이어 부산대·연세대까지",
+          "link": "https://n.news.naver.com/mnews/article/005/0001892675?sid=102",
+          "published_at": "2026-12-22T05:23:08"
+        },
+        {
           "title": "[속보] 연대 학생총회, 조희대 대법원장 탄핵소추 규탄 결의",
           "link": "https://n.news.naver.com/mnews/article/005/0001892681?sid=102",
           "published_at": "2026-12-22T06:36:09"
@@ -762,12 +557,37 @@
     {
       "key": "munhwa",
       "name": "문화일보",
-      "count": 8,
+      "count": 20,
       "articles": [
+        {
+          "title": "“시국선언 대학생을 ‘뉴86’으로 조롱…가진 것 잃을까 무섭나” 원희룡의 말",
+          "link": "https://n.news.naver.com/mnews/article/021/0002841620?sid=102",
+          "published_at": "2026-12-21T21:54:19"
+        },
+        {
+          "title": "교회 탈출해 “학대 당한다” 알렸는데도…결국 쇠사슬에 묶여 사망한 11세 아동",
+          "link": "https://n.news.naver.com/mnews/article/021/0002841622?sid=102",
+          "published_at": "2026-12-21T22:24:09"
+        },
         {
           "title": "[속보]‘李대통령 모교’ 중앙대도 대법원장 탄핵규탄 결의안 89.9% 찬성 가결",
           "link": "https://n.news.naver.com/mnews/article/021/0002841625?sid=102",
           "published_at": "2026-12-21T23:36:19"
+        },
+        {
+          "title": "[속보]연세대도 ‘정족수 2710명’ 채워 학생총회 개의",
+          "link": "https://n.news.naver.com/mnews/article/021/0002841628?sid=102",
+          "published_at": "2026-12-22T01:03:09"
+        },
+        {
+          "title": "부산대 학생총회, ‘3487명 찬성’ 대법원장 탄핵 규탄안 가결",
+          "link": "https://n.news.naver.com/mnews/article/021/0002841629?sid=102",
+          "published_at": "2026-12-22T01:50:10"
+        },
+        {
+          "title": "‘어떻게 이런말을’…블로그에 ‘변사사건 희화화’ 글 올린 경찰, 불송치",
+          "link": "https://n.news.naver.com/mnews/article/021/0002841630?sid=102",
+          "published_at": "2026-12-22T04:57:11"
         },
         {
           "title": "이제는 서울대다…오늘 오후 6시 30분 曺 탄핵 규탄 학생총회",
@@ -775,14 +595,29 @@
           "published_at": "2026-12-22T05:44:16"
         },
         {
+          "title": "중앙대 안성캠도 曺 탄핵 규탄 결의…97.2% 탄핵 반대",
+          "link": "https://n.news.naver.com/mnews/article/021/0002841633?sid=102",
+          "published_at": "2026-12-22T05:53:12"
+        },
+        {
+          "title": "진중권 “중앙대·부산대 대단…이 나라, 희망 남아있다”",
+          "link": "https://n.news.naver.com/mnews/article/021/0002841636?sid=102",
+          "published_at": "2026-12-22T06:11:07"
+        },
+        {
+          "title": "마포구, 먹거리 나눔으로 복지 사각지대 발굴…‘그냥드림’ 전국 최우수",
+          "link": "https://n.news.naver.com/mnews/article/021/0002841638?sid=102",
+          "published_at": "2026-12-22T06:34:20"
+        },
+        {
           "title": "에스엘이충곤재단, 대구사회복지모금회에 15억 기부… 누적 107억",
           "link": "https://n.news.naver.com/mnews/article/021/0002841639?sid=102",
           "published_at": "2026-12-22T06:35:12"
         },
         {
-          "title": "조합원 분양 공고 19일 단축…동대문구 청량리6구역, 서울시 모범조합 선정",
-          "link": "https://n.news.naver.com/mnews/article/021/0002841641?sid=102",
-          "published_at": "2026-12-22T06:35:16"
+          "title": "동대문구, 청소년 태권도 시범단 창단…국기원 시범단 출신 지도진 합류",
+          "link": "https://n.news.naver.com/mnews/article/021/0002841642?sid=102",
+          "published_at": "2026-12-22T06:35:18"
         },
         {
           "title": "경기중기청, 폴리텍대와 손잡고 중기 AI 전환 돕는다",
@@ -795,6 +630,16 @@
           "published_at": "2026-12-22T06:36:14"
         },
         {
+          "title": "[속보]어둠깨운 새벽6시, 연세대 탄핵 규탄안 가결…밤샘토론 끝 찬성 97.6%",
+          "link": "https://n.news.naver.com/mnews/article/021/0002841645?sid=102",
+          "published_at": "2026-12-22T06:36:16"
+        },
+        {
+          "title": "부산대생 3500여 명 ‘조희대 탄핵소추 규탄’ 결의…부경대도 학생총회·총투표 검토",
+          "link": "https://n.news.naver.com/mnews/article/021/0002841646?sid=102",
+          "published_at": "2026-12-22T06:36:21"
+        },
+        {
           "title": "서울 아파트 매매 26.7%↓…동북권 집값 상승률 강남권의 7배",
           "link": "https://n.news.naver.com/mnews/article/021/0002841650?sid=102",
           "published_at": "2026-12-22T06:42:15"
@@ -803,18 +648,53 @@
           "title": "서초구, 예술의전당 앞 ‘아쿠아아트 육교’에 22년 만에 엘리베이터 설치",
           "link": "https://n.news.naver.com/mnews/article/021/0002841651?sid=102",
           "published_at": "2026-12-22T06:42:17"
+        },
+        {
+          "title": "부산회생법원 판사들 “대법원장 탄핵소추, 공정한 재판받을 국민 권리 침해 우려”…부산 법원 첫 공동 입장",
+          "link": "https://n.news.naver.com/mnews/article/021/0002841652?sid=102",
+          "published_at": "2026-12-22T06:43:12"
+        },
+        {
+          "title": "광진구, 구립경로당 10곳에 주방기구 살균·소독기 설치",
+          "link": "https://n.news.naver.com/mnews/article/021/0002841655?sid=102",
+          "published_at": "2026-12-22T06:54:14"
         }
       ]
     },
     {
       "key": "mk",
       "name": "매일경제",
-      "count": 5,
+      "count": 12,
       "articles": [
+        {
+          "title": "서울행정법원 “재판 이유로 한 대법원장 탄핵소추 단호히 반대”",
+          "link": "https://n.news.naver.com/mnews/article/009/0005780945?sid=102",
+          "published_at": "2026-12-21T19:20:08"
+        },
+        {
+          "title": "“남양을 사유재산처럼 운영”…홍원식 前회장, 2심서 징역 5년 법정구속",
+          "link": "https://n.news.naver.com/mnews/article/009/0005780946?sid=102",
+          "published_at": "2026-12-21T19:31:06"
+        },
+        {
+          "title": "한수원 월성원전 이돈국 본부장 취임... “신뢰받는 원전 만들 것”",
+          "link": "https://n.news.naver.com/mnews/article/009/0005780948?sid=102",
+          "published_at": "2026-12-21T19:52:08"
+        },
+        {
+          "title": "‘8뉴스’ 앵커 교체에 뒷말 무성…SBS “지난달 내부 개편 완료”",
+          "link": "https://n.news.naver.com/mnews/article/009/0005780950?sid=102",
+          "published_at": "2026-12-21T20:09:08"
+        },
         {
           "title": "에코백에 맞은 한동훈 “그냥 안 넘긴다”…70대 여성 처벌 의사 전달",
           "link": "https://n.news.naver.com/mnews/article/009/0005780953?sid=102",
           "published_at": "2026-12-21T20:46:08"
+        },
+        {
+          "title": "수능 끝낸 고3의 비극…횡단보도 건너다 우회전 레미콘에 치여 숨져",
+          "link": "https://n.news.naver.com/mnews/article/009/0005780957?sid=102",
+          "published_at": "2026-12-21T21:03:09"
         },
         {
           "title": "이 대통령 모교서도 학생총회 정족수 채웠다…운영위 “정치인 방문 사양”",
@@ -822,7 +702,12 @@
           "published_at": "2026-12-21T21:29:09"
         },
         {
-          "title": "[속보] 이 대통령 모교 중앙대, 학생총회서 ‘대법원장 탄핵 규탄’ 결의안 가결",
+          "title": "AI 잡으려 ‘풀 수 없는 문제’ 냈더니…고려대생 120명 사용 인정",
+          "link": "https://n.news.naver.com/mnews/article/009/0005780963?sid=102",
+          "published_at": "2026-12-21T22:10:09"
+        },
+        {
+          "title": "이 대통령 모교 중앙대, 학생총회서 ‘대법원장 탄핵 규탄’ 결의안 가결",
           "link": "https://n.news.naver.com/mnews/article/009/0005780967?sid=102",
           "published_at": "2026-12-21T23:17:10"
         },
@@ -830,6 +715,11 @@
           "title": "부모 싸움하자 칼 든 아들…아버지 사망, 다친 어머니는 선처 호소",
           "link": "https://n.news.naver.com/mnews/article/009/0005780968?sid=102",
           "published_at": "2026-12-21T23:20:15"
+        },
+        {
+          "title": "표결방해 논란속 연세대 밤샘 학생총회…6시간만에 ‘탄핵규탄’ 가결",
+          "link": "https://n.news.naver.com/mnews/article/009/0005780976?sid=102",
+          "published_at": "2026-12-22T06:29:09"
         },
         {
           "title": "“AI가 코딩하자 신입 자리가 사라졌다”…기술직 채용 29%↓",
@@ -841,22 +731,12 @@
     {
       "key": "hankyung",
       "name": "한국경제",
-      "count": 11,
+      "count": 12,
       "articles": [
-        {
-          "title": "[속보] 서울행정법원 \"재판 이유로 대법원장 탄핵소추, 단호히 반대\"",
-          "link": "https://n.news.naver.com/mnews/article/015/0005368252?sid=102",
-          "published_at": "2026-12-21T19:09:11"
-        },
         {
           "title": "1.3m 눈에 묻힌 설악산…64명 투입해 탐방로 27㎞ 뚫었다 [영상]",
           "link": "https://n.news.naver.com/mnews/article/015/0005368258?sid=102",
           "published_at": "2026-12-21T19:47:11"
-        },
-        {
-          "title": "\"쿠팡만 하는 게 아닌데\"…무료배달 ‘끼워팔기’ 재심사 쟁점은 [권용훈의 트렌드워치]",
-          "link": "https://n.news.naver.com/mnews/article/015/0005368261?sid=102",
-          "published_at": "2026-12-21T20:01:10"
         },
         {
           "title": "[포토] 잔디광장 줄지어 선 중앙대생…정족수 2384명 모여야...",
@@ -864,9 +744,14 @@
           "published_at": "2026-12-21T20:11:07"
         },
         {
-          "title": "김상욱 “고대 후배들 자랑스럽다…대법원장 탄핵 신중했어야”",
-          "link": "https://n.news.naver.com/mnews/article/015/0005368263?sid=102",
-          "published_at": "2026-12-21T20:16:18"
+          "title": "【인사】경북도 4급이상",
+          "link": "https://n.news.naver.com/mnews/article/015/0005368264?sid=102",
+          "published_at": "2026-12-21T20:26:09"
+        },
+        {
+          "title": "음성 제약업체서 폐유기용제 300ℓ 누출…방제 작업 중",
+          "link": "https://n.news.naver.com/mnews/article/015/0005368269?sid=102",
+          "published_at": "2026-12-21T20:35:15"
         },
         {
           "title": "'함께 자라는 교실'…포스코 나서자 특수학급 교실이 바뀌었다",
@@ -874,9 +759,24 @@
           "published_at": "2026-12-21T21:09:12"
         },
         {
+          "title": "\"AI로 병원 진단서 위조\"…올해만 학교 208곳 적발",
+          "link": "https://n.news.naver.com/mnews/article/015/0005368273?sid=102",
+          "published_at": "2026-12-21T21:12:18"
+        },
+        {
+          "title": "계엄 때 무산됐던 중앙대 학생총회…4시간26분 만에 정족수 충족",
+          "link": "https://n.news.naver.com/mnews/article/015/0005368275?sid=102",
+          "published_at": "2026-12-21T21:24:18"
+        },
+        {
           "title": "미성년 여친 감금·성폭행 20대…\"저항하지 않았다\" 주장에도 '실형'",
           "link": "https://n.news.naver.com/mnews/article/015/0005368278?sid=102",
           "published_at": "2026-12-21T21:28:12"
+        },
+        {
+          "title": "\"난 아냐, 전부 AI가 했지\"…공무원 5시간 괴롭혀놓고 '자랑글'",
+          "link": "https://n.news.naver.com/mnews/article/015/0005368281?sid=102",
+          "published_at": "2026-12-21T22:03:12"
         },
         {
           "title": "선관위 특검, 허철훈 재소환 조사 종료…11시간30분만에 종료",
@@ -892,29 +792,14 @@
           "title": "130명이 2384명 되기까지…'대통령 모교' 9시간의 기록 [현장+]",
           "link": "https://n.news.naver.com/mnews/article/015/0005368288?sid=102",
           "published_at": "2026-12-21T23:20:20"
-        },
-        {
-          "title": "[속보] 연세대 학생총회, 대법원장 탄핵소추 규탄 결의안 가결",
-          "link": "https://n.news.naver.com/mnews/article/015/0005368315?sid=102",
-          "published_at": "2026-12-22T06:24:17"
         }
       ]
     },
     {
       "key": "yna",
       "name": "연합뉴스",
-      "count": 85,
+      "count": 80,
       "articles": [
-        {
-          "title": "안성 단독주택서 불…거동 불편 80대 남성 숨져",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512519?sid=102",
-          "published_at": "2026-12-21T19:02:59"
-        },
-        {
-          "title": "[속보] 서울행정법원 \"재판 이유로 한 대법원장 탄핵소추 단호히 반대\"",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512520?sid=102",
-          "published_at": "2026-12-21T19:04:51"
-        },
         {
           "title": "대법원장 탄핵소추 결의안 논의…부산대 긴 줄",
           "link": "https://n.news.naver.com/mnews/article/001/0016512521?sid=102",
@@ -926,54 +811,34 @@
           "published_at": "2026-12-21T19:05:29"
         },
         {
-          "title": "교문 밖까지 이어진 줄",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512523?sid=102",
-          "published_at": "2026-12-21T19:05:47"
-        },
-        {
-          "title": "부산대 학생총회 입장 줄",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512524?sid=102",
-          "published_at": "2026-12-21T19:06:00"
-        },
-        {
-          "title": "부산대 학생총회 입장 줄",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512525?sid=102",
-          "published_at": "2026-12-21T19:06:09"
-        },
-        {
-          "title": "부산대 학생총회 입장 줄",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512526?sid=102",
-          "published_at": "2026-12-21T19:06:41"
-        },
-        {
-          "title": "부산대 학생총회 참석하는 학생들",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512527?sid=102",
-          "published_at": "2026-12-21T19:06:51"
-        },
-        {
-          "title": "부산대 학생총회 참석하는 학생들",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512528?sid=102",
-          "published_at": "2026-12-21T19:07:00"
-        },
-        {
           "title": "시월광장에 모여드는 학생들",
           "link": "https://n.news.naver.com/mnews/article/001/0016512530?sid=102",
           "published_at": "2026-12-21T19:07:22"
         },
         {
+          "title": "시월광장에 모여드는 학생들",
+          "link": "https://n.news.naver.com/mnews/article/001/0016512531?sid=102",
+          "published_at": "2026-12-21T19:07:31"
+        },
+        {
+          "title": "8년만에 부산대 학생총회",
+          "link": "https://n.news.naver.com/mnews/article/001/0016512532?sid=102",
+          "published_at": "2026-12-21T19:07:39"
+        },
+        {
+          "title": "8년만에 부산대 학생총회",
+          "link": "https://n.news.naver.com/mnews/article/001/0016512535?sid=102",
+          "published_at": "2026-12-21T19:08:49"
+        },
+        {
+          "title": "시월광장에 모여드는 학생들",
+          "link": "https://n.news.naver.com/mnews/article/001/0016512537?sid=102",
+          "published_at": "2026-12-21T19:11:22"
+        },
+        {
           "title": "조희대 탄핵 지지 대자보 작성한 부산대 학생 기자회견",
           "link": "https://n.news.naver.com/mnews/article/001/0016512539?sid=102",
           "published_at": "2026-12-21T19:11:57"
-        },
-        {
-          "title": "음성 제약회사서 폐유기용제 300L 누출…당국 방제 작업",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512543?sid=102",
-          "published_at": "2026-12-21T19:16:49"
-        },
-        {
-          "title": "경기지역 대학들도 '조희대 탄핵 규탄' 학생총회 움직임",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512546?sid=102",
-          "published_at": "2026-12-21T19:25:24"
         },
         {
           "title": "간판개선사업 이뤄진 석계역 인근 거리 살피는 서준오 노원구청장",
@@ -986,24 +851,9 @@
           "published_at": "2026-12-21T19:33:36"
         },
         {
-          "title": "비 오는 밤에도 잘 보인다…'경기도형 차선 도색' 확대",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512550?sid=102",
-          "published_at": "2026-12-21T19:35:58"
-        },
-        {
-          "title": "대법원장 탄핵에 이어지는 판사회의…수원·대전고법 우려·유감",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512553?sid=102",
-          "published_at": "2026-12-21T19:44:00"
-        },
-        {
           "title": "'당일선고' 논란 제주지법 판결 대법서 파기…\"위법한 공판절차\"",
           "link": "https://n.news.naver.com/mnews/article/001/0016512557?sid=102",
           "published_at": "2026-12-21T19:50:30"
-        },
-        {
-          "title": "[날씨] 동짓날 수도권 가끔 구름 많아…출근길 영하 7도",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512558?sid=102",
-          "published_at": "2026-12-21T20:00:00"
         },
         {
           "title": "'개인 블로그에 변사사건 희화화 혐의' 경찰관 불송치",
@@ -1011,29 +861,14 @@
           "published_at": "2026-12-21T20:06:36"
         },
         {
-          "title": "인천 영흥도 해상 잔교에 어선 걸려…승선원 4명 대피",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512562?sid=102",
-          "published_at": "2026-12-21T20:10:03"
-        },
-        {
           "title": "서울행정법원도 曺탄핵에 반대…\"재판 이유로 한 탄핵소추\" 명시(종합)",
           "link": "https://n.news.naver.com/mnews/article/001/0016512563?sid=102",
           "published_at": "2026-12-21T20:11:05"
         },
         {
-          "title": "무안광주고속도로서 화물차 추돌…차로 통제, 퇴근길 정체",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512564?sid=102",
-          "published_at": "2026-12-21T20:14:16"
-        },
-        {
-          "title": "시월광장에 모인 부산대 학생들",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512580?sid=102",
-          "published_at": "2026-12-21T21:14:50"
-        },
-        {
-          "title": "시월광장에 모인 부산대 학생들",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512582?sid=102",
-          "published_at": "2026-12-21T21:15:46"
+          "title": "윤범모 \"자리에 연연할 이유 없다\"…대만관 책임론 반박",
+          "link": "https://n.news.naver.com/mnews/article/001/0016512583?sid=102",
+          "published_at": "2026-12-21T21:15:58"
         },
         {
           "title": "추위 속 학생총회 참석 한 부산대 학생들",
@@ -1046,6 +881,16 @@
           "published_at": "2026-12-21T21:16:19"
         },
         {
+          "title": "추위 속 학생총회 참석 한 부산대 학생들",
+          "link": "https://n.news.naver.com/mnews/article/001/0016512586?sid=102",
+          "published_at": "2026-12-21T21:16:30"
+        },
+        {
+          "title": "광장에 모인 부산대 학생들",
+          "link": "https://n.news.naver.com/mnews/article/001/0016512587?sid=102",
+          "published_at": "2026-12-21T21:16:40"
+        },
+        {
           "title": "광장에 모인 부산대 학생들",
           "link": "https://n.news.naver.com/mnews/article/001/0016512588?sid=102",
           "published_at": "2026-12-21T21:16:52"
@@ -1056,9 +901,9 @@
           "published_at": "2026-12-21T21:17:08"
         },
         {
-          "title": "중앙대 학생총회 개의",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512597?sid=102",
-          "published_at": "2026-12-21T21:33:10"
+          "title": "전북대 총학, 조희대 대법원장 탄핵 관련 28일 학생총회(종합)",
+          "link": "https://n.news.naver.com/mnews/article/001/0016512598?sid=102",
+          "published_at": "2026-12-21T21:39:28"
         },
         {
           "title": "부산대서 '曺 탄핵소추 규탄' 학생총회…\"자유민주주의 지켜야\"",
@@ -1066,19 +911,14 @@
           "published_at": "2026-12-21T21:40:40"
         },
         {
-          "title": "'활동비 부당지급' 허철훈 前사무총장 2차 조사 마쳐(종합)",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512602?sid=102",
-          "published_at": "2026-12-21T21:48:08"
+          "title": "연대, 曺탄핵소추 규탄 학생총회 집결 시작…2천710명 모여야",
+          "link": "https://n.news.naver.com/mnews/article/001/0016512600?sid=102",
+          "published_at": "2026-12-21T21:43:06"
         },
         {
           "title": "양양 공항 국제 정기편 재개",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512604?sid=102",
-          "published_at": "2026-12-21T21:51:12"
-        },
-        {
-          "title": "양양 국제 공항 활성화 기대감",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512605?sid=102",
-          "published_at": "2026-12-21T21:51:38"
+          "link": "https://n.news.naver.com/mnews/article/001/0016512608?sid=102",
+          "published_at": "2026-12-21T21:53:16"
         },
         {
           "title": "양양 국제 공항 활성화 기대감",
@@ -1087,23 +927,33 @@
         },
         {
           "title": "중앙대 학생총회 개의",
+          "link": "https://n.news.naver.com/mnews/article/001/0016512612?sid=102",
+          "published_at": "2026-12-21T21:54:07"
+        },
+        {
+          "title": "중앙대 학생총회 개의",
           "link": "https://n.news.naver.com/mnews/article/001/0016512613?sid=102",
           "published_at": "2026-12-21T21:54:14"
         },
         {
-          "title": "추위 속 중앙대 학생총회 개의",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512616?sid=102",
-          "published_at": "2026-12-21T21:54:33"
+          "title": "중앙대 학생총회 개의",
+          "link": "https://n.news.naver.com/mnews/article/001/0016512614?sid=102",
+          "published_at": "2026-12-21T21:54:17"
         },
         {
-          "title": "양양∼상하이 정기편 취항식…국제선 3년 7개월 만에 재개(종합)",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512622?sid=102",
-          "published_at": "2026-12-21T22:04:21"
+          "title": "중앙대 학생총회 개의",
+          "link": "https://n.news.naver.com/mnews/article/001/0016512615?sid=102",
+          "published_at": "2026-12-21T21:54:21"
         },
         {
-          "title": "익산서 승용차에 치인 50대 보행자 숨져",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512623?sid=102",
-          "published_at": "2026-12-21T22:05:37"
+          "title": "경북대 총학생회, 대법원장 탄핵 반대 학생총회 소집 결정",
+          "link": "https://n.news.naver.com/mnews/article/001/0016512624?sid=102",
+          "published_at": "2026-12-21T22:11:12"
+        },
+        {
+          "title": "가족이 물건 건드리자 자택에 불 지른 60대 체포",
+          "link": "https://n.news.naver.com/mnews/article/001/0016512626?sid=102",
+          "published_at": "2026-12-21T22:18:23"
         },
         {
           "title": "한준호, 직무회피 신청 곧 결정…李대통령 지지율 하락엔 침묵(종합2보)",
@@ -1116,14 +966,34 @@
           "published_at": "2026-12-21T22:33:15"
         },
         {
+          "title": "'대법원장 탄핵 규탄 결의안' 표결하는 중앙대 학생들",
+          "link": "https://n.news.naver.com/mnews/article/001/0016512633?sid=102",
+          "published_at": "2026-12-21T23:04:25"
+        },
+        {
+          "title": "'대법원장 탄핵 규탄 결의안' 표결하는 중앙대 학생들",
+          "link": "https://n.news.naver.com/mnews/article/001/0016512634?sid=102",
+          "published_at": "2026-12-21T23:04:28"
+        },
+        {
+          "title": "'대법원장 탄핵 규탄 결의안' 표결하는 중앙대 학생들",
+          "link": "https://n.news.naver.com/mnews/article/001/0016512635?sid=102",
+          "published_at": "2026-12-21T23:04:30"
+        },
+        {
+          "title": "'대법원장 탄핵 규탄 결의안' 표결하는 중앙대 학생들",
+          "link": "https://n.news.naver.com/mnews/article/001/0016512636?sid=102",
+          "published_at": "2026-12-21T23:05:00"
+        },
+        {
+          "title": "[속보] 중앙대 학생총회서 대법원장 탄핵소추 규탄 결의안 가결",
+          "link": "https://n.news.naver.com/mnews/article/001/0016512637?sid=102",
+          "published_at": "2026-12-21T23:11:18"
+        },
+        {
           "title": "13년만 중앙대 학생총회서 曺탄핵소추 규탄 결의안 가결(종합2보)",
           "link": "https://n.news.naver.com/mnews/article/001/0016512639?sid=102",
           "published_at": "2026-12-21T23:24:11"
-        },
-        {
-          "title": "중앙대 학생총회서 '대법원장 탄핵 규탄 결의안' 가결",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512640?sid=102",
-          "published_at": "2026-12-21T23:27:32"
         },
         {
           "title": "중앙대 학생총회서 '대법원장 탄핵 규탄 결의안' 가결",
@@ -1136,9 +1006,14 @@
           "published_at": "2026-12-21T23:28:34"
         },
         {
+          "title": "중앙대 학생총회서 '대법원장 탄핵 규탄 결의안' 가결",
+          "link": "https://n.news.naver.com/mnews/article/001/0016512645?sid=102",
+          "published_at": "2026-12-21T23:28:35"
+        },
+        {
           "title": "'대법원장 탄핵 규탄 결의안', 중앙대 학생총회서 가결",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512648?sid=102",
-          "published_at": "2026-12-21T23:28:59"
+          "link": "https://n.news.naver.com/mnews/article/001/0016512649?sid=102",
+          "published_at": "2026-12-21T23:29:04"
         },
         {
           "title": "'대법원장 탄핵 규탄 결의안', 중앙대 학생총회서 가결",
@@ -1147,28 +1022,18 @@
         },
         {
           "title": "'대법원장 탄핵 규탄 결의안', 중앙대 학생총회서 가결",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512654?sid=102",
-          "published_at": "2026-12-21T23:51:53"
+          "link": "https://n.news.naver.com/mnews/article/001/0016512651?sid=102",
+          "published_at": "2026-12-21T23:29:09"
         },
         {
           "title": "'대법원장 탄핵 규탄 결의안', 중앙대 학생총회서 가결",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512655?sid=102",
-          "published_at": "2026-12-21T23:51:59"
-        },
-        {
-          "title": "트럼프 행정부, 美유입인구 감소에 환호…\"불법이민자 더 체포\"",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512660?sid=102",
-          "published_at": "2026-12-22T00:26:36"
+          "link": "https://n.news.naver.com/mnews/article/001/0016512654?sid=102",
+          "published_at": "2026-12-21T23:51:53"
         },
         {
           "title": "'李대통령 모교' 중앙대 학생총회서 曺탄핵소추 규탄결의 가결(종합3보)",
           "link": "https://n.news.naver.com/mnews/article/001/0016512662?sid=102",
           "published_at": "2026-12-22T00:26:40"
-        },
-        {
-          "title": "대법원장 탄핵소추 규탄 결의안 표결하는 부산대",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512663?sid=102",
-          "published_at": "2026-12-22T00:27:12"
         },
         {
           "title": "대법원장 탄핵소추 규탄 결의안 표결하는 부산대",
@@ -1181,34 +1046,29 @@
           "published_at": "2026-12-22T00:28:48"
         },
         {
-          "title": "대법원장 탄핵 규탄에 4천명 가까이 모인 부산대",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512674?sid=102",
-          "published_at": "2026-12-22T00:30:32"
+          "title": "4천명 가까이 모인 부산대 학생총회",
+          "link": "https://n.news.naver.com/mnews/article/001/0016512670?sid=102",
+          "published_at": "2026-12-22T00:29:01"
+        },
+        {
+          "title": "4천명 가까이 모인 부산대 학생총회",
+          "link": "https://n.news.naver.com/mnews/article/001/0016512671?sid=102",
+          "published_at": "2026-12-22T00:29:37"
         },
         {
           "title": "대법원장 탄핵 규탄에 4천명 가까이 모인 부산대",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512675?sid=102",
-          "published_at": "2026-12-22T00:30:47"
+          "link": "https://n.news.naver.com/mnews/article/001/0016512673?sid=102",
+          "published_at": "2026-12-22T00:30:17"
+        },
+        {
+          "title": "대법원장 탄핵소추 규탄 결의안 표결하는 부산대",
+          "link": "https://n.news.naver.com/mnews/article/001/0016512676?sid=102",
+          "published_at": "2026-12-22T00:31:09"
         },
         {
           "title": "칼바람 속 4천명 가까이 모인 부산대",
           "link": "https://n.news.naver.com/mnews/article/001/0016512677?sid=102",
           "published_at": "2026-12-22T00:31:55"
-        },
-        {
-          "title": "군산 한 아파트에서 화재…4명 경상",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512678?sid=102",
-          "published_at": "2026-12-22T00:40:21"
-        },
-        {
-          "title": "연세대 학생총회 2년 만에 개의…曺탄핵소추 규탄 논의(종합)",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512679?sid=102",
-          "published_at": "2026-12-22T00:43:15"
-        },
-        {
-          "title": "연세대학교 학생총회도 개의 정족수 충족",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512681?sid=102",
-          "published_at": "2026-12-22T00:59:47"
         },
         {
           "title": "'대법원장 탄핵 규탄 여부 논의' 연세대 학생총회도 개의 정족수 충족",
@@ -1221,9 +1081,9 @@
           "published_at": "2026-12-22T01:06:55"
         },
         {
-          "title": "[속보] 부산대 학생총회서 대법원장 탄핵소추 규탄 결의안 가결",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512687?sid=102",
-          "published_at": "2026-12-22T01:15:19"
+          "title": "자정이 넘은 시간, 대법원장 탄핵 규탄 여부 논의 위해 모인 연대생",
+          "link": "https://n.news.naver.com/mnews/article/001/0016512688?sid=102",
+          "published_at": "2026-12-22T01:19:57"
         },
         {
           "title": "대법원장 탄핵 규탄 여부 논의 위해 모인 연대생",
@@ -1232,48 +1092,63 @@
         },
         {
           "title": "연세대학교 학생총회 참석하는 학생들",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512694?sid=102",
-          "published_at": "2026-12-22T01:24:03"
+          "link": "https://n.news.naver.com/mnews/article/001/0016512691?sid=102",
+          "published_at": "2026-12-22T01:22:45"
         },
         {
-          "title": "[샷!] \"이제 루돌프는 풀어줘!\"…산타에게 '전기 썰매' 권한 이유",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512723?sid=102",
-          "published_at": "2026-12-22T05:50:01"
+          "title": "연세대학교 학생총회 참석하는 학생들",
+          "link": "https://n.news.naver.com/mnews/article/001/0016512692?sid=102",
+          "published_at": "2026-12-22T01:22:57"
         },
         {
-          "title": "대한민국 인재상 시상식…국무총리상에 서울과학고 김민재 군",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512735?sid=102",
-          "published_at": "2026-12-22T06:00:05"
+          "title": "연세대학교 학생총회 참석하는 학생들",
+          "link": "https://n.news.naver.com/mnews/article/001/0016512693?sid=102",
+          "published_at": "2026-12-22T01:23:08"
         },
         {
-          "title": "서울 '청춘스타트 장학금' 14년…대학신입생 255명에 13억원 지원",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512738?sid=102",
-          "published_at": "2026-12-22T06:00:06"
+          "title": "제주 해상서 하루 새 어선 2척 화재…승선원 12명 모두 구조",
+          "link": "https://n.news.naver.com/mnews/article/001/0016512705?sid=102",
+          "published_at": "2026-12-22T03:24:37"
         },
         {
-          "title": "[글로벌 코리안] \"한·베트남 2세는 양국 미래 잇는 가장 큰 자산\"",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512740?sid=102",
-          "published_at": "2026-12-22T06:00:08"
+          "title": "'에이리언2' 안드로이드役 배우 랜스 헨릭슨 별세…향년 86세",
+          "link": "https://n.news.naver.com/mnews/article/001/0016512710?sid=102",
+          "published_at": "2026-12-22T04:01:00"
         },
         {
-          "title": "[속보] 연세대 학생총회, 대법원장 탄핵소추 규탄 결의안 가결",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512754?sid=102",
-          "published_at": "2026-12-22T06:18:59"
+          "title": "11월 서울 아파트 거래 27% 급감…강남 상승세 둔화·동북권 강세",
+          "link": "https://n.news.naver.com/mnews/article/001/0016512729?sid=102",
+          "published_at": "2026-12-22T06:00:02"
         },
         {
-          "title": "연대 학생총회, 曺탄핵소추 규탄 결의…밤새 난상토론(종합2보)",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512757?sid=102",
-          "published_at": "2026-12-22T06:25:18"
+          "title": "중기부, '소상공인 AI+ 페스타'…20개사 경영 혁신 성과 발표",
+          "link": "https://n.news.naver.com/mnews/article/001/0016512728?sid=102",
+          "published_at": "2026-12-22T06:00:02"
         },
         {
-          "title": "당진 고교 실습동서 화재…\"인명피해 없어\"",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512763?sid=102",
-          "published_at": "2026-12-22T06:31:53"
+          "title": "17개 그룹서 1천500명 별 달았다…전체 5% 늘때 삼성은 16%↓",
+          "link": "https://n.news.naver.com/mnews/article/001/0016512732?sid=102",
+          "published_at": "2026-12-22T06:00:03"
         },
         {
-          "title": "청송 -6.5도, 안동 -5.4도…대구·경북 아침 기온 영하권",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512764?sid=102",
-          "published_at": "2026-12-22T06:33:35"
+          "title": "감염병 위기시 200일 내 국산 백신·치료제 확보 추진",
+          "link": "https://n.news.naver.com/mnews/article/001/0016512730?sid=102",
+          "published_at": "2026-12-22T06:00:03"
+        },
+        {
+          "title": "반찬 나누고 산책도…서울 '내곁에 자원봉사' 5년간 21만명 참여",
+          "link": "https://n.news.naver.com/mnews/article/001/0016512733?sid=102",
+          "published_at": "2026-12-22T06:00:04"
+        },
+        {
+          "title": "연세대학교 학생총회, 대법원장 탄핵소추 규탄 결의",
+          "link": "https://n.news.naver.com/mnews/article/001/0016512768?sid=102",
+          "published_at": "2026-12-22T06:41:00"
+        },
+        {
+          "title": "강원 내륙·산지 아침 영하 5도 안팎…설악산 -10.4도",
+          "link": "https://n.news.naver.com/mnews/article/001/0016512770?sid=102",
+          "published_at": "2026-12-22T06:42:33"
         },
         {
           "title": "중대·부산대·연대 학생총회서 曺탄핵소추 규탄결의 채택…확산세",
@@ -1296,9 +1171,9 @@
           "published_at": "2026-12-22T06:52:56"
         },
         {
-          "title": "연대 학생총회 참석하는 학생들",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512781?sid=102",
-          "published_at": "2026-12-22T06:53:47"
+          "title": "대법원장 탄핵소추 규탄 논의 위해 모인 연세대학교 학생들",
+          "link": "https://n.news.naver.com/mnews/article/001/0016512782?sid=102",
+          "published_at": "2026-12-22T06:54:20"
         },
         {
           "title": "대법원장 탄핵소추 규탄 논의 위해 모인 연세대학교 학생들",
@@ -1311,24 +1186,19 @@
           "published_at": "2026-12-22T06:55:37"
         },
         {
-          "title": "추운 날씨에도 자리 지키는 연대생들",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512787?sid=102",
-          "published_at": "2026-12-22T06:56:00"
-        },
-        {
           "title": "서초구, 실내테니스장·풋살장 등 품은 신반포 스포츠센터 개관",
           "link": "https://n.news.naver.com/mnews/article/001/0016512788?sid=102",
           "published_at": "2026-12-22T06:56:40"
         },
         {
-          "title": "자정 넘은 시간에도 이어지는 연대 학생총회 참석",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512789?sid=102",
-          "published_at": "2026-12-22T06:56:44"
-        },
-        {
           "title": "순창 휴게소서 승합차가 주차 화물차 들이받아…운전자 사망",
           "link": "https://n.news.naver.com/mnews/article/001/0016512792?sid=102",
           "published_at": "2026-12-22T06:58:33"
+        },
+        {
+          "title": "강남구, 논현동현 재건축 조합설립인가 4일만에 처리",
+          "link": "https://n.news.naver.com/mnews/article/001/0016512793?sid=102",
+          "published_at": "2026-12-22T06:59:08"
         }
       ]
     },
@@ -1338,9 +1208,9 @@
       "count": 74,
       "articles": [
         {
-          "title": "[속보]서울행정법원 \"재판 이유로 한 대법원장 탄핵소추 단호히 반대\"",
-          "link": "https://n.news.naver.com/mnews/article/003/0014397845?sid=102",
-          "published_at": "2026-12-21T19:07:09"
+          "title": "수원고법 판사들 \"대법원장 탄핵소추, 사법·재판 독립 위협\"",
+          "link": "https://n.news.naver.com/mnews/article/003/0014397844?sid=102",
+          "published_at": "2026-12-21T19:03:58"
         },
         {
           "title": "1기 신도시 내년 특별정비구역 물량 9.9만가구로 확대…일산 3.1만",
@@ -1348,24 +1218,34 @@
           "published_at": "2026-12-21T19:12:53"
         },
         {
-          "title": "구미 낙동강 스노우파크 내년 1월 개장",
-          "link": "https://n.news.naver.com/mnews/article/003/0014397852?sid=102",
-          "published_at": "2026-12-21T19:24:12"
+          "title": "부산 감천항서 어선 2척 충돌 후 1척 침몰…인명피해 없어(종합)",
+          "link": "https://n.news.naver.com/mnews/article/003/0014397857?sid=102",
+          "published_at": "2026-12-21T19:28:29"
         },
         {
-          "title": "구미시, 농촌 초등학교 살리기 프로젝트 추진",
-          "link": "https://n.news.naver.com/mnews/article/003/0014397859?sid=102",
-          "published_at": "2026-12-21T19:29:17"
+          "title": "음성 제약회사 폐유기용제 300ℓ 누출…방제 작업 중",
+          "link": "https://n.news.naver.com/mnews/article/003/0014397865?sid=102",
+          "published_at": "2026-12-21T19:59:37"
         },
         {
-          "title": "경운대, 방산 공급망 보안 인재 양성 힘 모은다",
-          "link": "https://n.news.naver.com/mnews/article/003/0014397873?sid=102",
-          "published_at": "2026-12-21T20:21:50"
+          "title": "정영식 창원상의 회장 취임…\"상생의 산업생태계 만들겠다\"",
+          "link": "https://n.news.naver.com/mnews/article/003/0014397867?sid=102",
+          "published_at": "2026-12-21T20:10:39"
+        },
+        {
+          "title": "경기권 대학도 曺 탄핵규탄 확산…단국대 아주대 학생총회 소집",
+          "link": "https://n.news.naver.com/mnews/article/003/0014397870?sid=102",
+          "published_at": "2026-12-21T20:16:42"
         },
         {
           "title": "경희대·시립대·외대 총학, '대법원장 탄핵소추 규탄' 연합 대응 나선다",
           "link": "https://n.news.naver.com/mnews/article/003/0014397876?sid=102",
           "published_at": "2026-12-21T20:31:51"
+        },
+        {
+          "title": "[인사] 방송미디어통신위원회",
+          "link": "https://n.news.naver.com/mnews/article/003/0014397879?sid=102",
+          "published_at": "2026-12-21T20:50:04"
         },
         {
           "title": "OTP 해외로 빼돌려 500억 도박판 운영…불법 도박 조직 일망타진",
@@ -1378,8 +1258,13 @@
           "published_at": "2026-12-21T21:11:50"
         },
         {
+          "title": "인천 진두항 인근 어선 좌주… 승선원 4명 전원 안전 대피",
+          "link": "https://n.news.naver.com/mnews/article/003/0014397887?sid=102",
+          "published_at": "2026-12-21T21:16:28"
+        },
+        {
           "title": "부산대 학생총회 참석한 학생들",
-          "link": "https://n.news.naver.com/mnews/article/003/0014397893?sid=102",
+          "link": "https://n.news.naver.com/mnews/article/003/0014397888?sid=102",
           "published_at": "2026-12-21T21:18:36"
         },
         {
@@ -1398,13 +1283,8 @@
           "published_at": "2026-12-21T21:28:37"
         },
         {
-          "title": "개의 선포에 박수치는 중앙대 학생들",
-          "link": "https://n.news.naver.com/mnews/article/003/0014397906?sid=102",
-          "published_at": "2026-12-21T21:30:50"
-        },
-        {
           "title": "학생총회 개의 선포에 박수치는 중앙대 학생들",
-          "link": "https://n.news.naver.com/mnews/article/003/0014397910?sid=102",
+          "link": "https://n.news.naver.com/mnews/article/003/0014397909?sid=102",
           "published_at": "2026-12-21T21:35:50"
         },
         {
@@ -1418,13 +1298,23 @@
           "published_at": "2026-12-21T21:39:34"
         },
         {
-          "title": "\"노인네 진짜 귀찮아 죽겠네\"…천사 같던 남편의 두 얼굴",
-          "link": "https://n.news.naver.com/mnews/article/003/0014397913?sid=102",
-          "published_at": "2026-12-21T21:46:04"
+          "title": "익산서 50대 보행자 승용차에 치여…현장서 숨져",
+          "link": "https://n.news.naver.com/mnews/article/003/0014397915?sid=102",
+          "published_at": "2026-12-21T21:59:40"
         },
         {
-          "title": "'조희대 탄핵 규탄 논의' 개의된 중앙대학교 학생총회",
-          "link": "https://n.news.naver.com/mnews/article/003/0014397924?sid=102",
+          "title": "'조희대 탄핵 규탄 논의' 중앙대학교 학생총회 개의",
+          "link": "https://n.news.naver.com/mnews/article/003/0014397921?sid=102",
+          "published_at": "2026-12-21T22:01:43"
+        },
+        {
+          "title": "추운 날씨에도 총회 참석한 학생들",
+          "link": "https://n.news.naver.com/mnews/article/003/0014397919?sid=102",
+          "published_at": "2026-12-21T22:01:43"
+        },
+        {
+          "title": "'의에 죽고 참에 살자' 손팻말 든 중앙대 학생들",
+          "link": "https://n.news.naver.com/mnews/article/003/0014397916?sid=102",
           "published_at": "2026-12-21T22:01:43"
         },
         {
@@ -1433,24 +1323,29 @@
           "published_at": "2026-12-21T22:22:12"
         },
         {
-          "title": "무안광주고속道 11.5t 화물차, 갓길 정차 차량 추돌…인명피해 없어",
-          "link": "https://n.news.naver.com/mnews/article/003/0014397930?sid=102",
-          "published_at": "2026-12-21T22:22:36"
-        },
-        {
           "title": "부산대 '대법원장 탄핵 규탄' 학생총회 개최…\"삼권분립 수호\"",
           "link": "https://n.news.naver.com/mnews/article/003/0014397932?sid=102",
           "published_at": "2026-12-21T22:42:11"
         },
         {
-          "title": "안양 장애인 복지관서 접착제 재료 마시고 의식 불명…수사 의뢰",
-          "link": "https://n.news.naver.com/mnews/article/003/0014397941?sid=102",
-          "published_at": "2026-12-21T22:59:51"
+          "title": "경북대 총학생회, 대법원장 탄핵 반대 학생총회 '28일 소집'",
+          "link": "https://n.news.naver.com/mnews/article/003/0014397933?sid=102",
+          "published_at": "2026-12-21T22:48:44"
         },
         {
-          "title": "[속보]李 모교 중앙대, 학생총회서 '대법원장 탄핵 규탄' 결의안 가결",
-          "link": "https://n.news.naver.com/mnews/article/003/0014397945?sid=102",
-          "published_at": "2026-12-21T23:10:49"
+          "title": "윤범모 광주비엔날레 대표 \"중국관 철수 책임 재단에만 물어선 안 돼\"",
+          "link": "https://n.news.naver.com/mnews/article/003/0014397934?sid=102",
+          "published_at": "2026-12-21T22:55:54"
+        },
+        {
+          "title": "중앙대생들, 조희대 대법원장 탄핵 규탄 결의 찬반 투표",
+          "link": "https://n.news.naver.com/mnews/article/003/0014397936?sid=102",
+          "published_at": "2026-12-21T22:56:22"
+        },
+        {
+          "title": "중앙대, 조희대 탄핵 규탄 찬반 투표 돌입",
+          "link": "https://n.news.naver.com/mnews/article/003/0014397938?sid=102",
+          "published_at": "2026-12-21T22:57:50"
         },
         {
           "title": "[속보]부산대 '대법원장 탄핵 규탄' 학생총회 개의 정족수 충족",
@@ -1458,9 +1353,24 @@
           "published_at": "2026-12-21T23:13:10"
         },
         {
-          "title": "대학으로 번진 조희대 대법원장 탄핵 규탄 목소리",
-          "link": "https://n.news.naver.com/mnews/article/003/0014397972?sid=102",
-          "published_at": "2026-12-21T23:42:28"
+          "title": "이 대통령 모교 중앙대서 조희대 탄핵 규탄 결의안 가결",
+          "link": "https://n.news.naver.com/mnews/article/003/0014397950?sid=102",
+          "published_at": "2026-12-21T23:24:38"
+        },
+        {
+          "title": "'이 대통령 모교' 중앙대 조희대 탄핵 규탄 결의안 가결",
+          "link": "https://n.news.naver.com/mnews/article/003/0014397952?sid=102",
+          "published_at": "2026-12-21T23:25:05"
+        },
+        {
+          "title": "전북대 '대법원장 탄핵 규탄' 학생총회 소집 의결(종합)",
+          "link": "https://n.news.naver.com/mnews/article/003/0014397954?sid=102",
+          "published_at": "2026-12-21T23:32:44"
+        },
+        {
+          "title": "중앙대, 13년 만의 학생총회서 대법원장 탄핵 규탄 결의안 가결(종합)",
+          "link": "https://n.news.naver.com/mnews/article/003/0014397956?sid=102",
+          "published_at": "2026-12-21T23:40:54"
         },
         {
           "title": "'이 대통령 모교' 중앙대 조희대 탄핵 규탄 목소리",
@@ -1474,7 +1384,7 @@
         },
         {
           "title": "중앙대생들, '조희대 탄핵 규탄'",
-          "link": "https://n.news.naver.com/mnews/article/003/0014397960?sid=102",
+          "link": "https://n.news.naver.com/mnews/article/003/0014397957?sid=102",
           "published_at": "2026-12-21T23:42:28"
         },
         {
@@ -1493,9 +1403,29 @@
           "published_at": "2026-12-21T23:59:24"
         },
         {
-          "title": "[녹유 오늘의 운세] 02년생 겉으로 투박해도 속으로 친해요",
-          "link": "https://n.news.naver.com/mnews/article/003/0014398003?sid=102",
+          "title": "조희대 탄핵 규탄 반대의 목소리도",
+          "link": "https://n.news.naver.com/mnews/article/003/0014397982?sid=102",
+          "published_at": "2026-12-21T23:59:25"
+        },
+        {
+          "title": "李 대통령 모교 중앙대서도 조희대 탄핵 규탄 결의안 가결",
+          "link": "https://n.news.naver.com/mnews/article/003/0014397981?sid=102",
+          "published_at": "2026-12-21T23:59:25"
+        },
+        {
+          "title": "[알림]뉴시스 콘텐츠 저작권 고지",
+          "link": "https://n.news.naver.com/mnews/article/003/0014398005?sid=102",
           "published_at": "2026-12-22T00:00:00"
+        },
+        {
+          "title": "동짓날 출근길 곳곳 영하권…눈 쌓인 강원·경상 빙판길 조심[오늘날씨]",
+          "link": "https://n.news.naver.com/mnews/article/003/0014397984?sid=102",
+          "published_at": "2026-12-22T00:00:00"
+        },
+        {
+          "title": "길게 줄 지어 선 학생들",
+          "link": "https://n.news.naver.com/mnews/article/003/0014398008?sid=102",
+          "published_at": "2026-12-22T00:16:09"
         },
         {
           "title": "부산대 학생총회 개의",
@@ -1503,14 +1433,29 @@
           "published_at": "2026-12-22T00:30:19"
         },
         {
-          "title": "대법원장 탄핵소추안 가결 규탄 부산대 학생총회",
-          "link": "https://n.news.naver.com/mnews/article/003/0014398027?sid=102",
+          "title": "꺼지지 않는 자유의 횃불을 들어라",
+          "link": "https://n.news.naver.com/mnews/article/003/0014398023?sid=102",
           "published_at": "2026-12-22T00:34:13"
         },
         {
-          "title": "꺼지지 않는 자유의 횃불을 들어라",
-          "link": "https://n.news.naver.com/mnews/article/003/0014398020?sid=102",
+          "title": "대법원장 탄핵소추안 가결 규탄 부산대 학생총회",
+          "link": "https://n.news.naver.com/mnews/article/003/0014398022?sid=102",
           "published_at": "2026-12-22T00:34:13"
+        },
+        {
+          "title": "부산대 학생총회 집결",
+          "link": "https://n.news.naver.com/mnews/article/003/0014398016?sid=102",
+          "published_at": "2026-12-22T00:34:13"
+        },
+        {
+          "title": "[속보]연세대, 학생총회 정족수 2710명 충족…곧 개의",
+          "link": "https://n.news.naver.com/mnews/article/003/0014398030?sid=102",
+          "published_at": "2026-12-22T00:40:27"
+        },
+        {
+          "title": "중앙대, 13년 만의 학생총회서 대법원장 탄핵 규탄 결의안 가결(종합2보)",
+          "link": "https://n.news.naver.com/mnews/article/003/0014398032?sid=102",
+          "published_at": "2026-12-22T00:48:21"
         },
         {
           "title": "연세대, 2710명 정족수 모여 학생총회 개의…계엄 이후 2년 만(종합)",
@@ -1518,49 +1463,49 @@
           "published_at": "2026-12-22T00:53:49"
         },
         {
-          "title": "술보다 흔한 간암 원인…'B형간염' 소리 없이 온다",
-          "link": "https://n.news.naver.com/mnews/article/003/0014398038?sid=102",
-          "published_at": "2026-12-22T01:01:00"
+          "title": "대법원장 탄핵소추안 가결에 따른 연세대학교 학생총회",
+          "link": "https://n.news.naver.com/mnews/article/003/0014398035?sid=102",
+          "published_at": "2026-12-22T00:57:03"
         },
         {
-          "title": "'李 모교' 중앙대, 학생총회서 대법원장 탄핵 규탄 결의안 가결(종합3보)",
-          "link": "https://n.news.naver.com/mnews/article/003/0014398040?sid=102",
-          "published_at": "2026-12-22T01:13:42"
+          "title": "\"백수가 자존심이 왜 필요해\"…처가살이 사위 울린 장모의 '과한 호의'",
+          "link": "https://n.news.naver.com/mnews/article/003/0014398036?sid=102",
+          "published_at": "2026-12-22T01:00:00"
         },
         {
-          "title": "[속보]부산대 학생총회서 '대법원장 탄핵 규탄안' 가결…3487명 찬성",
-          "link": "https://n.news.naver.com/mnews/article/003/0014398041?sid=102",
-          "published_at": "2026-12-22T01:14:31"
-        },
-        {
-          "title": "부산대 학생총회 7시간15만에 '대법원장 탄핵 규탄안' 가결(종합2보)",
-          "link": "https://n.news.naver.com/mnews/article/003/0014398043?sid=102",
-          "published_at": "2026-12-22T01:33:23"
-        },
-        {
-          "title": "\"삼촌이랑 엄마가 뽀뽀했어\"…아들 말에 드러난 20년 지기·아내의 두 얼굴",
-          "link": "https://n.news.naver.com/mnews/article/003/0014398050?sid=102",
-          "published_at": "2026-12-22T04:00:00"
-        },
-        {
-          "title": "대구·경북 대체로 맑고 추워…아침 -6도·한낮 9도",
-          "link": "https://n.news.naver.com/mnews/article/003/0014398051?sid=102",
-          "published_at": "2026-12-22T04:01:00"
-        },
-        {
-          "title": "대법원장 탄핵소추 규탄 결의안 논의 위한 연세대 학생총회",
-          "link": "https://n.news.naver.com/mnews/article/003/0014398061?sid=102",
-          "published_at": "2026-12-22T04:12:32"
+          "title": "\"멀쩡했는데 갑자기 쓰러졌다\"…수십 년 묵혀 터지는 혈관의 병",
+          "link": "https://n.news.naver.com/mnews/article/003/0014398047?sid=102",
+          "published_at": "2026-12-22T03:00:00"
         },
         {
           "title": "학생총회 참석하는 연세대 학생들",
-          "link": "https://n.news.naver.com/mnews/article/003/0014398059?sid=102",
+          "link": "https://n.news.naver.com/mnews/article/003/0014398058?sid=102",
           "published_at": "2026-12-22T04:12:32"
         },
         {
           "title": "길게 줄 지어 선 연세대 학생들",
-          "link": "https://n.news.naver.com/mnews/article/003/0014398057?sid=102",
+          "link": "https://n.news.naver.com/mnews/article/003/0014398056?sid=102",
           "published_at": "2026-12-22T04:12:32"
+        },
+        {
+          "title": "대법원장 탄핵소추 규탄 결의안 논의 위한 연세대 학생총회",
+          "link": "https://n.news.naver.com/mnews/article/003/0014398053?sid=102",
+          "published_at": "2026-12-22T04:12:32"
+        },
+        {
+          "title": "길게 줄 지어 선 연세대 학생들",
+          "link": "https://n.news.naver.com/mnews/article/003/0014398067?sid=102",
+          "published_at": "2026-12-22T04:13:05"
+        },
+        {
+          "title": "학생총회 참석하는 연세대 학생들",
+          "link": "https://n.news.naver.com/mnews/article/003/0014398066?sid=102",
+          "published_at": "2026-12-22T04:13:05"
+        },
+        {
+          "title": "길게 줄 지어 선 연세대 학생들",
+          "link": "https://n.news.naver.com/mnews/article/003/0014398068?sid=102",
+          "published_at": "2026-12-22T04:13:48"
         },
         {
           "title": "[오늘의 주요일정]제주(12월22일 화요일)",
@@ -1568,28 +1513,8 @@
           "published_at": "2026-12-22T04:30:00"
         },
         {
-          "title": "'서울 초연' 관행 깨는 국립극단…신작 2편 지역 초연",
-          "link": "https://n.news.naver.com/mnews/article/003/0014398082?sid=102",
-          "published_at": "2026-12-22T05:00:00"
-        },
-        {
-          "title": "[오늘의 주요일정]대전·세종·충남(12월22일 화요일)",
-          "link": "https://n.news.naver.com/mnews/article/003/0014398078?sid=102",
-          "published_at": "2026-12-22T05:00:00"
-        },
-        {
-          "title": "[오늘의 주요일정]전북(12월22일 화요일)",
-          "link": "https://n.news.naver.com/mnews/article/003/0014398077?sid=102",
-          "published_at": "2026-12-22T05:00:00"
-        },
-        {
-          "title": "[오늘의 주요일정]울산(12월22일 화요일)",
-          "link": "https://n.news.naver.com/mnews/article/003/0014398076?sid=102",
-          "published_at": "2026-12-22T05:00:00"
-        },
-        {
-          "title": "대전·세종·충남, 아침 최저 영하5도 '춥다'",
-          "link": "https://n.news.naver.com/mnews/article/003/0014398074?sid=102",
+          "title": "[오늘의 주요일정]부산(12월22일 화요일)",
+          "link": "https://n.news.naver.com/mnews/article/003/0014398089?sid=102",
           "published_at": "2026-12-22T05:00:00"
         },
         {
@@ -1603,84 +1528,39 @@
           "published_at": "2026-12-22T05:00:00"
         },
         {
-          "title": "제주, 아침 찬바람에 쌀쌀…낮 최고 12도",
-          "link": "https://n.news.naver.com/mnews/article/003/0014398092?sid=102",
+          "title": "인천, 아침 영하권 추위 지속…도로 살얼음 유의",
+          "link": "https://n.news.naver.com/mnews/article/003/0014398091?sid=102",
           "published_at": "2026-12-22T05:01:00"
         },
         {
-          "title": "[오늘의 주요일정]국토교통부(12월22일 화요일)",
-          "link": "https://n.news.naver.com/mnews/article/003/0014398100?sid=102",
-          "published_at": "2026-12-22T05:30:00"
+          "title": "서울대, 오늘 '曺탄핵소추 규탄' 학생총회…'尹 퇴진' 총회 이후 2년만",
+          "link": "https://n.news.naver.com/mnews/article/003/0014398096?sid=102",
+          "published_at": "2026-12-22T05:05:00"
         },
         {
-          "title": "승객들 서서 가는데 두 자리 차지하고 '쿨쿨'…출근길 버스서 눈살",
-          "link": "https://n.news.naver.com/mnews/article/003/0014398139?sid=102",
+          "title": "'동지' 전북은 초미세먼지 나쁨…낮 5~9도 가끔 구름",
+          "link": "https://n.news.naver.com/mnews/article/003/0014398101?sid=102",
+          "published_at": "2026-12-22T05:32:13"
+        },
+        {
+          "title": "[오늘의 주요일정]경제(12월22일화요일)",
+          "link": "https://n.news.naver.com/mnews/article/003/0014398136?sid=102",
           "published_at": "2026-12-22T06:00:00"
         },
         {
-          "title": "\"AI 배워서 실무에 활용하세요\"…재직자 20만명 직업훈련 지원",
-          "link": "https://n.news.naver.com/mnews/article/003/0014398130?sid=102",
+          "title": "'추운 동지' 울산, 아침 기온 뚝…최저 -1도",
+          "link": "https://n.news.naver.com/mnews/article/003/0014398117?sid=102",
           "published_at": "2026-12-22T06:00:00"
         },
         {
-          "title": "팬데믹 시 최대 200일 내 국산 백신 확보…AI로 개발 앞당긴다",
-          "link": "https://n.news.naver.com/mnews/article/003/0014398128?sid=102",
+          "title": "[오늘의 주요일정]행정안전부(12월22일 화요일)",
+          "link": "https://n.news.naver.com/mnews/article/003/0014398107?sid=102",
           "published_at": "2026-12-22T06:00:00"
         },
         {
-          "title": "서·논술형 평가 문항 개발 지원…서울시교육청, 교사 역량 강화",
-          "link": "https://n.news.naver.com/mnews/article/003/0014398127?sid=102",
-          "published_at": "2026-12-22T06:00:00"
-        },
-        {
-          "title": "[오늘의 주요일정]서울시(12월22일 화요일)",
-          "link": "https://n.news.naver.com/mnews/article/003/0014398126?sid=102",
-          "published_at": "2026-12-22T06:00:00"
-        },
-        {
-          "title": "드론·AI로 녹조 오염원 사전 탐지…낙동강 유역 시범 적용",
-          "link": "https://n.news.naver.com/mnews/article/003/0014398122?sid=102",
-          "published_at": "2026-12-22T06:00:00"
-        },
-        {
-          "title": "오늘 '김건희 로저비비에' 김기현 2심 마무리…1심 무죄",
-          "link": "https://n.news.naver.com/mnews/article/003/0014398118?sid=102",
-          "published_at": "2026-12-22T06:00:00"
-        },
-        {
-          "title": "[오늘의 주요일정]성평등가족부(12월22일 화요일)",
-          "link": "https://n.news.naver.com/mnews/article/003/0014398115?sid=102",
-          "published_at": "2026-12-22T06:00:00"
-        },
-        {
-          "title": "[오늘의 주요일정]고용노동부(12월22일 화요일)",
-          "link": "https://n.news.naver.com/mnews/article/003/0014398114?sid=102",
-          "published_at": "2026-12-22T06:00:00"
-        },
-        {
-          "title": "[오늘의 주요일정]보건복지부(12월22일 화요일)",
-          "link": "https://n.news.naver.com/mnews/article/003/0014398108?sid=102",
-          "published_at": "2026-12-22T06:00:00"
-        },
-        {
-          "title": "[속보]연세대 학생총회서 '대법원장 탄핵규탄' 결의안 가결",
-          "link": "https://n.news.naver.com/mnews/article/003/0014398146?sid=102",
-          "published_at": "2026-12-22T06:18:30"
-        },
-        {
-          "title": "'동지' 충북, 가끔 구름 많고 미세먼지 나쁨…낮 최고 8도",
-          "link": "https://n.news.naver.com/mnews/article/003/0014398147?sid=102",
-          "published_at": "2026-12-22T06:22:31"
-        },
-        {
-          "title": "미용실 들어와 공짜 커피 마시고 다과 챙겨…업주들 '소름'",
-          "link": "https://n.news.naver.com/mnews/article/003/0014398151?sid=102",
-          "published_at": "2026-12-22T06:30:00"
-        },
-        {
-          "title": "동지 전남광주 출근길 영하권 추위…낮과 밤 기온 차 커",
-          "link": "https://n.news.naver.com/mnews/article/003/0014398152?sid=102",
-          "published_at": "2026-12-22T06:34:07"
+          "title": "임종기로 한정된 연명의료, 말기까지 확대될까",
+          "link": "https://n.news.naver.com/mnews/article/003/0014398142?sid=102",
+          "published_at": "2026-12-22T06:02:00"
         },
         {
           "title": "연세대 밤샘총회 끝 '曺탄핵 규탄' 결의안 가결…찬성률 97.6%(종합2보)",
@@ -1688,19 +1568,9 @@
           "published_at": "2026-12-22T06:35:30"
         },
         {
-          "title": "부산, 맑은 날씨…낮 최고기온 9도",
-          "link": "https://n.news.naver.com/mnews/article/003/0014398154?sid=102",
-          "published_at": "2026-12-22T06:35:36"
-        },
-        {
           "title": "연세대 밤샘총회 끝 '曺탄핵 규탄' 결의안 가결",
-          "link": "https://n.news.naver.com/mnews/article/003/0014398158?sid=102",
+          "link": "https://n.news.naver.com/mnews/article/003/0014398162?sid=102",
           "published_at": "2026-12-22T06:45:09"
-        },
-        {
-          "title": "연세대  '대법원장 탄핵 규탄' 결의안 가결",
-          "link": "https://n.news.naver.com/mnews/article/003/0014398176?sid=102",
-          "published_at": "2026-12-22T06:56:33"
         },
         {
           "title": "연세대 학생총회, 난상토론 끝 '조희대 탄핵 규탄' 결의안 가결",
@@ -1712,22 +1582,22 @@
     {
       "key": "news1",
       "name": "뉴스1",
-      "count": 83,
+      "count": 72,
       "articles": [
         {
-          "title": "부산대 학생총회 소집 참석 줄",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357626?sid=102",
-          "published_at": "2026-12-21T19:13:42"
+          "title": "[속보]서울행정법원 \"대법원장 탄핵 등 사법권 독립 훼손 시도 단호히 반대\"",
+          "link": "https://n.news.naver.com/mnews/article/421/0009357622?sid=102",
+          "published_at": "2026-12-21T19:05:54"
         },
         {
-          "title": "아주대 학생 638명 뭉쳤다…조희대 탄핵소추안 규탄 임시총회 요구(종합)",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357627?sid=102",
-          "published_at": "2026-12-21T19:14:50"
+          "title": "수원고법, 대법원장 탄핵에 우려…\"흔들림 없이 독립해 재판할 것\"",
+          "link": "https://n.news.naver.com/mnews/article/421/0009357623?sid=102",
+          "published_at": "2026-12-21T19:06:03"
         },
         {
-          "title": "부산 감천항 해상서 어선 충돌…1척 침몰·인명피해는 없어(2보)",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357628?sid=102",
-          "published_at": "2026-12-21T19:15:34"
+          "title": "\"가족 장례만 세 번째\"…무안공항 참사 2주기 앞 다시 차린 빈소",
+          "link": "https://n.news.naver.com/mnews/article/421/0009357629?sid=102",
+          "published_at": "2026-12-21T19:17:10"
         },
         {
           "title": "조희대 탄핵소추 규탄 여부 결정할 부산대 학생총회 참가 줄",
@@ -1746,28 +1616,18 @@
         },
         {
           "title": "경북대 총학생회, 대법원장 탄핵소추 추가 대응 논의",
+          "link": "https://n.news.naver.com/mnews/article/421/0009357637?sid=102",
+          "published_at": "2026-12-21T19:30:15"
+        },
+        {
+          "title": "경북대 총학생회, 대법원장 탄핵소추 추가 대응 논의",
+          "link": "https://n.news.naver.com/mnews/article/421/0009357638?sid=102",
+          "published_at": "2026-12-21T19:30:20"
+        },
+        {
+          "title": "경북대 총학생회, 대법원장 탄핵소추 추가 대응 논의",
           "link": "https://n.news.naver.com/mnews/article/421/0009357639?sid=102",
           "published_at": "2026-12-21T19:30:48"
-        },
-        {
-          "title": "경북대 총학생회, 대법원장 탄핵소추 추가 대응 논의",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357641?sid=102",
-          "published_at": "2026-12-21T19:30:50"
-        },
-        {
-          "title": "경북대 총학생회, 대법원장 탄핵소추 추가 대응 논의",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357640?sid=102",
-          "published_at": "2026-12-21T19:30:52"
-        },
-        {
-          "title": "전기료 1억 밀린 홈플러스 영주점…31일부터 단전",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357643?sid=102",
-          "published_at": "2026-12-21T19:35:27"
-        },
-        {
-          "title": "예결위 통과한 부산 강서구 예산안 본회의서 부결…민생사업 차질 우려",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357644?sid=102",
-          "published_at": "2026-12-21T19:40:47"
         },
         {
           "title": "대구 지역주택조합 위법·부적정 또 무더기 적발…2년간 53건",
@@ -1776,23 +1636,58 @@
         },
         {
           "title": "중앙대 학생총회 개의 기다리는 학생들",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357647?sid=102",
-          "published_at": "2026-12-21T19:48:47"
+          "link": "https://n.news.naver.com/mnews/article/421/0009357650?sid=102",
+          "published_at": "2026-12-21T19:48:53"
         },
         {
-          "title": "대법원장 탄핵 논쟁에 소집된 중앙대 학생총회",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357648?sid=102",
-          "published_at": "2026-12-21T19:48:50"
+          "title": "중앙대 학생총회, 개의 정족수는 2384명",
+          "link": "https://n.news.naver.com/mnews/article/421/0009357651?sid=102",
+          "published_at": "2026-12-21T19:48:57"
         },
         {
-          "title": "블로그에 '변사 사건 희화화' 글 올린 혐의 현직 경찰관 불송치",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357666?sid=102",
-          "published_at": "2026-12-21T20:38:40"
+          "title": "중앙대 학생총회, 개의 정족수는 2384명",
+          "link": "https://n.news.naver.com/mnews/article/421/0009357652?sid=102",
+          "published_at": "2026-12-21T19:48:58"
         },
         {
-          "title": "3년 7개월 만에 양양공항 국제선 출국장 가동…상하이행 탑승률 88.5%",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357669?sid=102",
-          "published_at": "2026-12-21T20:55:27"
+          "title": "대구참여연대 \"한은 지방 이전 거부는 수도권 기득권 지키기\"",
+          "link": "https://n.news.naver.com/mnews/article/421/0009357654?sid=102",
+          "published_at": "2026-12-21T19:53:16"
+        },
+        {
+          "title": "경희대·시립대·한국외대, 22일 연합 시국대회…\"조희대 탄핵 반대 95%\"",
+          "link": "https://n.news.naver.com/mnews/article/421/0009357659?sid=102",
+          "published_at": "2026-12-21T20:05:38"
+        },
+        {
+          "title": "중앙대 학생총회 13년 만에 개회…2436명 참석",
+          "link": "https://n.news.naver.com/mnews/article/421/0009357676?sid=102",
+          "published_at": "2026-12-21T21:05:57"
+        },
+        {
+          "title": "대법원장 탄핵 관련 학생총회 정족수 채운 중앙대학교",
+          "link": "https://n.news.naver.com/mnews/article/421/0009357677?sid=102",
+          "published_at": "2026-12-21T21:06:00"
+        },
+        {
+          "title": "‘李 모교’ 중앙대, 정족수 채워 학생총회 개의",
+          "link": "https://n.news.naver.com/mnews/article/421/0009357679?sid=102",
+          "published_at": "2026-12-21T21:08:35"
+        },
+        {
+          "title": "부산대 학생총회, 3164명 출석하면 총회 시작",
+          "link": "https://n.news.naver.com/mnews/article/421/0009357681?sid=102",
+          "published_at": "2026-12-21T21:15:07"
+        },
+        {
+          "title": "부산대 학생총회, 3164명 출석하면 총회 시작",
+          "link": "https://n.news.naver.com/mnews/article/421/0009357683?sid=102",
+          "published_at": "2026-12-21T21:15:09"
+        },
+        {
+          "title": "조희대 탄핵소추 규탄 논의 앞둔 부산대 학생총회",
+          "link": "https://n.news.naver.com/mnews/article/421/0009357682?sid=102",
+          "published_at": "2026-12-21T21:15:09"
         },
         {
           "title": "조희대 탄핵소추 규탄 논의 앞둔 부산대 학생총회",
@@ -1800,24 +1695,29 @@
           "published_at": "2026-12-21T21:15:12"
         },
         {
-          "title": "학생총회 참석한 부산대 학생들",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357687?sid=102",
-          "published_at": "2026-12-21T21:15:25"
+          "title": "조희대 탄핵소추 규탄 여부 결정 앞둔 부산대생들",
+          "link": "https://n.news.naver.com/mnews/article/421/0009357686?sid=102",
+          "published_at": "2026-12-21T21:15:20"
         },
         {
           "title": "학생총회 개의 시작 기다리는 부산대 학생들",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357692?sid=102",
-          "published_at": "2026-12-21T21:15:34"
+          "link": "https://n.news.naver.com/mnews/article/421/0009357695?sid=102",
+          "published_at": "2026-12-21T21:15:43"
         },
         {
-          "title": "조희대 탄핵소추 규탄 논의 앞둔 부산대 학생총회",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357691?sid=102",
-          "published_at": "2026-12-21T21:15:35"
+          "title": "학생총회 참석한 부산대 학생들",
+          "link": "https://n.news.naver.com/mnews/article/421/0009357696?sid=102",
+          "published_at": "2026-12-21T21:15:46"
         },
         {
           "title": "조희대 탄핵소추 규탄 논의 위해 모인 부산대생들",
           "link": "https://n.news.naver.com/mnews/article/421/0009357697?sid=102",
           "published_at": "2026-12-21T21:15:47"
+        },
+        {
+          "title": "조희대 탄핵소추 규탄 여부 결정 앞둔 부산대생들",
+          "link": "https://n.news.naver.com/mnews/article/421/0009357698?sid=102",
+          "published_at": "2026-12-21T21:15:49"
         },
         {
           "title": "개의 시작 기다리는 부산대생들",
@@ -1835,29 +1735,54 @@
           "published_at": "2026-12-21T21:16:31"
         },
         {
-          "title": "음주운전·불법촬영 혐의…전북경찰특공대원 잇따라 중징계",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357703?sid=102",
-          "published_at": "2026-12-21T21:35:28"
+          "title": "전남광주 아파트 14층서 불…60대 방화 혐의 현행범 체포",
+          "link": "https://n.news.naver.com/mnews/article/421/0009357724?sid=102",
+          "published_at": "2026-12-21T22:08:14"
         },
         {
-          "title": "중앙대 학생총회 13년 만에 개회…2436명 참석",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357704?sid=102",
-          "published_at": "2026-12-21T21:37:15"
+          "title": "경북대도 '대법원장 탄핵대응' 12년 만의 학생총회…28일 개최(종합)",
+          "link": "https://n.news.naver.com/mnews/article/421/0009357727?sid=102",
+          "published_at": "2026-12-21T22:33:05"
         },
         {
-          "title": "은박담요 두른 채 학생총회 참석한 중앙대 학생들",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357723?sid=102",
-          "published_at": "2026-12-21T22:05:02"
+          "title": "3년 7개월 만에 양양~상하이 하늘길 열렸다…첫 탑승률 88.5%(종합)",
+          "link": "https://n.news.naver.com/mnews/article/421/0009357730?sid=102",
+          "published_at": "2026-12-21T22:43:04"
         },
         {
-          "title": "조희대 탄핵 규탄 논의 부산대 학생총회…5시간 만에 개의",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357741?sid=102",
-          "published_at": "2026-12-21T23:14:46"
+          "title": "[속보] 부산대 '조희대 탄핵' 학생총회 개의 정족수 3164명 충족",
+          "link": "https://n.news.naver.com/mnews/article/421/0009357734?sid=102",
+          "published_at": "2026-12-21T23:04:57"
         },
         {
-          "title": "중앙대, 조희대 대법원장 탄핵 규탄 결의 투표",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357744?sid=102",
-          "published_at": "2026-12-21T23:42:07"
+          "title": "'의에 죽고 참에 살자' 피켓 들고 표결하는 중앙대 학생들",
+          "link": "https://n.news.naver.com/mnews/article/421/0009357736?sid=102",
+          "published_at": "2026-12-21T23:06:24"
+        },
+        {
+          "title": "'의에 죽고 참에 살자' 표결하는 중대생들",
+          "link": "https://n.news.naver.com/mnews/article/421/0009357737?sid=102",
+          "published_at": "2026-12-21T23:08:44"
+        },
+        {
+          "title": "대법원장 탄핵소추안 규탄 결의안 표결하는 중대생들",
+          "link": "https://n.news.naver.com/mnews/article/421/0009357738?sid=102",
+          "published_at": "2026-12-21T23:09:24"
+        },
+        {
+          "title": "'의에 죽고 참에 살자' 표결하는 중대생들",
+          "link": "https://n.news.naver.com/mnews/article/421/0009357739?sid=102",
+          "published_at": "2026-12-21T23:09:31"
+        },
+        {
+          "title": "[속보] '이재명 모교' 중앙대, 학생총회서 '조희대 탄핵 규탄 결의안' 가결",
+          "link": "https://n.news.naver.com/mnews/article/421/0009357740?sid=102",
+          "published_at": "2026-12-21T23:11:10"
+        },
+        {
+          "title": "중앙대 ‘대법원장 탄핵 규탄’ 가결",
+          "link": "https://n.news.naver.com/mnews/article/421/0009357745?sid=102",
+          "published_at": "2026-12-21T23:42:09"
         },
         {
           "title": "중앙대 ‘대법원장 탄핵 규탄’ 가결",
@@ -1875,29 +1800,14 @@
           "published_at": "2026-12-21T23:43:32"
         },
         {
-          "title": "중앙대 학생총회서 대법원장 탄핵소추 규탄 결의안 가결",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357750?sid=102",
-          "published_at": "2026-12-21T23:43:37"
-        },
-        {
-          "title": "중앙대 학생총회서 대법원장 탄핵소추 규탄 결의안 가결",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357751?sid=102",
-          "published_at": "2026-12-21T23:43:43"
-        },
-        {
           "title": "은박담요 두른 채 표결하는 중앙대 학생들",
           "link": "https://n.news.naver.com/mnews/article/421/0009357752?sid=102",
           "published_at": "2026-12-21T23:43:50"
         },
         {
-          "title": "조희대 대법원장 탄핵 규탄 결의안에 투표하는 중앙대 학생",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357755?sid=102",
-          "published_at": "2026-12-21T23:44:14"
-        },
-        {
-          "title": "중앙대, 조희대 대법원장 탄핵 규탄 결의 투표",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357756?sid=102",
-          "published_at": "2026-12-21T23:44:56"
+          "title": "조희대 대법원장 탄핵 규탄 결의안에 투표하는 중앙대 학생들",
+          "link": "https://n.news.naver.com/mnews/article/421/0009357757?sid=102",
+          "published_at": "2026-12-21T23:45:04"
         },
         {
           "title": "중앙대 ‘대법원장 탄핵 규탄’ 가결",
@@ -1905,14 +1815,19 @@
           "published_at": "2026-12-21T23:45:16"
         },
         {
-          "title": "중앙대 학생총회 ‘대법원장 탄핵 규탄’ 가결",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357765?sid=102",
-          "published_at": "2026-12-21T23:50:55"
+          "title": "중앙대 학생총회서 대법원장 탄핵소추 규탄 결의안 가결",
+          "link": "https://n.news.naver.com/mnews/article/421/0009357759?sid=102",
+          "published_at": "2026-12-21T23:45:26"
         },
         {
-          "title": "중앙대 학생총회 ‘대법원장 탄핵 규탄’ 가결",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357766?sid=102",
-          "published_at": "2026-12-21T23:51:00"
+          "title": "은박담요 두른 채 표결하는 중앙대 학생들",
+          "link": "https://n.news.naver.com/mnews/article/421/0009357762?sid=102",
+          "published_at": "2026-12-21T23:45:46"
+        },
+        {
+          "title": "전북대, '조희대 탄핵 규탄' 안건 학생총회 28일 개최(종합)",
+          "link": "https://n.news.naver.com/mnews/article/421/0009357764?sid=102",
+          "published_at": "2026-12-21T23:48:48"
         },
         {
           "title": "추미애 \"경기도형 차선 도색 기준 확산…반사성능 최대 3.5배↑\"",
@@ -1920,9 +1835,14 @@
           "published_at": "2026-12-21T23:56:36"
         },
         {
-          "title": "대법원장 탄핵 규탄 관련 학생총회에 모인 연대생들",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357768?sid=102",
-          "published_at": "2026-12-21T23:58:17"
+          "title": "[알림] 뉴스1 콘텐츠 저작권 고지",
+          "link": "https://n.news.naver.com/mnews/article/421/0009357769?sid=102",
+          "published_at": "2026-12-22T00:00:00"
+        },
+        {
+          "title": "충남 당진 고교 실습동서 불…학생 4명 자력 탈출",
+          "link": "https://n.news.naver.com/mnews/article/421/0009357772?sid=102",
+          "published_at": "2026-12-22T00:06:40"
         },
         {
           "title": "조희대 탄핵소추 규탄 결의 두고 표결하는 부산대생들",
@@ -1935,24 +1855,9 @@
           "published_at": "2026-12-22T00:15:49"
         },
         {
-          "title": "조희대 탄핵소추 규탄 여부 표결하는 부산대생들",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357779?sid=102",
-          "published_at": "2026-12-22T00:15:55"
-        },
-        {
-          "title": "조희대 탄핵소추 규탄 결의 두고 표결하는 부산대생들",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357780?sid=102",
-          "published_at": "2026-12-22T00:20:20"
-        },
-        {
-          "title": "조희대 탄핵소추 규탄 결의 두고 표결하는 부산대생들",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357781?sid=102",
-          "published_at": "2026-12-22T00:20:21"
-        },
-        {
-          "title": "학생총회서 조희대 탄핵소추 규탄 결의안 표결",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357783?sid=102",
-          "published_at": "2026-12-22T00:20:30"
+          "title": "학생총회서 조희대 탄핵소추 규탄안 표결",
+          "link": "https://n.news.naver.com/mnews/article/421/0009357791?sid=102",
+          "published_at": "2026-12-22T00:31:45"
         },
         {
           "title": "조희대 탄핵소추 규탄 결의 두고 표결하는 부산대생들",
@@ -1965,59 +1870,14 @@
           "published_at": "2026-12-22T00:31:52"
         },
         {
-          "title": "[속보] 연세대 '조희대 탄핵 규탄' 논의 학생총회 정족수 충족·개회",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357801?sid=102",
-          "published_at": "2026-12-22T00:41:11"
-        },
-        {
-          "title": "'李모교' 중앙대 '조희대 탄핵 규탄' 결의안 가결…고대 이어 두번째(종합)",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357804?sid=102",
-          "published_at": "2026-12-22T01:03:12"
-        },
-        {
-          "title": "'대법원장 탄핵 소추 논의' 연세대학교 학생총회 개의",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357806?sid=102",
-          "published_at": "2026-12-22T01:05:27"
-        },
-        {
-          "title": "2710명 정족수 넘어선 연세대학교 학생총회",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357807?sid=102",
-          "published_at": "2026-12-22T01:09:30"
-        },
-        {
-          "title": "새벽까지 이어지는 연세대학교 학생총회",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357810?sid=102",
-          "published_at": "2026-12-22T01:13:46"
-        },
-        {
-          "title": "[속보] 부산대 학생총회 '조희대 탄핵안 통과 규탄 결의안' 가결",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357811?sid=102",
-          "published_at": "2026-12-22T01:14:17"
-        },
-        {
-          "title": "'대법원장 탄핵 가결 규탄' 2년 만에 열린 연세대 학생총회",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357812?sid=102",
-          "published_at": "2026-12-22T01:17:45"
-        },
-        {
-          "title": "'대법원장 탄핵 소추 논의' 연세대학교 학생총회 개의",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357813?sid=102",
-          "published_at": "2026-12-22T01:18:02"
-        },
-        {
-          "title": "'대법원장 탄핵 규탄 논의' 2년 만에 열린 연세대 학생총회",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357822?sid=102",
-          "published_at": "2026-12-22T02:31:22"
-        },
-        {
           "title": "대법원장 탄핵 정국 속 연대 물결",
           "link": "https://n.news.naver.com/mnews/article/421/0009357823?sid=102",
           "published_at": "2026-12-22T02:31:23"
         },
         {
-          "title": "대법원장 탄핵 규탄 논의 학생총회 속 연대 물결",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357824?sid=102",
-          "published_at": "2026-12-22T02:33:23"
+          "title": "이재용, 정의선과 '깐부' 맞네…현대 야심작 GV90 계약, 출고 기다린다",
+          "link": "https://n.news.naver.com/mnews/article/421/0009357825?sid=102",
+          "published_at": "2026-12-22T03:10:00"
         },
         {
           "title": "\"새신랑 기운 느껴진다, 다시 보게 될 것\"…허경환 결혼 한 달 전 맞힌 MZ 무당",
@@ -2025,94 +1885,39 @@
           "published_at": "2026-12-22T04:00:00"
         },
         {
-          "title": "[오늘의 날씨] 울산(22일, 화)…맑음, 아침 영하 1도 '쌀쌀'",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357856?sid=102",
+          "title": "전라도 잘라낸 지도에 '진짜 국내여행'…롯데 투수 김현우 '좋아요' 논란",
+          "link": "https://n.news.naver.com/mnews/article/421/0009357834?sid=102",
+          "published_at": "2026-12-22T04:10:00"
+        },
+        {
+          "title": "[오늘의 주요일정] 광주전남 (22일, 화)",
+          "link": "https://n.news.naver.com/mnews/article/421/0009357841?sid=102",
           "published_at": "2026-12-22T05:00:00"
         },
         {
-          "title": "[오늘의날씨]인천(22일,화)…아침 최저 영하 3도에 구름 많아",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357852?sid=102",
+          "title": "[오늘의 날씨] 강원(22일, 화)…아침 최저 -7도, 내륙 안개 주의",
+          "link": "https://n.news.naver.com/mnews/article/421/0009357839?sid=102",
           "published_at": "2026-12-22T05:00:00"
         },
         {
-          "title": "[오늘의 주요일정] 울산(22일, 화)",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357851?sid=102",
-          "published_at": "2026-12-22T05:00:00"
-        },
-        {
-          "title": "[오늘의 주요일정] 전북(22일, 화)",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357850?sid=102",
-          "published_at": "2026-12-22T05:00:00"
-        },
-        {
-          "title": "[오늘의 주요일정] 제주(22일, 화)",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357848?sid=102",
-          "published_at": "2026-12-22T05:00:00"
-        },
-        {
-          "title": "교육부 장관 공백 한 달…새 대입 앞두고 길어지는 '대행 체제'",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357846?sid=102",
-          "published_at": "2026-12-22T05:00:00"
-        },
-        {
-          "title": "[오늘의 날씨] 제주(22일, 화)…아침 최저 3~6도 '쌀쌀'",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357845?sid=102",
-          "published_at": "2026-12-22T05:00:00"
-        },
-        {
-          "title": "[오늘의 날씨] 전북(22일, 화)…아침 최저 -4도, 초미세먼지 '나쁨'",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357844?sid=102",
-          "published_at": "2026-12-22T05:00:00"
-        },
-        {
-          "title": "\"쑤시고 잘라버려야 돼\" 지하철서 성적 욕설 퍼부은 노인…말리자 주먹질[영상]",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357860?sid=102",
+          "title": "결혼식 사회도 봤었는데…나 몰래 아내와 '불륜' 맺은 20년 친구",
+          "link": "https://n.news.naver.com/mnews/article/421/0009357859?sid=102",
           "published_at": "2026-12-22T05:05:00"
         },
         {
-          "title": "격세지감 MZ 조폭…\"주먹 잘 쓰면 UFC 가지 뭐 하러 조폭, 돈 있으면 형님\"",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357862?sid=102",
-          "published_at": "2026-12-22T05:15:00"
+          "title": "조희대 측 \"소추권 남용\"…국회 \"법기술 부리지 마라\" 오늘 입증계획 제출",
+          "link": "https://n.news.naver.com/mnews/article/421/0009357863?sid=102",
+          "published_at": "2026-12-22T05:30:00"
         },
         {
-          "title": "'반도체 호재' 경기 남부도 청약 한파…21곳 중 15곳 1순위 미달",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357870?sid=102",
-          "published_at": "2026-12-22T05:40:00"
-        },
-        {
-          "title": "서울시 이웃 돌봄 자원봉사에 5년간 누적 20만 명 참여",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357897?sid=102",
+          "title": "서울과고 김민재 학생 총리상…'2026 대한민국 인재상' 100명 선정",
+          "link": "https://n.news.naver.com/mnews/article/421/0009357879?sid=102",
           "published_at": "2026-12-22T06:00:00"
         },
         {
-          "title": "서울 아파트값 1년 새 13%↑…매매·전월세 거래량은 동반 감소",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357896?sid=102",
-          "published_at": "2026-12-22T06:00:00"
-        },
-        {
-          "title": "낙동강 녹조 원인 하늘서 찾는다…드론·AI로 야적퇴비 추적",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357890?sid=102",
-          "published_at": "2026-12-22T06:00:00"
-        },
-        {
-          "title": "'65세 정년연장' 연내 입법 불투명…당정청, 청년 고용·기업 부담 점검",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357889?sid=102",
-          "published_at": "2026-12-22T06:00:00"
-        },
-        {
-          "title": "서·논술형 평가 문항부터 채점까지…서울교육청, 교사 지원 강화",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357877?sid=102",
-          "published_at": "2026-12-22T06:00:00"
-        },
-        {
-          "title": "연세대, 2년 만 학생총회서 '조희대 탄핵 규탄' 결의안 가결",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357921?sid=102",
-          "published_at": "2026-12-22T06:27:29"
-        },
-        {
-          "title": "'오징어' 시대 저무는 동해…'바다의 로또' 참다랑어에 미래 건 강원",
-          "link": "https://n.news.naver.com/mnews/article/421/0009357924?sid=102",
-          "published_at": "2026-12-22T06:30:00"
+          "title": "철원은 '경기 의료권'이라는데…강원서 치료받는 '울진·영덕·제천' 주민은?",
+          "link": "https://n.news.naver.com/mnews/article/421/0009357911?sid=102",
+          "published_at": "2026-12-22T06:10:00"
         },
         {
           "title": "동짓날 전국 대부분 아침 영하권 추위…낮 최고 10도(종합)",
@@ -2120,9 +1925,19 @@
           "published_at": "2026-12-22T06:30:00"
         },
         {
+          "title": "군산 아파트 5층서 불…2명 연기흡입·11명 대피",
+          "link": "https://n.news.naver.com/mnews/article/421/0009357932?sid=102",
+          "published_at": "2026-12-22T06:37:24"
+        },
+        {
           "title": "밤샘 토론 연세대, 97.63% 찬성으로 '조희대 탄핵 규탄안' 가결(종합)",
           "link": "https://n.news.naver.com/mnews/article/421/0009357933?sid=102",
           "published_at": "2026-12-22T06:39:19"
+        },
+        {
+          "title": "연세대, 조희대 대법원장 탄핵 규탄 결의안 표결",
+          "link": "https://n.news.naver.com/mnews/article/421/0009357945?sid=102",
+          "published_at": "2026-12-22T06:55:48"
         },
         {
           "title": "연세대, 조희대 대법원장 탄핵 규탄 결의안 표결",
