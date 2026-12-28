@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-28T07:07:03.783902+09:00",
+  "generated_at": "2026-12-28T11:21:46.372788+09:00",
   "window_start": "2026-12-27T19:00:00+09:00",
   "window_end": "2026-12-28T07:00:00+09:00",
   "date": "2026-12-28",
-  "dedup_removed": 7,
+  "dedup_removed": 3,
   "outlets": [
     {
       "key": "chosun",
       "name": "조선일보",
-      "count": 17,
+      "count": 12,
       "articles": [
         {
           "title": "수도권 대설주의보... 오늘 출근길 전철 13회 증편",
@@ -16,24 +16,9 @@
           "published_at": "2026-12-27T19:59:09"
         },
         {
-          "title": "강남 레스토랑서 불법 촬영… 40대 남성 직원 경찰 수사",
-          "link": "https://n.news.naver.com/mnews/article/023/0004017762?sid=102",
-          "published_at": "2026-12-27T20:42:10"
-        },
-        {
           "title": "“커피차 보내라” “왜 침묵하나”... 연예인 향한 선결제 요구 논란",
           "link": "https://n.news.naver.com/mnews/article/023/0004017763?sid=102",
           "published_at": "2026-12-27T21:01:06"
-        },
-        {
-          "title": "한동대·고려대 세종캠 학생총회, 대법원장 탄핵소추 규탄 결의안 가결",
-          "link": "https://n.news.naver.com/mnews/article/023/0004017764?sid=102",
-          "published_at": "2026-12-27T21:51:11"
-        },
-        {
-          "title": "“마! 이제 우리 차례다” 동아대생들 ‘曺탄핵 규탄’ 결의…찬성률 99.1%",
-          "link": "https://n.news.naver.com/mnews/article/023/0004017766?sid=102",
-          "published_at": "2026-12-27T22:27:11"
         },
         {
           "title": "토플은 80점 이상, 토익은 695점 이상 돼야",
@@ -41,14 +26,14 @@
           "published_at": "2026-12-28T00:32:13"
         },
         {
-          "title": "최상위권 수학 변별력 커져… “올해가 마지막 기회” 안정 지원 늘 듯",
-          "link": "https://n.news.naver.com/mnews/article/023/0004017780?sid=102",
-          "published_at": "2026-12-28T00:32:17"
+          "title": "[오늘의 날씨] 2026년 12월 28일",
+          "link": "https://n.news.naver.com/mnews/article/023/0004017805?sid=102",
+          "published_at": "2026-12-28T00:39:07"
         },
         {
-          "title": "曺 탄핵 첫번째 사유 ‘계엄 때 침묵’… 혐의 비슷한 공직자들은 무죄",
-          "link": "https://n.news.naver.com/mnews/article/023/0004017820?sid=102",
-          "published_at": "2026-12-28T00:41:06"
+          "title": "유방암의 습격… 여성만 암 발병 늘어",
+          "link": "https://n.news.naver.com/mnews/article/023/0004017822?sid=102",
+          "published_at": "2026-12-28T00:41:19"
         },
         {
           "title": "함박눈 쏟아지는 광화문광장",
@@ -56,14 +41,24 @@
           "published_at": "2026-12-28T00:41:21"
         },
         {
+          "title": "“현실판 K드라마” 美·中 달군 탄핵 규탄 학생총회",
+          "link": "https://n.news.naver.com/mnews/article/023/0004017824?sid=102",
+          "published_at": "2026-12-28T00:41:23"
+        },
+        {
+          "title": "막노동 하며 30년 모은 1억… 노인 위해 쓴 백발의 농부",
+          "link": "https://n.news.naver.com/mnews/article/023/0004017825?sid=102",
+          "published_at": "2026-12-28T00:41:27"
+        },
+        {
+          "title": "‘조작기소 특검’ 지원한 검사 일주일째 0",
+          "link": "https://n.news.naver.com/mnews/article/023/0004017826?sid=102",
+          "published_at": "2026-12-28T00:41:30"
+        },
+        {
           "title": "[부음] 권옥자 별세 외",
           "link": "https://n.news.naver.com/mnews/article/023/0004017827?sid=102",
           "published_at": "2026-12-28T00:41:35"
-        },
-        {
-          "title": "“동료·거래처 챙기다보면 한달 조의금만 수십만원”",
-          "link": "https://n.news.naver.com/mnews/article/023/0004017829?sid=102",
-          "published_at": "2026-12-28T00:42:12"
         },
         {
           "title": "3일장 치르는데 1700만원… 유족들은 장례 영수증에 한숨",
@@ -74,33 +69,13 @@
           "title": "봉투 들고 눈도장… 조문객 10명 중 6명은 “의무감에 빈소 찾아”",
           "link": "https://n.news.naver.com/mnews/article/023/0004017833?sid=102",
           "published_at": "2026-12-28T00:42:25"
-        },
-        {
-          "title": "‘조희대 탄핵 규탄’ 80여 대학서 총회 예고",
-          "link": "https://n.news.naver.com/mnews/article/023/0004017834?sid=102",
-          "published_at": "2026-12-28T00:43:07"
-        },
-        {
-          "title": "‘탄핵 규탄 성명’ 방해하다가… 탄핵 위기 몰린 제주대 학생회장",
-          "link": "https://n.news.naver.com/mnews/article/023/0004017839?sid=102",
-          "published_at": "2026-12-28T00:44:10"
-        },
-        {
-          "title": "수도권 출근길, 눈 오는 빙판길",
-          "link": "https://n.news.naver.com/mnews/article/023/0004017841?sid=102",
-          "published_at": "2026-12-28T00:45:12"
-        },
-        {
-          "title": "중·고교생 3000명 “교과서 속 삼권분립 지켜내자”",
-          "link": "https://n.news.naver.com/mnews/article/023/0004017843?sid=102",
-          "published_at": "2026-12-28T00:45:24"
         }
       ]
     },
     {
       "key": "joongang",
       "name": "중앙일보",
-      "count": 21,
+      "count": 18,
       "articles": [
         {
           "title": "부부싸움 후 난폭운전, 경찰 전치 6주 상해 입힌 의사…法 “면허 취소 적법”",
@@ -111,11 +86,6 @@
           "title": "강남 프랜차이즈 식당 탈의실서 ‘몰카’ 나왔다…40대男 직원 수사",
           "link": "https://n.news.naver.com/mnews/article/025/0003575435?sid=102",
           "published_at": "2026-12-27T20:44:22"
-        },
-        {
-          "title": "엘베에 택배기사 ‘작별 편지’ …“꼬맹이 아가들, 씩씩하게 자라길”",
-          "link": "https://n.news.naver.com/mnews/article/025/0003575436?sid=102",
-          "published_at": "2026-12-27T20:46:29"
         },
         {
           "title": "성탄 연휴 31㎝ 눈폭탄 퍼부었다…전남광주 축사 붕괴 등 피해 속출",
@@ -133,8 +103,23 @@
           "published_at": "2026-12-27T23:38:22"
         },
         {
-          "title": "‘고·연’ 학교명 가십보다, 어떻게 토론했는지 조명했어야",
-          "link": "https://n.news.naver.com/mnews/article/025/0003575446?sid=102",
+          "title": "[사진] 함박눈 신기한 외국인…출근길 조심",
+          "link": "https://n.news.naver.com/mnews/article/025/0003575459?sid=102",
+          "published_at": "2026-12-28T00:01:00"
+        },
+        {
+          "title": "[부고] 권옥자씨 外",
+          "link": "https://n.news.naver.com/mnews/article/025/0003575456?sid=102",
+          "published_at": "2026-12-28T00:01:00"
+        },
+        {
+          "title": "[사진] 홀로 남겨진 삼남매 반려견",
+          "link": "https://n.news.naver.com/mnews/article/025/0003575453?sid=102",
+          "published_at": "2026-12-28T00:01:00"
+        },
+        {
+          "title": "[한 컷] 줄줄이 좋은 일이",
+          "link": "https://n.news.naver.com/mnews/article/025/0003575443?sid=102",
           "published_at": "2026-12-28T00:01:00"
         },
         {
@@ -153,24 +138,14 @@
           "published_at": "2026-12-28T01:27:05"
         },
         {
-          "title": "코딩 못하는 한국女, AI팀장 됐다…구글이 귀하게 본 능력",
-          "link": "https://n.news.naver.com/mnews/article/025/0003575508?sid=102",
-          "published_at": "2026-12-28T04:56:18"
+          "title": "중국산 양말 팔던 엄마…캐리어 하나로 매출 45억 찍은 비결",
+          "link": "https://n.news.naver.com/mnews/article/025/0003575505?sid=102",
+          "published_at": "2026-12-28T04:55:00"
         },
         {
           "title": "“점수 불만 있다고 선생님 자르나”…與에 일침 가한 중고생들",
           "link": "https://n.news.naver.com/mnews/article/025/0003575514?sid=102",
           "published_at": "2026-12-28T05:00:00"
-        },
-        {
-          "title": "참사 2년 만에 3번째 장례…유족들, 정부 거부하고 자체 추모식 [무안 제주항공 참사 2년]",
-          "link": "https://n.news.naver.com/mnews/article/025/0003575512?sid=102",
-          "published_at": "2026-12-28T05:00:00"
-        },
-        {
-          "title": "‘증거 왜곡’ 경고 무시한 종합특검…“공소취소” 주장까지 나왔다",
-          "link": "https://n.news.naver.com/mnews/article/025/0003575511?sid=102",
-          "published_at": "2026-12-28T05:00:01"
         },
         {
           "title": "신천서 낙동강까지 끊김 없이 걷는다…대구 3대 하천 수변길 연결",
@@ -183,28 +158,13 @@
           "published_at": "2026-12-28T05:00:02"
         },
         {
-          "title": "“67명 입건, 기소는 0건”…항철위 조사 지연에 발 묶인 수사 [무안 제주항공 참사 2년]",
-          "link": "https://n.news.naver.com/mnews/article/025/0003575521?sid=102",
-          "published_at": "2026-12-28T05:00:02"
-        },
-        {
           "title": "“내란 가담자 무한 확장”…종합특검, 7전7패 이유 있었다",
           "link": "https://n.news.naver.com/mnews/article/025/0003575518?sid=102",
           "published_at": "2026-12-28T05:00:02"
         },
         {
-          "title": "혁신도시 10년, 빈 땅만 남았다…기업 들어온다더니 이 지경 [나눠먹기식 공공기관 이전]",
-          "link": "https://n.news.naver.com/mnews/article/025/0003575526?sid=102",
-          "published_at": "2026-12-28T05:00:03"
-        },
-        {
           "title": "KAI 뿌리내리자 기업 59곳·우주청 줄줄이…이래서 성공한 사천 [나눠먹기식 공공기관 이전]",
           "link": "https://n.news.naver.com/mnews/article/025/0003575525?sid=102",
-          "published_at": "2026-12-28T05:00:03"
-        },
-        {
-          "title": "혁신도시 기업 8배 늘었지만…직원 5명 안되는 영세업체가 78% [나눠먹기식 공공기관 이전]",
-          "link": "https://n.news.naver.com/mnews/article/025/0003575520?sid=102",
           "published_at": "2026-12-28T05:00:03"
         }
       ]
@@ -212,17 +172,12 @@
     {
       "key": "donga",
       "name": "동아일보",
-      "count": 35,
+      "count": 21,
       "articles": [
         {
-          "title": "소방관 첫 혈관육종 공무상 재해 인정…김영국 소방관 별세",
-          "link": "https://n.news.naver.com/mnews/article/020/0003772693?sid=102",
-          "published_at": "2026-12-27T19:53:11"
-        },
-        {
-          "title": "서울에 6cm 가까이 쌓인 눈…새벽에 또 내린다",
-          "link": "https://n.news.naver.com/mnews/article/020/0003772697?sid=102",
-          "published_at": "2026-12-27T20:13:08"
+          "title": "국회측 “헌재 주3회 심리” 조희대측 “32명 증인, 소추권 남용 증거”",
+          "link": "https://n.news.naver.com/mnews/article/020/0003772694?sid=102",
+          "published_at": "2026-12-27T19:58:19"
         },
         {
           "title": "이재용, 새해 첫 주말 사장단 만찬… 휴머노이드 로봇-호남 투자 등 메시지 관심",
@@ -235,44 +190,9 @@
           "published_at": "2026-12-28T00:32:45"
         },
         {
-          "title": "“논문 몇 편보다 세상에 없던 연구 하나”… 포스텍의 40년",
-          "link": "https://n.news.naver.com/mnews/article/020/0003772738?sid=102",
-          "published_at": "2026-12-28T00:33:15"
-        },
-        {
-          "title": "노동-상법-형사사법 대변화… 로펌에 길을 묻다",
-          "link": "https://n.news.naver.com/mnews/article/020/0003772742?sid=102",
-          "published_at": "2026-12-28T04:32:10"
-        },
-        {
-          "title": "노동부 소속-산하기관 4년간 43만명 개인정보 유출",
-          "link": "https://n.news.naver.com/mnews/article/020/0003772743?sid=102",
-          "published_at": "2026-12-28T04:32:13"
-        },
-        {
-          "title": "네이버클라우드 해킹, 공공기관 200곳 영향권",
-          "link": "https://n.news.naver.com/mnews/article/020/0003772744?sid=102",
-          "published_at": "2026-12-28T04:32:15"
-        },
-        {
-          "title": "암환자 4명중 3명은 5년이상 산다…‘난치’ 폐암도 44% 생존",
-          "link": "https://n.news.naver.com/mnews/article/020/0003772745?sid=102",
-          "published_at": "2026-12-28T04:32:18"
-        },
-        {
-          "title": "서울대공원 스카이리프트 추억 속으로",
-          "link": "https://n.news.naver.com/mnews/article/020/0003772746?sid=102",
-          "published_at": "2026-12-28T04:32:20"
-        },
-        {
           "title": "[인사]근로복지공단",
           "link": "https://n.news.naver.com/mnews/article/020/0003772747?sid=102",
           "published_at": "2026-12-28T04:32:23"
-        },
-        {
-          "title": "[부고]김명자 씨 별세 外",
-          "link": "https://n.news.naver.com/mnews/article/020/0003772748?sid=102",
-          "published_at": "2026-12-28T04:32:25"
         },
         {
           "title": "‘혈관육종’ 소방관 첫 공무상 재해… 김영국씨 8년 투병 마치고 하늘로",
@@ -280,9 +200,24 @@
           "published_at": "2026-12-28T04:32:27"
         },
         {
+          "title": "대입 정시모집 상담센터, 수험생-학부모 북적",
+          "link": "https://n.news.naver.com/mnews/article/020/0003772750?sid=102",
+          "published_at": "2026-12-28T04:32:30"
+        },
+        {
+          "title": "선례 없는 공정거래 분쟁… 전문가 150여 명 ‘새 법리’ 개척",
+          "link": "https://n.news.naver.com/mnews/article/020/0003772756?sid=102",
+          "published_at": "2026-12-28T04:32:45"
+        },
+        {
           "title": "판검사도 찾아… 재판 등 베테랑 전진 배치",
           "link": "https://n.news.naver.com/mnews/article/020/0003772757?sid=102",
           "published_at": "2026-12-28T04:32:47"
+        },
+        {
+          "title": "약가-관세-특허… 제약바이오 법률 난제 해결",
+          "link": "https://n.news.naver.com/mnews/article/020/0003772758?sid=102",
+          "published_at": "2026-12-28T04:32:50"
         },
         {
           "title": "해킹-디지털자산 등 금융권 ‘새 리스크’ 대응",
@@ -290,49 +225,14 @@
           "published_at": "2026-12-28T04:32:53"
         },
         {
-          "title": "해킹사고대응팀, 법률-기술 결합 24시간 대응",
-          "link": "https://n.news.naver.com/mnews/article/020/0003772763?sid=102",
-          "published_at": "2026-12-28T04:33:03"
-        },
-        {
-          "title": "전자주총 시대, 빈틈없는 법률 안전망 짠다",
-          "link": "https://n.news.naver.com/mnews/article/020/0003772765?sid=102",
-          "published_at": "2026-12-28T04:33:08"
-        },
-        {
-          "title": "헌법-조세… 재건축부담금 대응 드림팀 준비",
-          "link": "https://n.news.naver.com/mnews/article/020/0003772767?sid=102",
-          "published_at": "2026-12-28T04:33:13"
+          "title": "중동에 사무소… 3년 내 해외 거점 30곳으로",
+          "link": "https://n.news.naver.com/mnews/article/020/0003772762?sid=102",
+          "published_at": "2026-12-28T04:33:00"
         },
         {
           "title": "노란봉투법 시대, 노사정 ‘교섭 해법’ 찾는다",
           "link": "https://n.news.naver.com/mnews/article/020/0003772768?sid=102",
           "published_at": "2026-12-28T04:33:15"
-        },
-        {
-          "title": "9000피 뚫고 반토막 난 코스피… 美-이란 전쟁에 세계경제 휘청",
-          "link": "https://n.news.naver.com/mnews/article/020/0003772773?sid=102",
-          "published_at": "2026-12-28T04:33:28"
-        },
-        {
-          "title": "[알립니다]동아일보 월 구독료 2만5000원으로 조정합니다",
-          "link": "https://n.news.naver.com/mnews/article/020/0003772777?sid=102",
-          "published_at": "2026-12-28T04:33:40"
-        },
-        {
-          "title": "‘성탄절 비극’ 장흥 3남매 빈소, 이웃들이 지켜",
-          "link": "https://n.news.naver.com/mnews/article/020/0003772786?sid=102",
-          "published_at": "2026-12-28T04:34:03"
-        },
-        {
-          "title": "국회측 “헌재 주3회 심리를” 曺측 “32명 증인, 소추권 남용 증거”",
-          "link": "https://n.news.naver.com/mnews/article/020/0003772787?sid=102",
-          "published_at": "2026-12-28T04:34:08"
-        },
-        {
-          "title": "버스기사 살린 비번 경찰 “잊지못할 성탄절”",
-          "link": "https://n.news.naver.com/mnews/article/020/0003772790?sid=102",
-          "published_at": "2026-12-28T04:34:16"
         },
         {
           "title": "“인간애는 코드로 작성 못해” 찰스 3세의 ‘AI위험’ 경고",
@@ -345,9 +245,19 @@
           "published_at": "2026-12-28T04:34:24"
         },
         {
+          "title": "마약 알아챈 배달기사, 판매상 유인·납치해 몸값 1800만원 뜯어가",
+          "link": "https://n.news.naver.com/mnews/article/020/0003772795?sid=102",
+          "published_at": "2026-12-28T04:34:29"
+        },
+        {
           "title": "캄보디아, 계절근로자 데리러 간 韓공무원 구금",
           "link": "https://n.news.naver.com/mnews/article/020/0003772796?sid=102",
           "published_at": "2026-12-28T04:34:31"
+        },
+        {
+          "title": "“인턴에 붙으려고 인턴 합니다”… 취업 빙하기에 두 번 우는 청년들",
+          "link": "https://n.news.naver.com/mnews/article/020/0003772797?sid=102",
+          "published_at": "2026-12-28T04:34:33"
         },
         {
           "title": "청년 취업자 49개월째 내리막… 46%는 임금 낮은 비정규직",
@@ -355,34 +265,14 @@
           "published_at": "2026-12-28T04:34:36"
         },
         {
-          "title": "“학생 성공이 대학 경쟁력, 70년 특수교육-재활에 AI 접목”",
-          "link": "https://n.news.naver.com/mnews/article/020/0003772804?sid=102",
-          "published_at": "2026-12-28T04:34:53"
-        },
-        {
-          "title": "해 지면 한강-남산으로… 서울 지하철 밤 승하차 462만 명 늘어",
-          "link": "https://n.news.naver.com/mnews/article/020/0003772805?sid=102",
-          "published_at": "2026-12-28T04:34:56"
-        },
-        {
-          "title": "기부를 낳은 기부, 서로 ‘난로’가 되다",
-          "link": "https://n.news.naver.com/mnews/article/020/0003772806?sid=102",
-          "published_at": "2026-12-28T04:34:59"
-        },
-        {
-          "title": "오늘까지 수도권 최대 7cm 눈… “출근길 빙판 주의”",
-          "link": "https://n.news.naver.com/mnews/article/020/0003772808?sid=102",
-          "published_at": "2026-12-28T04:35:06"
-        },
-        {
-          "title": "여야, 청년고용촉진법 필버 두고 충돌… 내일 본회의 일몰법 8건 처리 불투명",
-          "link": "https://n.news.naver.com/mnews/article/020/0003772809?sid=102",
-          "published_at": "2026-12-28T04:35:09"
-        },
-        {
           "title": "동국대-DGIST도 강추위속 ‘曺탄핵 규탄’ 가결",
           "link": "https://n.news.naver.com/mnews/article/020/0003772811?sid=102",
           "published_at": "2026-12-28T04:35:14"
+        },
+        {
+          "title": "“교과서 속 삼권분립 지켜내자”… 중고생 2100명 국회앞 교복행진",
+          "link": "https://n.news.naver.com/mnews/article/020/0003772812?sid=102",
+          "published_at": "2026-12-28T04:35:16"
         },
         {
           "title": "고창 42.5cm 폭설-제주 눈폭풍… 고립되고 차량 충돌 잇달아",
@@ -394,7 +284,7 @@
     {
       "key": "hani",
       "name": "한겨레",
-      "count": 8,
+      "count": 6,
       "articles": [
         {
           "title": "[단독] 은평성모병원 간호사 ‘태움’ 사망…‘직장 괴롭힘’ 인정됐다",
@@ -417,7 +307,7 @@
           "published_at": "2026-12-27T22:34:10"
         },
         {
-          "title": "[대법원 해부④] 동질성 강한 관료적 서열주의 팽배, 보수적 다수의견 추종",
+          "title": "동질성 강한 관료적 서열주의 팽배, 보수적 다수의견 추종",
           "link": "https://n.news.naver.com/mnews/article/028/0002838750?sid=102",
           "published_at": "2026-12-28T05:02:08"
         },
@@ -425,39 +315,14 @@
           "title": "‘시국선언’·‘대자보’ 청년에게 물었다, 삼권분립과 편가르기를",
           "link": "https://n.news.naver.com/mnews/article/028/0002838754?sid=102",
           "published_at": "2026-12-28T05:02:19"
-        },
-        {
-          "title": "“붕 떠 있던 서울살이, 은평에선 ‘살고 있다’ 생각 들어요”",
-          "link": "https://n.news.naver.com/mnews/article/028/0002838755?sid=102",
-          "published_at": "2026-12-28T05:02:22"
-        },
-        {
-          "title": "인공지능 활용 책임 떠안는 출판 노동자들…“노동권 논의부터”",
-          "link": "https://n.news.naver.com/mnews/article/028/0002838756?sid=102",
-          "published_at": "2026-12-28T05:02:25"
         }
       ]
     },
     {
       "key": "khan",
       "name": "경향신문",
-      "count": 25,
+      "count": 18,
       "articles": [
-        {
-          "title": "“크리스마스 인조 트리는 20년 재활용”",
-          "link": "https://n.news.naver.com/mnews/article/032/0003491486?sid=102",
-          "published_at": "2026-12-27T19:22:01"
-        },
-        {
-          "title": "‘손흥민 이후’ 김민수 뜬다···패스 내주고 사라졌다 나타나 득점, 토마스 뮐러 닮았네",
-          "link": "https://n.news.naver.com/mnews/article/032/0003491488?sid=102",
-          "published_at": "2026-12-27T19:25:00"
-        },
-        {
-          "title": "일본 국대 많은 팀 진출 첫해 올스타 선정 “난 한국에서 온 22번”",
-          "link": "https://n.news.naver.com/mnews/article/032/0003491489?sid=102",
-          "published_at": "2026-12-27T19:25:01"
-        },
         {
           "title": "시속 190㎞ 강서브…한국 테니스팬들 홀린 안드레예바",
           "link": "https://n.news.naver.com/mnews/article/032/0003491490?sid=102",
@@ -489,14 +354,9 @@
           "published_at": "2026-12-27T19:58:01"
         },
         {
-          "title": "내년 ‘분리배출’ 시행 앞둔 우유팩, 헹궈서 종이류와 구분해 배출해야",
-          "link": "https://n.news.naver.com/mnews/article/032/0003491527?sid=102",
-          "published_at": "2026-12-27T20:01:01"
-        },
-        {
-          "title": "‘마을의 웃음꽃들’이 한꺼번에 영정으로",
-          "link": "https://n.news.naver.com/mnews/article/032/0003491528?sid=102",
-          "published_at": "2026-12-27T20:01:02"
+          "title": "AI가 추천한 경북 ‘새해 일출’ 명소는?",
+          "link": "https://n.news.naver.com/mnews/article/032/0003491525?sid=102",
+          "published_at": "2026-12-27T19:59:01"
         },
         {
           "title": "한강변 나뭇가지에 열린 고드름[포토뉴스]",
@@ -507,6 +367,11 @@
           "title": "정부 ‘장애인 차별 시정명령’ 18년간 6건뿐…인권 보호 소극적",
           "link": "https://n.news.naver.com/mnews/article/032/0003491531?sid=102",
           "published_at": "2026-12-27T20:05:00"
+        },
+        {
+          "title": "수장 거취·최종심 효력…대법, 헌재 ‘바람’에 흔들",
+          "link": "https://n.news.naver.com/mnews/article/032/0003491532?sid=102",
+          "published_at": "2026-12-27T20:05:01"
         },
         {
           "title": "대입 정시 상담…긴 대기줄[포토뉴스]",
@@ -539,51 +404,26 @@
           "published_at": "2026-12-27T21:56:00"
         },
         {
-          "title": "부산 동아대·고려대 세종캠퍼스, 대법원장 탄핵소추 규탄 결의안 채택···찬성 99.18%·98.4%",
-          "link": "https://n.news.naver.com/mnews/article/032/0003491554?sid=102",
-          "published_at": "2026-12-27T22:45:00"
-        },
-        {
-          "title": "“재개항 걸림돌” 공격받는 유족들…아물지 않은 상처에 국가가 ‘2차 가해’[제주항공 참사2년]",
-          "link": "https://n.news.naver.com/mnews/article/032/0003491562?sid=102",
-          "published_at": "2026-12-28T06:00:00"
-        },
-        {
           "title": "아시아 최초 “플라스틱 50% 감축” 약속한 대형마트…성과 측정조차 못 했다",
           "link": "https://n.news.naver.com/mnews/article/032/0003491558?sid=102",
           "published_at": "2026-12-28T06:00:08"
         },
         {
-          "title": "문턱 낮아진 ‘태권도’···장애인도·성인도 “태!권!”",
+          "title": "집 데려다 주고 떡볶이 파티 만이 아니다···문턱 낮아진 ‘태권도’ 장애인도·성인도 “태!권!”",
           "link": "https://n.news.naver.com/mnews/article/032/0003491559?sid=102",
           "published_at": "2026-12-28T06:00:09"
-        },
-        {
-          "title": "내란 때와 달리 국회와 대립하는 광장의 대학생들…투쟁 동력 어디로?",
-          "link": "https://n.news.naver.com/mnews/article/032/0003491561?sid=102",
-          "published_at": "2026-12-28T06:00:11"
-        },
-        {
-          "title": "김포공항 주변 건물 층수제한 어디까지···바뀐 ICAO 국제기준 대책 논의한다",
-          "link": "https://n.news.naver.com/mnews/article/032/0003491564?sid=102",
-          "published_at": "2026-12-28T06:00:12"
         }
       ]
     },
     {
       "key": "hankookilbo",
       "name": "한국일보",
-      "count": 8,
+      "count": 7,
       "articles": [
         {
-          "title": "동아대·한동대도 '대법원장 탄핵 규탄' 결의안 가결",
-          "link": "https://n.news.naver.com/mnews/article/469/0000973862?sid=102",
-          "published_at": "2026-12-27T22:36:11"
-        },
-        {
-          "title": "'조희대 탄핵 찬성' 했더니 \"빨갱이\" 조리돌림… 조롱·혐오로 얼룩진 대학가",
-          "link": "https://n.news.naver.com/mnews/article/469/0000973871?sid=102",
-          "published_at": "2026-12-28T04:30:15"
+          "title": "\"축구 판정 마음 안 든다고 심판 내쫓나\"… 중고생들 '손에 손잡고' 교복 행진",
+          "link": "https://n.news.naver.com/mnews/article/469/0000973856?sid=102",
+          "published_at": "2026-12-27T19:01:10"
         },
         {
           "title": "\"기름은 비싸서 목욕 때만 트는데\"… 연탄 보조금 반토막에 우는 '연탄마을'",
@@ -596,7 +436,7 @@
           "published_at": "2026-12-28T04:31:24"
         },
         {
-          "title": "'탄핵 철회' 찬성 151명? 76명?…  조희대 탄핵 소추 되돌릴 쟁점 세 가지",
+          "title": "'탄핵 철회'에 필요한 의원 151명? 76명?… 탄핵소추 되돌릴 쟁점 세 가지",
           "link": "https://n.news.naver.com/mnews/article/469/0000973889?sid=102",
           "published_at": "2026-12-28T04:31:35"
         },
@@ -620,12 +460,17 @@
     {
       "key": "kmib",
       "name": "국민일보",
-      "count": 8,
+      "count": 7,
       "articles": [
         {
           "title": "서울에 6㎝ 가까이 쌓여버린 눈…새벽에 더 쏟아진다",
           "link": "https://n.news.naver.com/mnews/article/005/0001893679?sid=102",
           "published_at": "2026-12-27T19:59:09"
+        },
+        {
+          "title": "[인사] 국무조정실·국무총리비서실 外",
+          "link": "https://n.news.naver.com/mnews/article/005/0001893681?sid=102",
+          "published_at": "2026-12-27T20:40:06"
         },
         {
           "title": "산황동 골프장 원형보전지 훼손 주장…범비대위 “기존도로” 반박",
@@ -648,16 +493,6 @@
           "published_at": "2026-12-27T23:32:24"
         },
         {
-          "title": "“‘국가계획 3관왕’ 디딤돌 삼아 바이오·헬스 미래 산업 육성”",
-          "link": "https://n.news.naver.com/mnews/article/005/0001893716?sid=102",
-          "published_at": "2026-12-28T01:12:11"
-        },
-        {
-          "title": "미용 봉사자 등 17명 타종 ‘붉은 양의 해’ 깨운다",
-          "link": "https://n.news.naver.com/mnews/article/005/0001893726?sid=102",
-          "published_at": "2026-12-28T01:24:07"
-        },
-        {
           "title": "AI가 바꾼 의대 꿀보직·헬보직… 수술과 뜨고 판독·검사 지고",
           "link": "https://n.news.naver.com/mnews/article/005/0001893750?sid=102",
           "published_at": "2026-12-28T06:13:12"
@@ -667,12 +502,17 @@
     {
       "key": "munhwa",
       "name": "문화일보",
-      "count": 12,
+      "count": 5,
       "articles": [
         {
           "title": "크리스마스의 기적…편의점 점주, 쓰러진 외국인 응급처치로 구해",
           "link": "https://n.news.naver.com/mnews/article/021/0002842779?sid=102",
           "published_at": "2026-12-27T19:13:11"
+        },
+        {
+          "title": "엄마가 선물 사러 간 사이…성탄절 화재로 사망한 장흥 삼남매, 부검 결과 ‘질식사’ 소견",
+          "link": "https://n.news.naver.com/mnews/article/021/0002842781?sid=102",
+          "published_at": "2026-12-27T19:39:11"
         },
         {
           "title": "179명 숨진 무안공항, 소방인력 2년째 ‘35명 그대로’… 충원 계획도 없다",
@@ -685,56 +525,16 @@
           "published_at": "2026-12-27T21:36:13"
         },
         {
-          "title": "“돈 줘” 부모 둔기로 폭행하고 동생에 흉기 던진 40대",
-          "link": "https://n.news.naver.com/mnews/article/021/0002842791?sid=102",
-          "published_at": "2026-12-27T22:14:19"
-        },
-        {
-          "title": "‘민주화 성지’ 호남 이어 ‘보수 심장’ TK 대학생도 결집",
-          "link": "https://n.news.naver.com/mnews/article/021/0002842793?sid=102",
-          "published_at": "2026-12-27T22:31:13"
-        },
-        {
-          "title": "고려대 세종캠·부산 동아대·포항 한동대, 조희대 탄핵 규탄안 채택",
-          "link": "https://n.news.naver.com/mnews/article/021/0002842795?sid=102",
-          "published_at": "2026-12-27T23:32:14"
-        },
-        {
-          "title": "3주째 광화문 1인 시위하는 오세훈의 외침…“李대통령, 대법원장 탄핵 입장 밝혀라”",
-          "link": "https://n.news.naver.com/mnews/article/021/0002842799?sid=102",
-          "published_at": "2026-12-28T04:59:11"
-        },
-        {
-          "title": "노원구 “민선9기 출범 6개월 재건축 속도전”…서울시 정비사업 종합평가 ‘우수’",
-          "link": "https://n.news.naver.com/mnews/article/021/0002842804?sid=102",
-          "published_at": "2026-12-28T06:43:12"
-        },
-        {
-          "title": "강남구, 中 상하이서 1800만 달러 수출상담 성과…中企 10곳 판로 개척",
-          "link": "https://n.news.naver.com/mnews/article/021/0002842805?sid=102",
-          "published_at": "2026-12-28T06:54:16"
-        },
-        {
           "title": "낙산 노을, 광화문 불빛, 인왕산 첫해…종로에서 여는 2027년",
           "link": "https://n.news.naver.com/mnews/article/021/0002842806?sid=102",
           "published_at": "2026-12-28T06:54:18"
-        },
-        {
-          "title": "올해 622명 취업 성공, 서울 중구 “교육부터 취업까지 원스톱 지원”…‘일자리 명가’ 자리매김",
-          "link": "https://n.news.naver.com/mnews/article/021/0002842807?sid=102",
-          "published_at": "2026-12-28T06:55:13"
-        },
-        {
-          "title": "홍성→서울 41분 ‘서해안 KTX’ 본궤도… 개통 목표는 2031년→2035년 ‘4년 지연’",
-          "link": "https://n.news.naver.com/mnews/article/021/0002842808?sid=102",
-          "published_at": "2026-12-28T06:59:12"
         }
       ]
     },
     {
       "key": "mk",
       "name": "매일경제",
-      "count": 7,
+      "count": 4,
       "articles": [
         {
           "title": "총궐기 후 탄핵규탄 확산 … 학생총회 소집 100건 넘어",
@@ -742,24 +542,9 @@
           "published_at": "2026-12-27T19:03:08"
         },
         {
-          "title": "“성탄절 연휴 덮친 눈폭탄”…전남·광주서 축사 붕괴·교통사고 등 피해 속출",
-          "link": "https://n.news.naver.com/mnews/article/009/0005783339?sid=102",
-          "published_at": "2026-12-27T19:21:08"
-        },
-        {
-          "title": "“근로자 21명 데리러 간건데”…경주시 공무원, 캄보디아 현지서 구금?",
-          "link": "https://n.news.naver.com/mnews/article/009/0005783343?sid=102",
-          "published_at": "2026-12-27T20:15:07"
-        },
-        {
-          "title": "총궐기 후 탄핵규탄 확산 … 학생총회 소집 100건 넘어",
-          "link": "https://n.news.naver.com/mnews/article/009/0005783348?sid=102",
-          "published_at": "2026-12-27T21:38:16"
-        },
-        {
-          "title": "조희대 탄핵심판 이번 주 본격화…28일 재판관회의·29일 첫 준비기일",
-          "link": "https://n.news.naver.com/mnews/article/009/0005783363?sid=102",
-          "published_at": "2026-12-28T06:15:05"
+          "title": "영하권 날씨에 빙판길 … 월요일 출근대란 '비상'",
+          "link": "https://n.news.naver.com/mnews/article/009/0005783349?sid=102",
+          "published_at": "2026-12-27T21:38:27"
         },
         {
           "title": "“눈치 보여 못 쓰나”…문턱 낮춘 육아기 10시 출근제, 반년 만에 신청 반토막",
@@ -776,39 +561,19 @@
     {
       "key": "hankyung",
       "name": "한국경제",
-      "count": 5,
+      "count": 1,
       "articles": [
-        {
-          "title": "삼성전자도 뚫렸다…협력사 해킹에 임직원 개인정보 유출",
-          "link": "https://n.news.naver.com/mnews/article/015/0005370212?sid=102",
-          "published_at": "2026-12-27T19:43:11"
-        },
         {
           "title": "졸업하면 삼전닉스 입사라는데…합격하고도 안 가는 이유",
           "link": "https://n.news.naver.com/mnews/article/015/0005370221?sid=102",
           "published_at": "2026-12-27T20:58:15"
-        },
-        {
-          "title": "백해룡, 이선균 3주기 맞아 고백…\"부고 접한 날 밤 통곡\"",
-          "link": "https://n.news.naver.com/mnews/article/015/0005370244?sid=102",
-          "published_at": "2026-12-28T00:48:09"
-        },
-        {
-          "title": "월급 400만원에 놀면서 일한다더니…여권부터 빼앗겼다 [판결문 속의 세상]",
-          "link": "https://n.news.naver.com/mnews/article/015/0005370248?sid=102",
-          "published_at": "2026-12-28T06:01:12"
-        },
-        {
-          "title": "'우리 아이가 달라졌어요'…서울 학부모들 주목한 '이 학교'",
-          "link": "https://n.news.naver.com/mnews/article/015/0005370260?sid=102",
-          "published_at": "2026-12-28T06:43:12"
         }
       ]
     },
     {
       "key": "yna",
       "name": "연합뉴스",
-      "count": 39,
+      "count": 29,
       "articles": [
         {
           "title": "토스도 해킹 피해…계열사·제휴업체 임직원 개인정보 유출",
@@ -821,44 +586,19 @@
           "published_at": "2026-12-27T19:05:37"
         },
         {
-          "title": "삼성전자 DS부문 임직원 개인정보 유출…협력사 해킹 여파",
-          "link": "https://n.news.naver.com/mnews/article/001/0016522196?sid=102",
-          "published_at": "2026-12-27T19:10:56"
-        },
-        {
           "title": "서울에 최고 6㎝ 가까이 눈 쌓여…새벽 한 차례 더 쏟아져",
           "link": "https://n.news.naver.com/mnews/article/001/0016522198?sid=102",
           "published_at": "2026-12-27T19:21:12"
         },
         {
-          "title": "강남역에 내리는 눈",
-          "link": "https://n.news.naver.com/mnews/article/001/0016522203?sid=102",
-          "published_at": "2026-12-27T19:49:39"
+          "title": "코레일, 내일 출근 시간대 수도권 전철 13회 추가 운행",
+          "link": "https://n.news.naver.com/mnews/article/001/0016522200?sid=102",
+          "published_at": "2026-12-27T19:42:17"
         },
         {
-          "title": "내 작은 눈사람",
-          "link": "https://n.news.naver.com/mnews/article/001/0016522204?sid=102",
-          "published_at": "2026-12-27T19:50:25"
-        },
-        {
-          "title": "눈사람 만들어볼까",
-          "link": "https://n.news.naver.com/mnews/article/001/0016522205?sid=102",
-          "published_at": "2026-12-27T19:50:33"
-        },
-        {
-          "title": "작디작은 눈사람",
-          "link": "https://n.news.naver.com/mnews/article/001/0016522206?sid=102",
-          "published_at": "2026-12-27T19:50:37"
-        },
-        {
-          "title": "서울에 내리는 눈",
-          "link": "https://n.news.naver.com/mnews/article/001/0016522207?sid=102",
-          "published_at": "2026-12-27T19:50:48"
-        },
-        {
-          "title": "강남역에 내리는 눈",
-          "link": "https://n.news.naver.com/mnews/article/001/0016522209?sid=102",
-          "published_at": "2026-12-27T19:52:27"
+          "title": "눈 내린 서울",
+          "link": "https://n.news.naver.com/mnews/article/001/0016522201?sid=102",
+          "published_at": "2026-12-27T19:49:31"
         },
         {
           "title": "[날씨] 월요일 아침까지 중부·전라권 눈…출근길 빙판 주의",
@@ -896,11 +636,6 @@
           "published_at": "2026-12-27T20:33:05"
         },
         {
-          "title": "[그래픽] 쿠바 인근 미국 병력 집결 현황",
-          "link": "https://n.news.naver.com/mnews/article/001/0016522222?sid=102",
-          "published_at": "2026-12-27T20:48:50"
-        },
-        {
           "title": "한동대 학생총회서 대법원장 탄핵소추 규탄 결의안 가결",
           "link": "https://n.news.naver.com/mnews/article/001/0016522224?sid=102",
           "published_at": "2026-12-27T21:26:54"
@@ -911,19 +646,14 @@
           "published_at": "2026-12-27T21:29:57"
         },
         {
-          "title": "화성서 눈길에 미끄러진 SUV가 가압장 들이받아…100여가구 단수",
-          "link": "https://n.news.naver.com/mnews/article/001/0016522232?sid=102",
-          "published_at": "2026-12-27T22:05:10"
-        },
-        {
           "title": "한동대 학생총회서 대법원장 탄핵소추 규탄 결의안 가결(종합)",
           "link": "https://n.news.naver.com/mnews/article/001/0016522234?sid=102",
           "published_at": "2026-12-27T22:19:34"
         },
         {
-          "title": "한동대·동아대·고대 세종캠 학생총회, 대법원장 탄핵소추 규탄 결의",
-          "link": "https://n.news.naver.com/mnews/article/001/0016522237?sid=102",
-          "published_at": "2026-12-27T22:50:45"
+          "title": "기상청 \"제주 제주 서쪽 바다서 규모 2.4 지진…피해 없을 듯\"",
+          "link": "https://n.news.naver.com/mnews/article/001/0016522247?sid=102",
+          "published_at": "2026-12-28T01:20:36"
         },
         {
           "title": "중부지방 아침까지 눈 1∼5㎝…빙판길 교통안전·보행 주의",
@@ -931,29 +661,9 @@
           "published_at": "2026-12-28T05:32:48"
         },
         {
-          "title": "보기 힘들어진 4㎏ 아기…100명 중 2명도 안 돼",
-          "link": "https://n.news.naver.com/mnews/article/001/0016522264?sid=102",
-          "published_at": "2026-12-28T05:57:00"
-        },
-        {
-          "title": "국토부, 자율주행 실증사업 참여 지역·기업 공모…29일 설명회",
-          "link": "https://n.news.naver.com/mnews/article/001/0016522266?sid=102",
-          "published_at": "2026-12-28T06:00:00"
-        },
-        {
-          "title": "'김포공항 고도제한' 합리적 적용 방안은…서울시 포럼",
-          "link": "https://n.news.naver.com/mnews/article/001/0016522268?sid=102",
-          "published_at": "2026-12-28T06:00:01"
-        },
-        {
           "title": "\"지진에 손상된 화성기지 복구\"…서울시립과학관 방탈출프로그램",
           "link": "https://n.news.naver.com/mnews/article/001/0016522269?sid=102",
           "published_at": "2026-12-28T06:00:02"
-        },
-        {
-          "title": "국내 대학 논문 수, 10년만에 7만편 돌파…역대 최다",
-          "link": "https://n.news.naver.com/mnews/article/001/0016522271?sid=102",
-          "published_at": "2026-12-28T06:00:03"
         },
         {
           "title": "대법 \"법관 기피신청 기각 결정 전 재판절차 진행하면 무효\"",
@@ -971,14 +681,19 @@
           "published_at": "2026-12-28T06:00:05"
         },
         {
-          "title": "부산·울산 맑고 경남 내륙 가끔 눈…\"건조해 불조심\"",
-          "link": "https://n.news.naver.com/mnews/article/001/0016522278?sid=102",
-          "published_at": "2026-12-28T06:12:49"
+          "title": "\"남녀 구분 없이 설거지 당번제\"…학생들이 주도한 양성평등",
+          "link": "https://n.news.naver.com/mnews/article/001/0016522273?sid=102",
+          "published_at": "2026-12-28T06:00:05"
         },
         {
-          "title": "세종과 충남 곳에 따라 가끔 눈…\"빙판길 주의\"",
-          "link": "https://n.news.naver.com/mnews/article/001/0016522282?sid=102",
-          "published_at": "2026-12-28T06:16:35"
+          "title": "[삶] \"여직원은 하루에 30번 욕설 들어요…남직원은 안 듣는다는데\"",
+          "link": "https://n.news.naver.com/mnews/article/001/0016522275?sid=102",
+          "published_at": "2026-12-28T06:01:01"
+        },
+        {
+          "title": "제주, 대체로 흐리다 오후부터 구름 많아",
+          "link": "https://n.news.naver.com/mnews/article/001/0016522276?sid=102",
+          "published_at": "2026-12-28T06:07:16"
         },
         {
           "title": "대구·경북, 아침 기온 영하권…낮 최고 1∼7도",
@@ -986,9 +701,9 @@
           "published_at": "2026-12-28T06:25:28"
         },
         {
-          "title": "내년 5대 사이버위협은…AI 자율해킹 확산하고 섀도AI 위험도",
-          "link": "https://n.news.naver.com/mnews/article/001/0016522287?sid=102",
-          "published_at": "2026-12-28T06:30:01"
+          "title": "코이카 노조, 부산 이전 내부 반발에 대응…경영진과 첫 대화",
+          "link": "https://n.news.naver.com/mnews/article/001/0016522286?sid=102",
+          "published_at": "2026-12-28T06:30:00"
         },
         {
           "title": "[유형재의 새록새록] 여명 속 황금빛 비상…2027년 희망 열다",
@@ -1001,35 +716,40 @@
           "published_at": "2026-12-28T06:43:54"
         },
         {
-          "title": "고속도로 달리던 화물차 중앙분리대 충돌…음주운전 60대 적발",
-          "link": "https://n.news.naver.com/mnews/article/001/0016522297?sid=102",
-          "published_at": "2026-12-28T06:47:55"
+          "title": "가상자산 거래소 4곳에 해킹 협박 8건…금감원 핫라인 구축",
+          "link": "https://n.news.naver.com/mnews/article/001/0016522293?sid=102",
+          "published_at": "2026-12-28T06:45:00"
         }
       ]
     },
     {
       "key": "newsis",
       "name": "뉴시스",
-      "count": 41,
+      "count": 50,
       "articles": [
+        {
+          "title": "진도 선박 충돌로 누출된 벙커C유 제주 해상까지 확산",
+          "link": "https://n.news.naver.com/mnews/article/003/0014408559?sid=102",
+          "published_at": "2026-12-27T19:01:37"
+        },
+        {
+          "title": "강원내륙·산지 '대설'…동해안 산불·화재 주의",
+          "link": "https://n.news.naver.com/mnews/article/003/0014408560?sid=102",
+          "published_at": "2026-12-27T19:10:10"
+        },
         {
           "title": "복지차관, '성탄절 화재' 세 남매 빈소 조문…\"취약계층 돌봄점검\"",
           "link": "https://n.news.naver.com/mnews/article/003/0014408561?sid=102",
           "published_at": "2026-12-27T19:12:16"
         },
         {
+          "title": "장흥 화재 참변 세 남매 28일 발인…애도·지원 이어져",
+          "link": "https://n.news.naver.com/mnews/article/003/0014408565?sid=102",
+          "published_at": "2026-12-27T19:23:13"
+        },
+        {
           "title": "많은 양 눈 내리는 서울",
           "link": "https://n.news.naver.com/mnews/article/003/0014408576?sid=102",
-          "published_at": "2026-12-27T19:36:14"
-        },
-        {
-          "title": "눈 쌓인 차량",
-          "link": "https://n.news.naver.com/mnews/article/003/0014408572?sid=102",
-          "published_at": "2026-12-27T19:36:14"
-        },
-        {
-          "title": "눈길에 차량 서행",
-          "link": "https://n.news.naver.com/mnews/article/003/0014408569?sid=102",
           "published_at": "2026-12-27T19:36:14"
         },
         {
@@ -1048,14 +768,29 @@
           "published_at": "2026-12-27T20:13:15"
         },
         {
+          "title": "경남베트남교민회, 'STX 후원 자국음식잔치' 올해 마지막 장식",
+          "link": "https://n.news.naver.com/mnews/article/003/0014408589?sid=102",
+          "published_at": "2026-12-27T20:58:38"
+        },
+        {
           "title": "경차 자리 3칸을 혼자서…용인 아파트 '민폐 주차' 눈살",
           "link": "https://n.news.naver.com/mnews/article/003/0014408590?sid=102",
           "published_at": "2026-12-27T21:00:00"
         },
         {
-          "title": "與이언주 \"한은 이전 강제할 수 없어…자율적으로 결정할 수 있도록 해야\"",
-          "link": "https://n.news.naver.com/mnews/article/003/0014408593?sid=102",
-          "published_at": "2026-12-27T21:00:46"
+          "title": "[속보]고려대 세종 '曺 탄핵 규탄' 총회…669명 참석, 정족수 648명 충족",
+          "link": "https://n.news.naver.com/mnews/article/003/0014408605?sid=102",
+          "published_at": "2026-12-27T21:41:54"
+        },
+        {
+          "title": "신안 주택 보일러실서 불…인명 피해 없어",
+          "link": "https://n.news.naver.com/mnews/article/003/0014408606?sid=102",
+          "published_at": "2026-12-27T21:51:03"
+        },
+        {
+          "title": "\"주먹보다 돈\"…보이스피싱·불법 도박 옮겨간 MZ 조직폭력배",
+          "link": "https://n.news.naver.com/mnews/article/003/0014408607?sid=102",
+          "published_at": "2026-12-27T22:00:00"
         },
         {
           "title": "용인 가구 공장서 화재…대응 1단계",
@@ -1063,9 +798,29 @@
           "published_at": "2026-12-27T22:24:29"
         },
         {
+          "title": "한동대도 '曺탄핵소추' 규탄 가결…찬성률 93.3%",
+          "link": "https://n.news.naver.com/mnews/article/003/0014408611?sid=102",
+          "published_at": "2026-12-27T22:35:54"
+        },
+        {
+          "title": "동아대 학생총회, 대법원장 탄핵소추안 규탄 결의안 채택…99.2% 찬성",
+          "link": "https://n.news.naver.com/mnews/article/003/0014408612?sid=102",
+          "published_at": "2026-12-27T22:37:19"
+        },
+        {
           "title": "\"귀갓길 동선 겹쳤다고 성범죄자 의심\"…CCTV 확보해 누명 벗어",
           "link": "https://n.news.naver.com/mnews/article/003/0014408614?sid=102",
           "published_at": "2026-12-27T23:00:00"
+        },
+        {
+          "title": "조희대 탄핵 규탄 학생총회 결과 기다리는 고려대 세종캠퍼스 학생들",
+          "link": "https://n.news.naver.com/mnews/article/003/0014408618?sid=102",
+          "published_at": "2026-12-27T23:27:41"
+        },
+        {
+          "title": "은박담요 두르고…조희대 탄핵 규탄 학생총회 결과 기다리는 학생들",
+          "link": "https://n.news.naver.com/mnews/article/003/0014408617?sid=102",
+          "published_at": "2026-12-27T23:27:41"
         },
         {
           "title": "교통대 '曺탄핵 규탄' 학생총회 개의…충북권 대학 최초",
@@ -1098,16 +853,6 @@
           "published_at": "2026-12-28T00:00:00"
         },
         {
-          "title": "[오늘의 주요일정]강원(12월28일 월요일)",
-          "link": "https://n.news.naver.com/mnews/article/003/0014408642?sid=102",
-          "published_at": "2026-12-28T00:21:33"
-        },
-        {
-          "title": "눈·한파 속 밤늦게까지 버틴 고려대 세종캠…曺 탄핵 규탄안 가결(종합)",
-          "link": "https://n.news.naver.com/mnews/article/003/0014408643?sid=102",
-          "published_at": "2026-12-28T00:27:17"
-        },
-        {
           "title": "한국교통대 학생총회, 충북권 첫 '曺탄핵 규탄' 가결…찬성 94.6%(종합)",
           "link": "https://n.news.naver.com/mnews/article/003/0014408644?sid=102",
           "published_at": "2026-12-28T00:49:05"
@@ -1118,8 +863,13 @@
           "published_at": "2026-12-28T04:00:00"
         },
         {
-          "title": "제주, 새벽까지 비·눈…출근길 빙판길·높은 물결 유의",
-          "link": "https://n.news.naver.com/mnews/article/003/0014408668?sid=102",
+          "title": "[오늘의 주요일정]제주(12월28일 월요일)",
+          "link": "https://n.news.naver.com/mnews/article/003/0014408655?sid=102",
+          "published_at": "2026-12-28T04:30:00"
+        },
+        {
+          "title": "월요일 출근길 경기남부 영하권…쌓인 눈 빙판길 주의",
+          "link": "https://n.news.naver.com/mnews/article/003/0014408667?sid=102",
           "published_at": "2026-12-28T05:00:00"
         },
         {
@@ -1128,19 +878,34 @@
           "published_at": "2026-12-28T05:00:00"
         },
         {
-          "title": "대전·세종·충남 가끔 눈 또는 비…바람도 강해 매우 추워",
-          "link": "https://n.news.naver.com/mnews/article/003/0014408660?sid=102",
+          "title": "[오늘의 주요일정]경기북부(12월28일 월요일)",
+          "link": "https://n.news.naver.com/mnews/article/003/0014408664?sid=102",
           "published_at": "2026-12-28T05:00:00"
         },
         {
-          "title": "[오늘의 주요일정]경남(12월28일 월요일)",
-          "link": "https://n.news.naver.com/mnews/article/003/0014408659?sid=102",
+          "title": "[오늘의 주요일정]인천·김포·부천(12월28일 월요일)",
+          "link": "https://n.news.naver.com/mnews/article/003/0014408663?sid=102",
           "published_at": "2026-12-28T05:00:00"
         },
         {
-          "title": "작은 문신인데 안 지워져?…\"크기보다 '이것' 중요\"[인터뷰]",
-          "link": "https://n.news.naver.com/mnews/article/003/0014408675?sid=102",
-          "published_at": "2026-12-28T05:02:00"
+          "title": "[오늘의 주요일정]부산(12월28일 월요일)",
+          "link": "https://n.news.naver.com/mnews/article/003/0014408661?sid=102",
+          "published_at": "2026-12-28T05:00:00"
+        },
+        {
+          "title": "[오늘의 주요일정]경기남부(12월28일 월요일)",
+          "link": "https://n.news.naver.com/mnews/article/003/0014408657?sid=102",
+          "published_at": "2026-12-28T05:00:00"
+        },
+        {
+          "title": "[오늘의 주요일정]식품의약품안전처(12월28일 월요일)",
+          "link": "https://n.news.naver.com/mnews/article/003/0014408674?sid=102",
+          "published_at": "2026-12-28T05:01:00"
+        },
+        {
+          "title": "[오늘의 주요일정]서울시(12월28일 월요일)",
+          "link": "https://n.news.naver.com/mnews/article/003/0014408697?sid=102",
+          "published_at": "2026-12-28T06:00:00"
         },
         {
           "title": "서울시, 김포공항 고도제한 국내 적용 방안 공개 토론",
@@ -1148,8 +913,23 @@
           "published_at": "2026-12-28T06:00:00"
         },
         {
+          "title": "'파견검사 0명' 조작기소 특검…오늘부터 중수청 수사관들 출근",
+          "link": "https://n.news.naver.com/mnews/article/003/0014408694?sid=102",
+          "published_at": "2026-12-28T06:00:00"
+        },
+        {
+          "title": "[오늘의 주요일정]대구경북(12월28일 월요일)",
+          "link": "https://n.news.naver.com/mnews/article/003/0014408693?sid=102",
+          "published_at": "2026-12-28T06:00:00"
+        },
+        {
           "title": "[오늘의 주요일정]고용노동부(12월28일 월요일)",
           "link": "https://n.news.naver.com/mnews/article/003/0014408692?sid=102",
+          "published_at": "2026-12-28T06:00:00"
+        },
+        {
+          "title": "[오늘의 주요일정]보건복지부(12월28일 월요일)",
+          "link": "https://n.news.naver.com/mnews/article/003/0014408691?sid=102",
           "published_at": "2026-12-28T06:00:00"
         },
         {
@@ -1163,21 +943,6 @@
           "published_at": "2026-12-28T06:00:00"
         },
         {
-          "title": "[오늘의 주요일정]충북(12월28일 월요일)",
-          "link": "https://n.news.naver.com/mnews/article/003/0014408681?sid=102",
-          "published_at": "2026-12-28T06:00:00"
-        },
-        {
-          "title": "대법 \"기피신청 기각 확정 전 재판 진행…효력 없어\"",
-          "link": "https://n.news.naver.com/mnews/article/003/0014408680?sid=102",
-          "published_at": "2026-12-28T06:00:00"
-        },
-        {
-          "title": "[오늘의 주요일정]사회(12월28일 월요일)",
-          "link": "https://n.news.naver.com/mnews/article/003/0014408679?sid=102",
-          "published_at": "2026-12-28T06:00:00"
-        },
-        {
           "title": "[단독]소방특사경 2256명 중 수사 전담 124명뿐…6개 본부는 '0명'",
           "link": "https://n.news.naver.com/mnews/article/003/0014408702?sid=102",
           "published_at": "2026-12-28T06:01:00"
@@ -1188,14 +953,14 @@
           "published_at": "2026-12-28T06:01:00"
         },
         {
+          "title": "헌재, '조희대 탄핵심판' 첫 변론준비기일 하루 앞 재판관회의",
+          "link": "https://n.news.naver.com/mnews/article/003/0014408700?sid=102",
+          "published_at": "2026-12-28T06:01:00"
+        },
+        {
           "title": "'육아기 10시 출근제' 문턱 낮췄지만…신규 지원은 감소세",
           "link": "https://n.news.naver.com/mnews/article/003/0014408703?sid=102",
           "published_at": "2026-12-28T06:02:00"
-        },
-        {
-          "title": "\"노인 서 있는데 젊은 승객들이 교통약자석 앉아 못 본 척\"",
-          "link": "https://n.news.naver.com/mnews/article/003/0014408707?sid=102",
-          "published_at": "2026-12-28T06:30:00"
         },
         {
           "title": "\"삼권분립 지키자\" 중고생 2100명 '曺탄핵 규탄' 교복행진[간추린 주말 뉴스]",
@@ -1208,11 +973,6 @@
           "published_at": "2026-12-28T06:38:07"
         },
         {
-          "title": "'괴산·제천 영하 5도'…충북, 흐리고 1㎝ 눈 날림",
-          "link": "https://n.news.naver.com/mnews/article/003/0014408709?sid=102",
-          "published_at": "2026-12-28T06:38:14"
-        },
-        {
           "title": "부산, 대체로 맑은 날씨…낮 최고기온 8도",
           "link": "https://n.news.naver.com/mnews/article/003/0014408710?sid=102",
           "published_at": "2026-12-28T06:38:23"
@@ -1222,12 +982,12 @@
     {
       "key": "news1",
       "name": "뉴스1",
-      "count": 65,
+      "count": 54,
       "articles": [
         {
-          "title": "강남 유명 프랜차이즈 식당 탈의실서 불법촬영…40대 남성 입건",
-          "link": "https://n.news.naver.com/mnews/article/421/0009366752?sid=102",
-          "published_at": "2026-12-27T19:14:54"
+          "title": "한동대학교 대법원장 탄핵소추 학생총회 소집",
+          "link": "https://n.news.naver.com/mnews/article/421/0009366754?sid=102",
+          "published_at": "2026-12-27T19:20:21"
         },
         {
           "title": "한동대 총학 대법원장 탄핵 소추 학생총회 소집",
@@ -1240,14 +1000,24 @@
           "published_at": "2026-12-27T19:20:29"
         },
         {
-          "title": "진도 화물선 충돌로 유출된 벙커C유, 제주 추자도 해역까지 확산",
-          "link": "https://n.news.naver.com/mnews/article/421/0009366768?sid=102",
-          "published_at": "2026-12-27T19:49:28"
+          "title": "한동대 대법원장 탄핵 소추 학생 총회 소집",
+          "link": "https://n.news.naver.com/mnews/article/421/0009366757?sid=102",
+          "published_at": "2026-12-27T19:20:34"
         },
         {
-          "title": "서울 전역 대설주의보…6㎝ 가까이 적설, 28일 새벽 또 눈",
-          "link": "https://n.news.naver.com/mnews/article/421/0009366769?sid=102",
-          "published_at": "2026-12-27T19:50:09"
+          "title": "한동대 총학생회 대법원장 탄핵소추 학생 총회 준비",
+          "link": "https://n.news.naver.com/mnews/article/421/0009366758?sid=102",
+          "published_at": "2026-12-27T19:20:41"
+        },
+        {
+          "title": "복지차관, 장흥 화재 참사 세 남매 빈소 조문…\"취약계층 돌봄 재점검\"",
+          "link": "https://n.news.naver.com/mnews/article/421/0009366760?sid=102",
+          "published_at": "2026-12-27T19:26:42"
+        },
+        {
+          "title": "[부고] 고창수 씨(전 파키스탄 대사·시인) 별세",
+          "link": "https://n.news.naver.com/mnews/article/421/0009366765?sid=102",
+          "published_at": "2026-12-27T19:46:23"
         },
         {
           "title": "코레일, 서울 전역 대설주의보에 내일 출근길 전철 13회 증편",
@@ -1255,29 +1025,14 @@
           "published_at": "2026-12-27T19:56:25"
         },
         {
-          "title": "이연신 전 경민대 총장 별세…향년 100세",
-          "link": "https://n.news.naver.com/mnews/article/421/0009366775?sid=102",
-          "published_at": "2026-12-27T20:12:20"
-        },
-        {
           "title": "부산 영도 해상서 선박 작업하다 빠진 60대 구조",
           "link": "https://n.news.naver.com/mnews/article/421/0009366776?sid=102",
           "published_at": "2026-12-27T20:14:19"
         },
         {
-          "title": "주택화재로 숨진 삼남매 분향소",
-          "link": "https://n.news.naver.com/mnews/article/421/0009366778?sid=102",
-          "published_at": "2026-12-27T20:26:06"
-        },
-        {
           "title": "장흥 주택 화재로 숨진 삼남매 분향소",
           "link": "https://n.news.naver.com/mnews/article/421/0009366779?sid=102",
           "published_at": "2026-12-27T20:26:16"
-        },
-        {
-          "title": "차의과학대 '조희대 탄핵 규탄' 학생총회…정족수 미달로 무산(종합)",
-          "link": "https://n.news.naver.com/mnews/article/421/0009366783?sid=102",
-          "published_at": "2026-12-27T20:37:04"
         },
         {
           "title": "성탄절 연휴 전남광주 폭설·강풍…피해 신고 96건 잇따라(종합)",
@@ -1290,9 +1045,9 @@
           "published_at": "2026-12-27T21:34:05"
         },
         {
-          "title": "[속보] 동아대 학생총회 '조희대 탄핵안 규탄 결의안' 가결",
-          "link": "https://n.news.naver.com/mnews/article/421/0009366817?sid=102",
-          "published_at": "2026-12-27T22:08:26"
+          "title": "신안 단층 주택서 화재…거주자 3명 대피",
+          "link": "https://n.news.naver.com/mnews/article/421/0009366815?sid=102",
+          "published_at": "2026-12-27T21:49:09"
         },
         {
           "title": "동아대 학생총회, 조희대 탄핵소추 규탄 결의 가결…1695명(99.2%) 찬성",
@@ -1320,43 +1075,13 @@
           "published_at": "2026-12-27T23:20:54"
         },
         {
-          "title": "고려대 세종캠퍼스 학생총회서 대법원장 탄핵소추 규탄 결의안 가결",
-          "link": "https://n.news.naver.com/mnews/article/421/0009366828?sid=102",
-          "published_at": "2026-12-27T23:32:46"
-        },
-        {
           "title": "한파 뚫고 1840명 결집…동아대 학생총회 '조희대 탄핵 규탄안' 가결(종합)",
           "link": "https://n.news.naver.com/mnews/article/421/0009366829?sid=102",
           "published_at": "2026-12-27T23:47:08"
         },
         {
-          "title": "[알림] 뉴스1 콘텐츠 저작권 고지",
-          "link": "https://n.news.naver.com/mnews/article/421/0009366830?sid=102",
-          "published_at": "2026-12-28T00:00:00"
-        },
-        {
-          "title": "대전대 정시모집 신입생 선발…학부 통합 등 전형 변화 주목",
-          "link": "https://n.news.naver.com/mnews/article/421/0009366858?sid=102",
-          "published_at": "2026-12-28T05:00:00"
-        },
-        {
-          "title": "[오늘의 주요일정] 경기(28일, 월)",
-          "link": "https://n.news.naver.com/mnews/article/421/0009366857?sid=102",
-          "published_at": "2026-12-28T05:00:00"
-        },
-        {
-          "title": "[오늘의 날씨] 전남광주(28일, 월)…아침까지 1~3㎝ 눈·비, 낮 최고 9도",
-          "link": "https://n.news.naver.com/mnews/article/421/0009366855?sid=102",
-          "published_at": "2026-12-28T05:00:00"
-        },
-        {
-          "title": "[오늘의 주요일정] 대전·충남(28일, 월)",
-          "link": "https://n.news.naver.com/mnews/article/421/0009366853?sid=102",
-          "published_at": "2026-12-28T05:00:00"
-        },
-        {
-          "title": "[오늘의 날씨] 세종·충북(28일, 월)…구름 많다가 아침 일부 지역 눈",
-          "link": "https://n.news.naver.com/mnews/article/421/0009366852?sid=102",
+          "title": "[오늘의 주요일정] 세종·충북(28일, 월)",
+          "link": "https://n.news.naver.com/mnews/article/421/0009366864?sid=102",
           "published_at": "2026-12-28T05:00:00"
         },
         {
@@ -1370,33 +1095,18 @@
           "published_at": "2026-12-28T05:00:00"
         },
         {
-          "title": "[오늘의 날씨] 경기(28일, 월)…아침까지 '최대 7㎝ 눈'",
-          "link": "https://n.news.naver.com/mnews/article/421/0009366845?sid=102",
+          "title": "[오늘의 주요일정] 전남광주 (28일, 월)",
+          "link": "https://n.news.naver.com/mnews/article/421/0009366848?sid=102",
           "published_at": "2026-12-28T05:00:00"
         },
         {
-          "title": "李정부 첫 공소청 수장은 누구…검찰총장후보추천위 오늘 개최",
-          "link": "https://n.news.naver.com/mnews/article/421/0009366843?sid=102",
+          "title": "[오늘의 날씨]울산(28일, 월)…맑고, 아침 최저 -2도",
+          "link": "https://n.news.naver.com/mnews/article/421/0009366847?sid=102",
           "published_at": "2026-12-28T05:00:00"
         },
         {
-          "title": "요즘 20대는 왜 키는 크고 얼굴 작을까…과학 전문가 \"진화한 게 아니다\"",
-          "link": "https://n.news.naver.com/mnews/article/421/0009366841?sid=102",
-          "published_at": "2026-12-28T05:00:00"
-        },
-        {
-          "title": "60세에 5억 들고 은퇴했는데 74세에 빈털터리?…\"자녀 지원은 독약\"",
-          "link": "https://n.news.naver.com/mnews/article/421/0009366840?sid=102",
-          "published_at": "2026-12-28T05:00:00"
-        },
-        {
-          "title": "[오늘의 주요일정] 전북(28일, 월)",
-          "link": "https://n.news.naver.com/mnews/article/421/0009366839?sid=102",
-          "published_at": "2026-12-28T05:00:00"
-        },
-        {
-          "title": "[오늘의날씨] 인천(28일,월)…예상 적설 7㎝, 빙판길 주의",
-          "link": "https://n.news.naver.com/mnews/article/421/0009366838?sid=102",
+          "title": "\"10억 모으는 것보다 쉽다\"…직장인 노후 월 520만원 받는 방법 '솔깃'",
+          "link": "https://n.news.naver.com/mnews/article/421/0009366844?sid=102",
           "published_at": "2026-12-28T05:00:00"
         },
         {
@@ -1410,6 +1120,16 @@
           "published_at": "2026-12-28T05:00:02"
         },
         {
+          "title": "[오늘의 날씨] 부산·경남(28일, 월)…아침 최저 -3도, 경남서부 가끔 눈",
+          "link": "https://n.news.naver.com/mnews/article/421/0009366866?sid=102",
+          "published_at": "2026-12-28T05:01:00"
+        },
+        {
+          "title": "특검, '공추비 의혹' 노태악 전 선관위원장 오늘 2차 소환 조사",
+          "link": "https://n.news.naver.com/mnews/article/421/0009366870?sid=102",
+          "published_at": "2026-12-28T05:30:00"
+        },
+        {
           "title": "미리내집 전세금, 시세보다 최대 56%↓…올림픽파크포레온 6억 저렴",
           "link": "https://n.news.naver.com/mnews/article/421/0009366874?sid=102",
           "published_at": "2026-12-28T05:40:00"
@@ -1420,28 +1140,18 @@
           "published_at": "2026-12-28T05:50:00"
         },
         {
-          "title": "이승돈 농진청장 \"AI로 영농 문턱 낮추고, 밭농업 기계화 완성\"",
-          "link": "https://n.news.naver.com/mnews/article/421/0009366896?sid=102",
+          "title": "\"정족수 채워라\"…대전 대학가 '조희대 탄핵소추' 학생총회 참여 독려",
+          "link": "https://n.news.naver.com/mnews/article/421/0009366893?sid=102",
           "published_at": "2026-12-28T06:00:00"
         },
         {
-          "title": "'조희대 탄핵 규탄' 학생총회 이번 주도 이어져…전국 80여 곳 소집",
-          "link": "https://n.news.naver.com/mnews/article/421/0009366895?sid=102",
+          "title": "33년 대학수학능력시험 역사 뒤흔든 'AI 커닝'[2026 교육결산]①",
+          "link": "https://n.news.naver.com/mnews/article/421/0009366887?sid=102",
           "published_at": "2026-12-28T06:00:00"
         },
         {
-          "title": "진석범 사무총장 “기부 구독·나눔 평가원 추진…세계 2위 'K-나눔' 저력 알릴 때”",
-          "link": "https://n.news.naver.com/mnews/article/421/0009366892?sid=102",
-          "published_at": "2026-12-28T06:00:00"
-        },
-        {
-          "title": "출근길 곳곳 비·눈 내리고 빙판길…최저 -7도 맹추위 [오늘날씨]",
-          "link": "https://n.news.naver.com/mnews/article/421/0009366891?sid=102",
-          "published_at": "2026-12-28T06:00:00"
-        },
-        {
-          "title": "기록적 폭염·폭우, 기후재난 다음은 '청구서'…2027년 기후대응 시험대",
-          "link": "https://n.news.naver.com/mnews/article/421/0009366890?sid=102",
+          "title": "\"남녀 함께 설거지 당번\"…학생 주도 양성평등 우수사례 6팀 선정",
+          "link": "https://n.news.naver.com/mnews/article/421/0009366885?sid=102",
           "published_at": "2026-12-28T06:00:00"
         },
         {
@@ -1455,6 +1165,11 @@
           "published_at": "2026-12-28T06:00:00"
         },
         {
+          "title": "궁궐 탐방부터 AR·VR 체험까지…교육부, 학교 역사교육 강화",
+          "link": "https://n.news.naver.com/mnews/article/421/0009366877?sid=102",
+          "published_at": "2026-12-28T06:00:00"
+        },
+        {
           "title": "장동혁, 190㎞ 걸어 오늘 국회 도착…국힘은 '탄핵 취소안' 상정 촉구",
           "link": "https://n.news.naver.com/mnews/article/421/0009366904?sid=102",
           "published_at": "2026-12-28T06:05:00"
@@ -1465,18 +1180,8 @@
           "published_at": "2026-12-28T06:05:00"
         },
         {
-          "title": "한순간에 179명 목숨 앗아간 참극…진상 규명·책임자 처벌 '미완'",
-          "link": "https://n.news.naver.com/mnews/article/421/0009366901?sid=102",
-          "published_at": "2026-12-28T06:05:00"
-        },
-        {
           "title": "철도로 단절된 남양주 다산동 잇는다…594m 상부공원 조성",
           "link": "https://n.news.naver.com/mnews/article/421/0009366900?sid=102",
-          "published_at": "2026-12-28T06:05:00"
-        },
-        {
-          "title": "가덕도신공항 우선시공분 계약 해 넘길 듯…공사비 보전 법안 표류",
-          "link": "https://n.news.naver.com/mnews/article/421/0009366899?sid=102",
           "published_at": "2026-12-28T06:05:00"
         },
         {
@@ -1500,9 +1205,9 @@
           "published_at": "2026-12-28T06:07:11"
         },
         {
-          "title": "연말연시 한파 취약계층 보호대책 점검",
-          "link": "https://n.news.naver.com/mnews/article/421/0009366913?sid=102",
-          "published_at": "2026-12-28T06:07:25"
+          "title": "김광용 재난안전관리본부장, 연말연시 한파 취약계층 보호대책 점검",
+          "link": "https://n.news.naver.com/mnews/article/421/0009366914?sid=102",
+          "published_at": "2026-12-28T06:07:28"
         },
         {
           "title": "김광용 재난안전관리본부장, 한파 대비 노숙인 보호대책 및 시설 운영 상황 점검",
@@ -1510,19 +1215,19 @@
           "published_at": "2026-12-28T06:07:32"
         },
         {
+          "title": "연말연시 한파 취약계층 보호대책 점검",
+          "link": "https://n.news.naver.com/mnews/article/421/0009366917?sid=102",
+          "published_at": "2026-12-28T06:07:39"
+        },
+        {
           "title": "\"HBM4 증설 본게임\"…디아이·유니테스트, 12월 SK하닉 848억 동시 수주",
           "link": "https://n.news.naver.com/mnews/article/421/0009366930?sid=102",
           "published_at": "2026-12-28T06:15:00"
         },
         {
-          "title": "'총장 공석 3년' 한국에너지공대, 총장후보 선출…시련 딛고 재도약하나",
-          "link": "https://n.news.naver.com/mnews/article/421/0009366928?sid=102",
-          "published_at": "2026-12-28T06:15:00"
-        },
-        {
-          "title": "[신년 인터뷰] 추경호 \"'대구 변했구나, 일상 나아졌구나' 느껴지도록\"",
-          "link": "https://n.news.naver.com/mnews/article/421/0009366932?sid=102",
-          "published_at": "2026-12-28T06:15:01"
+          "title": "음주운전 25톤 트레일러 전도…경부고속도에 H빔 수십개 쏟아져",
+          "link": "https://n.news.naver.com/mnews/article/421/0009366935?sid=102",
+          "published_at": "2026-12-28T06:24:41"
         },
         {
           "title": "양구 방산 18.6㎝…강원 오전 9시까지 눈, 출근길 빙판 주의",
